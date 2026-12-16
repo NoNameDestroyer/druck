@@ -201,7 +201,7 @@ let GAMES=[
 function realGames(){if(!D)return;GAMES=[
  {id:'wort',name:'Wordle',desc:D.wordle?'Das NYT-Wordle von heute (englisches Wort), mit deutschem Hinweis':'Ein deutsches Wort mit fünf Buchstaben',ic:'W'},
  {id:'reise',name:'Travle',desc:D.travle?'Heute: '+(D.travle.de_from||D.travle.from)+' → '+(D.travle.de_to||D.travle.to):'Über Nachbarländer von A nach B',ic:'R'},
- {id:'krill',name:'Krillion',desc:D.krillion?'Die 7 Kategorien von heute, je seltener desto besser':'Fünf Kategorien, je seltener desto besser',ic:'K'},
+ {id:'krill',name:'Krillion',desc:D.krillion?'Die '+D.krillion.prompts.length+' Kategorien von heute, je seltener desto besser':'Fünf Kategorien, je seltener desto besser',ic:'K'},
  {id:'fermi',name:'Fermi',desc:D.fermi?'Die 3 Schätzfragen von Fermi.gg heute':'Drei Schätzfragen, ein Versuch',ic:'F'},
  {id:'percept',name:'Perceptle',desc:D.perceptle?'Die 5 Tests von heute, exakt wie im Original':'Fünf Wahrnehmungstests',ic:'P'},
  {id:'magni',name:'Magnitudle',desc:D.magnitudle?'Size It Up von heute: 5 echte Vergleiche':'Größen im Vergleich schätzen',ic:'M'},
