@@ -1,0 +1,532 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#08080a"><title>DRUCK Daily</title>
+<meta name="claude:search" content="DRUCK Daily bündelt jeden Tag sechs deutsche Rätsel in einer Runde: Wörtle (Wort mit fünf Buchstaben), Länder-Reise über Nachbarländer auf einer Weltkarte, Krillion-Kategorien mit Seltenheitspunkten, Fermi-Schätzfragen, Wahrnehmungstests wie bei Perceptle und Größenvergleiche wie bei Magnitudle. Für alle gibt es dieselben Rätsel, am Ende steht ein Tagesscore zum Teilen. Schwarzer Chrom-Look.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#08080a;--ink:#f3f3f5;--dim:#9a9ca4;--line:rgba(255,255,255,.12);--glass:rgba(255,255,255,.045);--hot:#ff3355;--ok:#9dffcf;--mid:#ffd166;--bad:#3a3b42;
+--chrome:linear-gradient(180deg,#ffffff 0%,#dfe1e6 28%,#8a8e97 47%,#2c2e34 52%,#b9bcc4 70%,#ffffff 100%);
+--btn:linear-gradient(180deg,#ffffff 0%,#e6e7eb 48%,#c3c6cd 52%,#eef0f3 100%);
+--holo:linear-gradient(100deg,#ff9ad5,#c7a6ff,#7cc8ff,#9dffcf,#ffd166,#ff9ad5);
+--ease-out:cubic-bezier(.23,1,.32,1);--disp:Unbounded,"Arial Black",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip;min-height:100vh;background:radial-gradient(120% 60% at 50% -10%,#26272d 0%,rgba(8,8,10,0) 60%),var(--bg)}
+.wrap{max-width:860px;margin:0 auto;padding-block:14px 48px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.chrome{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
+.holo{background:var(--holo);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:holo 2.4s linear infinite}
+@keyframes holo{to{background-position:200% 0}}
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(40px,8vw,72px);line-height:1;letter-spacing:-.02em;margin:0;display:inline-block;padding-inline-end:.08em}
+h2{font-family:var(--disp);font-weight:700;font-size:clamp(20px,4.6vw,28px);line-height:1.15;margin:0 0 6px}
+p{margin:0 0 10px}
+.hint{color:var(--dim);font-size:14px}
+button{font:inherit;font-weight:700;border:0;border-radius:14px;padding:12px 18px;min-height:48px;cursor:pointer;color:#111216;background:var(--btn);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 6px 20px rgba(0,0,0,.45);transition:transform 160ms var(--ease-out),opacity 160ms ease}
+button:active{transform:scale(.97)}
+button.ghost{background:var(--glass);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+button:disabled{opacity:.4;cursor:default;transform:none}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+input{font:inherit;font-size:16px;width:100%;padding:12px 14px;min-height:50px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.5);color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row>input{flex:1 1 160px}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:18px}
+.bar{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.bar .wm{font-family:var(--disp);font-weight:800;font-size:20px;flex:none;text-decoration:none}
+.bar .sp{flex:1}
+.bar button,.bar a.b{min-height:40px;padding:8px 12px;font-size:14px;white-space:nowrap}
+a.b{display:inline-flex;align-items:center;border-radius:14px;background:var(--glass);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;font-weight:700}
+.date{color:var(--dim);font-weight:700;margin:6px 0 16px}
+/* Hub */
+.hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.tile{position:relative;text-align:left;background:var(--glass);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);border-radius:22px;padding:16px;min-height:150px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.tile b{font-family:var(--disp);font-size:19px}
+.tile span{font-size:14px;color:var(--dim);font-weight:500}
+.tile .sc{margin-top:auto;font-family:var(--disp);font-weight:800;font-size:28px;color:var(--ink)}
+.tile .sc small{font-size:13px;color:var(--dim);font-family:Manrope,sans-serif;font-weight:700;margin-left:6px}
+.tile.done{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.tile .ic{position:absolute;right:14px;top:14px;width:46px;height:46px;opacity:.9}
+.tile .num{font-size:12px;font-weight:800;color:var(--dim)}
+.total{margin-top:16px;text-align:center}
+.total .big{font-family:var(--disp);font-weight:800;font-size:clamp(48px,13vw,84px);line-height:1}
+.meter6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:14px 0}
+.meter6 div{height:8px;border-radius:8px;background:rgba(255,255,255,.08);overflow:hidden}
+.meter6 i{display:block;height:100%;background:var(--btn);transform-origin:left;transition:transform 600ms var(--ease-out)}
+.share{white-space:pre-wrap;font-size:14px;text-align:left;background:rgba(0,0,0,.4);border:1px solid var(--line);border-radius:14px;padding:12px;margin:12px 0}
+/* gemeinsam */
+.gtitle{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.res{margin-top:14px;text-align:center}
+.res .big{font-family:var(--disp);font-weight:800;font-size:44px;line-height:1}
+.pop{animation:pop 260ms var(--ease-out)}
+@keyframes pop{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:none}}
+/* Wörtle */
+.wgrid{display:grid;grid-template-rows:repeat(6,1fr);gap:6px;width:min(330px,100%);margin:10px auto}
+.wrow{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.wrow.shake{animation:shk 320ms}
+@keyframes shk{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.wc{aspect-ratio:1;display:grid;place-items:center;border-radius:10px;border:2px solid var(--line);font-family:var(--disp);font-weight:800;font-size:clamp(20px,6vw,28px);text-transform:uppercase}
+.wc.f{border-color:rgba(255,255,255,.4)}
+.wc.g{background:var(--ok);border-color:var(--ok);color:#0b2a1d}
+.wc.y{background:var(--mid);border-color:var(--mid);color:#3a2a00}
+.wc.x{background:var(--bad);border-color:var(--bad);color:#c9cbd2}
+.wc.flip{animation:flip 420ms var(--ease-out) both}
+@keyframes flip{0%{transform:rotateX(0)}50%{transform:rotateX(90deg)}100%{transform:rotateX(0)}}
+.kb{display:grid;gap:6px;margin:12px auto 0;max-width:520px}
+.kr{display:flex;gap:5px;justify-content:center}
+.kr button{flex:1 1 0;min-width:0;min-height:50px;padding:0;border-radius:10px;font-size:15px;background:#2a2b31;color:var(--ink);box-shadow:none;text-transform:uppercase}
+.kr button.w{flex:1.6 1 0;font-size:12px}
+.kr button.g{background:var(--ok);color:#0b2a1d}.kr button.y{background:var(--mid);color:#3a2a00}.kr button.x{background:#141418;color:#5d5f66}
+.toast{text-align:center;min-height:24px;font-weight:700;color:var(--dim)}
+/* Travle */
+.map{width:100%;height:min(52vh,420px);border-radius:18px;background:#0c0c10;border:1px solid var(--line);display:block}
+.map path{stroke:#08080a;stroke-width:.6;vector-effect:non-scaling-stroke}
+.guesses{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.guesses span{padding:5px 11px;border-radius:999px;font-weight:700;font-size:14px;color:#111}
+.ends{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:8px 0;font-weight:800;text-align:center}
+.ends span{padding:6px 12px;border-radius:999px;background:#fff;color:#111}
+.sugg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sugg button{min-height:34px;padding:4px 10px;font-size:14px}
+/* Krillion */
+.kcat{border-radius:20px;padding:2px;background:var(--chrome)}
+.kcat>div{border-radius:18px;background:#0c0c0f;padding:16px;text-align:center}
+.kcat b{display:block;font-family:var(--disp);font-size:clamp(19px,4.6vw,26px);line-height:1.2}
+.dots{display:flex;gap:6px;justify-content:center;margin:12px 0}
+.dots i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.15)}
+.dots i.on{background:#fff}
+.tierb{display:inline-block;font-family:var(--disp);font-weight:700;font-size:14px;padding:5px 12px;border-radius:999px;color:#111;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px}
+.chips span{padding:4px 10px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(255,255,255,.06)}
+/* Fermi */
+.fq{font-family:var(--disp);font-weight:700;font-size:clamp(19px,4.6vw,26px);line-height:1.25;margin:8px 0 14px}
+.calc{font-size:13px;color:var(--dim);margin-top:6px}
+.scale{position:relative;height:56px;margin:16px 0 4px}
+.scale .ax{position:absolute;left:0;right:0;top:27px;height:2px;background:rgba(255,255,255,.15)}
+.scale .mk{position:absolute;top:8px;transform:translateX(-50%);text-align:center;font-size:12px;font-weight:800;white-space:nowrap}
+.scale .mk i{display:block;width:14px;height:14px;border-radius:50%;margin:4px auto 0}
+/* Perceptle */
+.pc{width:100%;max-width:520px;aspect-ratio:4/3;display:block;margin:10px auto;border-radius:18px;background:#0c0c10;border:1px solid var(--line);touch-action:none}
+.tapbtn{width:min(320px,100%);height:120px;font-family:var(--disp);font-size:22px;margin:10px auto;display:block}
+.tests{display:flex;gap:6px;justify-content:center;margin:4px 0 10px;flex-wrap:wrap}
+.tests span{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--dim)}
+.tests span.on{background:#fff;color:#111;border-color:#fff}
+.tests span.dn{color:var(--ink)}
+/* Magnitudle */
+.stage{position:relative;height:min(46vh,360px);border-radius:18px;background:linear-gradient(#0c0c10,#141419);border:1px solid var(--line);overflow:hidden;margin:10px 0}
+.stage .gr{position:absolute;left:0;right:0;bottom:40px;height:1px;background:rgba(255,255,255,.2)}
+.obj{position:absolute;bottom:40px;display:flex;align-items:flex-end;justify-content:center;line-height:1;transform-origin:bottom center}
+.obj .em{line-height:.85;display:block}
+.lab{position:absolute;bottom:8px;font-size:13px;font-weight:700;color:var(--dim);transform:translateX(-50%);white-space:nowrap}
+input[type=range]{width:100%;min-height:44px;padding:0;background:none;border:0;accent-color:#fff}
+@media (prefers-reduced-motion:reduce){.wc.flip,.wrow.shake,.pop,.holo{animation:none}}
+footer{margin-top:28px;color:#6d7078;font-size:13px}
+footer a{color:#a7aab2}
+</style>
+
+</head><body><div class="wrap">
+  <div class="bar"><a class="wm chrome" href="./" id="homeLink">DRUCK</a><span class="hint">Daily</span><span class="sp"></span><button class="ghost" id="backBtn" hidden>Übersicht</button></div>
+  <section id="hub">
+    <h1 class="chrome">Daily</h1>
+    <div class="date" id="today"></div>
+    <div class="hub" id="tiles"></div>
+    <div class="card total" id="total" hidden></div>
+    <footer>Eigene Nachbauten nach Wordle, Travle, Krillion, Fermi, Perceptle und Magnitudle. Krillion-Kategorien und Antworten aus dem Krillion-Antwortarchiv und dem <a href="https://github.com/StruggleYang/krillion-dataset">Krillion Daily Dive Dataset</a> (CC BY 4.0). Karte: Natural Earth über world-atlas. Wortliste: FrequencyWords (hermitdave). Inoffiziell.</footer>
+  </section>
+  <section id="game" hidden></section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const withTimeout=(p,ms)=>Promise.race([p,new Promise((_,rej)=>setTimeout(()=>rej(new Error('t')),ms))]);
+const RM=matchMedia('(prefers-reduced-motion: reduce)');
+// ---------- Tag & Zufall ----------
+const DAY=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+$('#today').textContent=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function rng(key){let a=hash(DAY+'|'+key);return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const pickN=(arr,n,r)=>{const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)};
+const gauss=(e,tol)=>Math.round(100*Math.exp(-.5*(e/tol)**2));
+const fmt=n=>{const a=Math.abs(n);if(a>=1e9)return (n/1e9).toLocaleString('de-DE',{maximumFractionDigits:2})+' Mrd.';if(a>=1e6)return (n/1e6).toLocaleString('de-DE',{maximumFractionDigits:2})+' Mio.';return n.toLocaleString('de-DE',{maximumFractionDigits:2})};
+// ---------- Fortschritt ----------
+const PK='daily-'+DAY;let P=store.get(PK,{});
+function save(){store.set(PK,P)}
+// ---------- Ton ----------
+let AC=null;function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==='suspended')AC.resume().catch(()=>{});return AC}
+function beep(f,d,vol,when){const c=ac();if(!c)return;const t=when||c.currentTime;const o=c.createOscillator(),g=c.createGain();o.frequency.value=f;o.type='sine';g.gain.setValueAtTime(vol||.12,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(c.destination);o.start(t);o.stop(t+d)}
+
+// ---------- Spiele ----------
+const GAMES=[
+ {id:'wort',name:'Wörtle',desc:'Ein Wort, fünf Buchstaben, sechs Versuche',ic:'W'},
+ {id:'reise',name:'Länderreise',desc:'Über Nachbarländer von A nach B',ic:'R'},
+ {id:'krill',name:'Krillion',desc:'Fünf Kategorien, je seltener desto besser',ic:'K'},
+ {id:'fermi',name:'Fermi',desc:'Drei Schätzfragen, ein Versuch',ic:'F'},
+ {id:'percept',name:'Perceptle',desc:'Fünf Wahrnehmungstests',ic:'P'},
+ {id:'magni',name:'Magnitudle',desc:'Größen im Vergleich schätzen',ic:'M'},
+];
+function icon(id){const s='<svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ch'+id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".48" stop-color="#8a8e97"/><stop offset=".52" stop-color="#2c2e34"/><stop offset="1" stop-color="#e6e7eb"/></linearGradient></defs>';
+  const f='url(#ch'+id+')';
+  const body={wort:`<rect x="4" y="14" width="12" height="12" rx="3" fill="${f}"/><rect x="18" y="14" width="12" height="12" rx="3" fill="#9dffcf"/><rect x="32" y="14" width="12" height="12" rx="3" fill="#ffd166"/><rect x="4" y="28" width="12" height="6" rx="2" fill="#3a3b42"/>`,
+   reise:`<circle cx="10" cy="36" r="5" fill="${f}"/><circle cx="38" cy="12" r="5" fill="${f}"/><path d="M13 33 Q 20 18 35 15" fill="none" stroke="#9dffcf" stroke-width="3" stroke-dasharray="4 4"/>`,
+   krill:`<circle cx="24" cy="24" r="14" fill="${f}"/><path d="M24 4 l3 8 -6 0z M24 44 l3 -8 -6 0z M4 24 l8 3 0 -6z M44 24 l-8 3 0 -6z" fill="${f}"/>`,
+   fermi:`<path d="M6 40 L42 40" stroke="#fff" stroke-opacity=".4" stroke-width="2"/><rect x="9" y="26" width="7" height="14" fill="${f}"/><rect x="20" y="16" width="7" height="24" fill="${f}"/><rect x="31" y="8" width="7" height="32" fill="#ff3355"/>`,
+   percept:`<circle cx="24" cy="24" r="16" fill="none" stroke="${f}" stroke-width="3"/><line x1="24" y1="24" x2="36" y2="14" stroke="#ff3355" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="24" r="3" fill="#fff"/>`,
+   magni:`<rect x="6" y="30" width="10" height="10" rx="2" fill="${f}"/><rect x="20" y="14" width="22" height="26" rx="3" fill="${f}"/><path d="M8 26 L8 10 M5 13 L8 10 L11 13" stroke="#9dffcf" stroke-width="2.5" fill="none"/>`}[id];
+  return s+body+'</svg>'}
+function renderHub(){
+  const t=$('#tiles');t.textContent='';let sum=0,done=0;
+  GAMES.forEach((g,i)=>{const r=P[g.id];const b=el('button','tile'+(r&&r.done?' done':''));b.type='button';
+    b.innerHTML=icon(g.id);b.append(el('span','num',(i+1)+' / 6'),el('b',null,g.name),el('span',null,g.desc));
+    const sc=el('div','sc');if(r&&r.done){sc.textContent=r.score;sc.append(el('small',null,r.label||'/ 100'));sum+=r.score;done++}else{sc.textContent='Spielen';sc.style.fontSize='18px'}
+    b.append(sc);b.onclick=()=>{ac();open(g.id)};t.append(b)});
+  const tot=$('#total');tot.hidden=done===0;tot.textContent='';
+  if(done){const h=el('div','hint',done===6?'Dein Tageswert':'Bisher ('+done+' von 6)');const big=el('div','big chrome',String(sum));const s=el('div','hint','von '+done*100+' Punkten');
+    const m=el('div','meter6');GAMES.forEach(g=>{const d=el('div');const i=el('i');i.style.transform='scaleX('+((P[g.id]&&P[g.id].score||0)/100)+')';d.append(i);m.append(d)});
+    tot.append(h,big,s,m);
+    if(done===6){const txt=shareText(sum);const pre=el('div','share',txt);const cp=el('button',null,'Ergebnis kopieren');const ok=el('span','hint');cp.onclick=async()=>{try{await navigator.clipboard.writeText(txt);ok.textContent=' Kopiert. Schick es deinem Kollegen.'}catch(e){ok.textContent=' Markier den Text und kopier ihn.'}};const r=el('div','row');r.style.justifyContent='center';r.append(cp,ok);tot.append(pre,r);
+      const st=store.get('daily-streak',{last:'',n:0,best:0});if(st.last!==DAY){const y=new Date(Date.now()-864e5);const yd=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(y);st.n=st.last===yd?st.n+1:1;st.last=DAY;st.best=Math.max(st.best,st.n);store.set('daily-streak',st)}
+      tot.append(el('p','hint','Serie: '+st.n+' Tag'+(st.n===1?'':'e')+' am Stück · Rekord '+st.best))}}
+}
+function shareText(sum){const d=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',day:'2-digit',month:'2-digit'}).format(new Date());
+  const bar=s=>'▰'.repeat(Math.round(s/20))+'▱'.repeat(5-Math.round(s/20));
+  return 'DRUCK Daily '+d+' · '+sum+'/600\n'+GAMES.map(g=>{const r=P[g.id]||{};return bar(r.score||0)+' '+g.name+' '+(r.share||r.score||0)}).join('\n')+'\n'+location.origin+location.pathname}
+function open(id){$('#hub').hidden=true;const g=$('#game');g.hidden=false;g.textContent='';$('#backBtn').hidden=false;window.scrollTo(0,0);
+  const head=el('div','gtitle');head.append(el('h2','chrome',GAMES.find(x=>x.id===id).name));g.append(head);
+  ({wort:Wort,reise:Reise,krill:Krill,fermi:Fermi,percept:Percept,magni:Magni})[id](g);}
+function backHub(){$('#game').hidden=true;$('#game').textContent='';$('#hub').hidden=false;$('#backBtn').hidden=true;stopAll();renderHub();window.scrollTo(0,0)}
+$('#backBtn').onclick=backHub;
+let stoppers=[];function stopAll(){stoppers.forEach(f=>{try{f()}catch(e){}});stoppers=[]}
+function finish(id,score,extra){P[id]=Object.assign({done:true,score:Math.max(0,Math.min(100,Math.round(score)))},extra||{});save()}
+function doneBox(g,id,lines){const r=P[id];const box=el('div','card res pop');box.append(el('div','hint','Ergebnis'),el('div','big chrome',String(r.score)),el('div','hint','von 100'));(lines||[]).forEach(l=>box.append(el('p',null,l)));const b=el('button',null,'Zur Übersicht');b.onclick=backHub;box.append(b);g.append(box);return box}
+async function J(path){const r=await withTimeout(fetch(path),20000);if(!r.ok)throw new Error('http');return r.json()}
+
+// ============ 1 Wörtle ============
+async function Wort(g){
+  g.append(el('p','hint','Errate das Wort mit fünf Buchstaben. Grün = richtige Stelle, Gelb = kommt vor, Grau = kommt nicht vor.'));
+  const toast=el('div','toast','Lade Wortliste …');g.append(toast);
+  let W;try{W=await J('data/words.json')}catch(e){toast.textContent='Wortliste konnte nicht laden.';return}
+  const bad=new Set(['arsch','fotze','titte','nutte','huren','wichs','ficke','fickt','pisse','kacke','scheiß','geile','geiler','penis','nackt','tötet','töten','mörde','leich']);
+  const pool=W.a.filter(w=>!bad.has(w));const target=pool[Math.floor(rng('wort')()*pool.length)];const allowed=new Set(W.g);
+  const st=P.wort&&P.wort.rows?P.wort:{rows:[]};
+  toast.textContent='';
+  const grid=el('div','wgrid');const rows=[];for(let r=0;r<6;r++){const row=el('div','wrow');const cs=[];for(let c=0;c<5;c++){const x=el('div','wc');row.append(x);cs.push(x)}grid.append(row);rows.push({row,cs})}
+  g.append(grid);
+  const kb=el('div','kb');const keys={};
+  ['qwertzuiopü','asdfghjklöä','⏎yxcvbnm⌫'].forEach(line=>{const r=el('div','kr');for(const ch of line){const b=el('button',ch==='⏎'||ch==='⌫'?'w':'',ch==='⏎'?'Enter':ch==='⌫'?'⌫':ch);b.type='button';b.onclick=()=>key(ch==='⏎'?'Enter':ch==='⌫'?'Backspace':ch);r.append(b);if(ch.length===1&&ch!=='⏎'&&ch!=='⌫')keys[ch]=b}kb.append(r)});
+  g.append(kb);
+  let cur='';const over=()=>st.rows.length>=6||st.rows.some(r=>r===target);
+  function score(guess){const res=Array(5).fill('x');const t=target.split('');const gs=guess.split('');gs.forEach((c,i)=>{if(c===t[i]){res[i]='g';t[i]=null}});gs.forEach((c,i)=>{if(res[i]==='g')return;const j=t.indexOf(c);if(j>=0){res[i]='y';t[j]=null}});return res}
+  const rank={x:0,y:1,g:2};
+  function paint(animRow){rows.forEach((R,ri)=>{const word=st.rows[ri];R.cs.forEach((c,ci)=>{c.className='wc';c.style.animationDelay='';if(word){const res=score(word);c.textContent=word[ci];c.classList.add(res[ci]);if(ri===animRow&&!RM.matches){c.classList.add('flip');c.style.animationDelay=(ci*120)+'ms'}}else if(ri===st.rows.length){c.textContent=cur[ci]||'';if(cur[ci])c.classList.add('f')}else c.textContent=''})});
+    const best={};st.rows.forEach(w=>{score(w).forEach((r,i)=>{const ch=w[i];if(!best[ch]||rank[r]>rank[best[ch]])best[ch]=r})});for(const ch in keys){keys[ch].className=best[ch]||''}}
+  function end(){const won=st.rows.includes(target);const n=st.rows.indexOf(target)+1;const sc=won?[100,92,82,68,52,36][n-1]:0;
+    if(!P.wort||!P.wort.done){finish('wort',sc,{rows:st.rows,share:won?n+'/6':'X/6',label:won?' · '+n+'/6':' · X/6'})}
+    kb.hidden=true;doneBox(g,'wort',[won?'Gelöst in '+n+' Versuch'+(n>1?'en':'')+'.':'Das Wort war „'+target.toUpperCase()+'“.'])}
+  function key(k){if(over())return;
+    if(k==='Enter'){if(cur.length<5){toast.textContent='Zu kurz';shake();return}if(!allowed.has(cur)){toast.textContent='Nicht in der Wortliste';shake();return}
+      st.rows.push(cur);cur='';toast.textContent='';P.wort=Object.assign(P.wort||{},{rows:st.rows});save();paint(st.rows.length-1);
+      const res=score(st.rows[st.rows.length-1]);res.forEach((r,i)=>setTimeout(()=>beep(r==='g'?880:r==='y'?660:330,.08,.06),i*120));
+      if(over())setTimeout(end,RM.matches?0:800);return}
+    if(k==='Backspace'){cur=cur.slice(0,-1);paint();return}
+    if(/^[a-zäöü]$/.test(k)&&cur.length<5){cur+=k;paint()}}
+  function shake(){const R=rows[st.rows.length];if(!R)return;R.row.classList.remove('shake');void R.row.offsetWidth;R.row.classList.add('shake')}
+  const onKey=e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key==='Enter'||e.key==='Backspace'?e.key:e.key.toLowerCase();if(k==='Enter'||k==='Backspace'||/^[a-zäöü]$/.test(k)){e.preventDefault();key(k)}};
+  document.addEventListener('keydown',onKey);stoppers.push(()=>document.removeEventListener('keydown',onKey));
+  paint();if(P.wort&&P.wort.done){kb.hidden=true;doneBox(g,'wort',[P.wort.share==='X/6'?'Das Wort war „'+target.toUpperCase()+'“.':'Gelöst: '+P.wort.share])}else if(over())end();
+}
+
+// ============ 2 Länderreise ============
+async function Reise(g){
+  g.append(el('p','hint','Reise über Nachbarländer (Landgrenzen) vom Start zum Ziel. Grün = liegt auf einem kürzesten Weg, Orange = knapp daneben, Rot = weit weg.'));
+  const info=el('div','toast','Lade Karte …');g.append(info);
+  let C,W;try{[C,W]=await Promise.all([J('data/countries.json'),J('data/world50m.json')])}catch(e){info.textContent='Karte konnte nicht laden.';return}
+  if(!window.d3||!window.topojson){info.textContent='Kartenbibliothek fehlt.';return}
+  info.textContent='';
+  const N=C.length;const bfs=(s,allowed)=>{const d=Array(N).fill(-1);d[s]=0;const q=[s];while(q.length){const u=q.shift();for(const v of C[u].nb){if(d[v]<0&&(!allowed||allowed.has(v))){d[v]=d[u]+1;q.push(v)}}}return d};
+  const r=rng('reise');let start,goal,dist;
+  const cand=C.map((c,i)=>i).filter(i=>C[i].nb.length>0);
+  for(let tries=0;tries<500;tries++){start=cand[Math.floor(r()*cand.length)];dist=bfs(start);const ok=cand.filter(i=>dist[i]>=3&&dist[i]<=6);if(ok.length){goal=ok[Math.floor(r()*ok.length)];break}}
+  const dg=bfs(goal);const L=dist[goal];const opt=L-1;const onPath=i=>dist[i]>=0&&dg[i]>=0&&dist[i]+dg[i]===L;
+  const near=i=>!onPath(i)&&C[i].nb.some(onPath);
+  const maxG=opt+5;
+  const st=P.reise&&P.reise.gs?P.reise:{gs:[]};
+  const ends=el('div','ends');const sh=el('em','hint',(opt>1?'mindestens '+opt+' Länder':'mindestens 1 Land')+' dazwischen');sh.style.cssText='font-style:normal;background:none;color:var(--dim);width:100%';ends.append(el('span',null,C[start].de),el('b',null,'→'),el('span',null,C[goal].de),sh);g.append(ends);
+  const svg=d3.create('svg').attr('class','map').attr('viewBox','0 0 800 520');g.append(svg.node());
+  const feats=topojson.feature(W,W.objects.countries).features;
+  const focus=new Set([start,goal]);C.forEach((c,i)=>{if(onPath(i))focus.add(i)});
+  const proj=d3.geoNaturalEarth1().fitExtent([[30,30],[770,490]],{type:'FeatureCollection',features:[...focus].map(i=>feats[i])});
+  const path=d3.geoPath(proj);
+  const col=i=>i===start||i===goal?'#ffffff':st.gs.includes(i)?(onPath(i)?'#9dffcf':near(i)?'#ffa94d':'#ff3355'):'#22232a';
+  const ps=svg.append('g').selectAll('path').data(feats).join('path').attr('d',path).attr('fill',(d,i)=>col(i));
+  function paint(){ps.attr('fill',(d,i)=>col(i))}
+  const gl=el('div','guesses');g.append(gl);
+  const names=new Map();C.forEach((c,i)=>{names.set(norm(c.de),i);names.set(norm(c.en),i)});
+  const extra={usa:'United States of America',vereinigtestaaten:'United States of America',amerika:'United States of America',england:'United Kingdom',grossbritannien:'United Kingdom',uk:'United Kingdom',holland:'Netherlands',tschechien:'Czechia',russland:'Russia',kongo:'Dem. Rep. Congo',drkongo:'Dem. Rep. Congo',weissrussland:'Belarus',tuerkei:'Turkey',elfenbeinkueste:"Côte d'Ivoire",nordmazedonien:'North Macedonia',bosnien:'Bosnia and Herz.',vae:'United Arab Emirates',suedsudan:'S. Sudan',zentralafrikanischerepublik:'Central African Rep.'};
+  for(const k in extra){const i=C.findIndex(c=>c.en===extra[k]);if(i>=0)names.set(k,i)}
+  const form=el('form','row');const inp=el('input');inp.placeholder='Land eingeben …';inp.setAttribute('autocomplete','off');inp.id='reiseIn';const btn=el('button',null,'Raten');form.append(inp,btn);g.append(form);
+  const sugg=el('div','sugg');g.append(sugg);const msg=el('div','toast');g.append(msg);
+  function norm(t){return String(t).toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z]/g,'')}
+  inp.oninput=()=>{sugg.textContent='';const q=norm(inp.value);if(q.length<2)return;const seen=new Set();for(const [k,i] of names){if(k.startsWith(q)&&!seen.has(i)&&i!==start&&i!==goal&&!st.gs.includes(i)){seen.add(i);const b=el('button','ghost',C[i].de);b.type='button';b.onclick=()=>{inp.value=C[i].de;form.requestSubmit()};sugg.append(b);if(seen.size>=6)break}}};
+  const connected=()=>{const allowed=new Set([start,goal,...st.gs]);return bfs(start,allowed)[goal]>=0};
+  function list(){gl.textContent='';st.gs.forEach(i=>{const s=el('span',null,C[i].de);s.style.background=col(i);gl.append(s)});msg.textContent=(st.gs.length)+' / '+maxG+' Versuche'}
+  function end(){const won=connected();const extraG=st.gs.length-opt;const sc=won?Math.max(10,100-extraG*15):0;
+    if(!P.reise||!P.reise.done)finish('reise',sc,{gs:st.gs,share:won?(extraG<=0?'perfekt':'+'+extraG):'nicht geschafft',label:won?' · +'+Math.max(0,extraG):''});
+    form.hidden=true;sugg.hidden=true;
+    let sp=[start];let cur=start;while(cur!==goal){cur=C[cur].nb.find(v=>dg[v]===dg[cur]-1);sp.push(cur)}
+    doneBox(g,'reise',[won?(extraG<=0?'Perfekte Route!':'Geschafft mit '+extraG+' Umweg'+(extraG>1?'en':'')+'.'):'Nicht geschafft.','Ein kürzester Weg: '+sp.map(i=>C[i].de).join(' → ')])}
+  form.onsubmit=e=>{e.preventDefault();if(P.reise&&P.reise.done)return;const i=names.get(norm(inp.value));
+    if(i==null){msg.textContent='Kenne ich nicht. Tipp: deutsche oder englische Namen gehen.';return}
+    if(i===start||i===goal||st.gs.includes(i)){msg.textContent='Schon dabei.';inp.value='';return}
+    st.gs.push(i);inp.value='';sugg.textContent='';P.reise=Object.assign(P.reise||{},{gs:st.gs});save();paint();list();
+    beep(onPath(i)?880:near(i)?600:300,.12,.07);
+    if(connected()||st.gs.length>=maxG)end()};
+  list();if(P.reise&&P.reise.done)end();else inp.focus();
+}
+
+// ============ 3 Krillion ============
+const norm=t=>String(t).toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/&/g,'and').replace(/^(der|die|das|the|ein|eine|a|an) /,'').replace(/[^a-z0-9]/g,'');
+let GLOSS=new Map();
+function glossOf(t){for(const v of variants(t)){const g=GLOSS.get(v);if(g)return g}return null}
+const STOP=new Set(['the','a','an','of','and','in','on','for','to','with','der','die','das','und','von','im','am']);
+function wordsOf(s){return String(s).toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/&/g,' and ').split(/[^a-z0-9]+/).filter(w=>w&&!STOP.has(w))}
+function variants(a){const s=String(a);const out=new Set();const add=x=>{if(x)out.add(x)};add(norm(s));add(norm(s.replace(/\(.*?\)/g,'')));
+  for(const x of [...out]){if(x.length>2&&x.endsWith('s'))add(x.slice(0,-1));if(x.length>4&&x.endsWith('es'))add(x.slice(0,-2));if(x.length>4&&x.endsWith('ies'))add(x.slice(0,-3)+'y');if(x.length>4&&(x.endsWith('en')||x.endsWith('er')))add(x.slice(0,-2));if(x.length>4&&(x.endsWith('n')||x.endsWith('e')))add(x.slice(0,-1))}return out}
+function buildMatcher(rows){const m=new Map(),keys=[],tok=new Map(),acr=new Map(),wi=new Map();
+  rows.forEach(([a,t],i)=>{for(const k of variants(a)){if(!m.has(k)){m.set(k,i);keys.push(k)}}
+    const w=wordsOf(a);if(w.length>=2){const ts=w.slice().sort().join(' ');if(!tok.has(ts))tok.set(ts,i);const ac=w.map(x=>x[0]).join('');if(ac.length>=2&&ac.length<=6){const c=acr.get(ac);if(c==null||rows[c][1]>t)acr.set(ac,i)}
+      for(const x of w){if(x.length<4)continue;const c=wi.get(x);if(!c)wi.set(x,[i]);else if(c.length<60)c.push(i)}}});
+  return {rows,m,keys,tok,acr,wi}}
+function dl(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;const m=a.length,n=b.length;let p2=null,p1=[];for(let j=0;j<=n;j++)p1[j]=j;for(let i=1;i<=m;i++){const cur=[i];let best=i;for(let j=1;j<=n;j++){const c=a[i-1]===b[j-1]?0:1;let v=Math.min(p1[j]+1,cur[j-1]+1,p1[j-1]+c);if(p2&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,p2[j-2]+1);cur[j]=v;if(v<best)best=v}if(best>max)return max+1;p2=p1;p1=cur}return p1[n]}
+function match(M,text){
+  if(!M)return null;
+  for(const v of variants(text))if(M.m.has(v))return {i:M.m.get(v),how:'exact'};
+  const gl=glossOf(text);if(gl)for(const e of gl){for(const v of variants(e))if(M.m.has(v))return {i:M.m.get(v),how:'de'};const we=wordsOf(e);if(we.length>=2){const ts=we.slice().sort().join(' ');if(M.tok.has(ts))return {i:M.tok.get(ts),how:'de'}}}
+  const w=wordsOf(text);
+  if(w.length>=2){const ts=w.slice().sort().join(' ');if(M.tok.has(ts))return {i:M.tok.get(ts),how:'order'};
+    const ac=w.map(x=>x[0]).join('');for(const v of variants(ac))if(M.m.has(v))return {i:M.m.get(v),how:'acr'};if(M.acr.has(ac))return {i:M.acr.get(ac),how:'acr'}}
+  const n=norm(text);
+  if(/^[a-z0-9]{2,6}$/.test(n)&&M.acr.has(n))return {i:M.acr.get(n),how:'acr'};
+  if(n.length>=4){const max=n.length<=6?1:n.length<=10?2:3;let best=-1,bd=max+1;for(const k of M.keys){if(Math.abs(k.length-n.length)>max)continue;const d=dl(n,k,max);if(d<bd){bd=d;best=M.m.get(k);if(d<=1)break}}if(best>=0)return {i:best,how:'typo'}}
+  if(w.length===1&&w[0].length>=5){let c=M.wi.get(w[0])||(w[0].endsWith('s')?M.wi.get(w[0].slice(0,-1)):null);if(c&&c.length){let b=c[0];for(const x of c)if(M.rows[x][1]<M.rows[b][1])b=x;return {i:b,how:'part'}}}
+  return null}
+function lookup(M,t){const r=match(M,t);return r?r.i:-1}
+const wdCache=new Map();
+async function wd(text){const k=norm(text);if(wdCache.has(k))return wdCache.get(k);let out=[];try{const u='https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&origin=*&limit=6&type=item&language=de&uselang=en&search='+encodeURIComponent(text);const r=await withTimeout(fetch(u),3500,'t');const j=await r.json();for(const s of (j.search||[])){const l=(s.display&&s.display.label&&s.display.label.value)||s.label;if(l)out.push(String(l));if(Array.isArray(s.aliases))out.push(...s.aliases.map(String))}}catch(e){}
+  out=out.concat(out.filter(a=>/\s/.test(a)).map(a=>a.split(/\s+/).pop()));wdCache.set(k,out);return out}
+
+const TIER=[{n:'Plankton',p:10,c:'#7cc8ff'},{n:'Zu clever',p:15,c:'#c7a6ff'},{n:'Schulwissen',p:30,c:'#9dffcf'},{n:'Selten',p:60,c:'#ffd166'},{n:'Deep Cut',p:85,c:'#ff7ab8'},{n:'One in a Krillion',p:100,c:'holo'}];
+async function Krill(g){
+  g.append(el('p','hint','Fünf Kategorien, je eine Antwort. Je seltener deine Antwort in der Krillion-Datenbank, desto mehr Punkte: Plankton 10 bis One in a Krillion 100. Falsche Antworten darfst du neu versuchen.'));
+  const info=el('div','toast','Lade Datenbank …');g.append(info);
+  let idx;try{idx=await J('data/index.json');try{const gl=await J('data/gloss.json');GLOSS=new Map(Object.entries(gl))}catch(e){}}catch(e){info.textContent='Datenbank konnte nicht laden.';return}
+  info.textContent='';
+  const pool=idx.map((x,i)=>i).filter(i=>idx[i][2]>=250);const picks=pickN(pool,5,rng('krill'));
+  const st=P.krill&&P.krill.a?P.krill:{a:[]};
+  const box=el('div');g.append(box);
+  const dots=el('div','dots');g.prepend(dots);
+  async function show(k){
+    box.textContent='';dots.textContent='';picks.forEach((_,i)=>dots.append(el('i',i<k?'on':'')));
+    if(k>=5){const tot=st.a.reduce((s,x)=>s+(x?x.p:0),0);
+      if(!P.krill||!P.krill.done)finish('krill',tot/5,{a:st.a,share:tot+' P',label:' · '+tot+' P'});
+      const sum=st.a.map((x,i)=>(x?x.t+' ('+TIER[x.k].n+')':'–')).join(' · ');doneBox(g,'krill',[tot+' von 500 Krillion-Punkten.',sum]);return}
+    const i=picks[k];const cat=el('div','kcat');const inn=el('div');inn.append(el('small','hint','Kategorie '+(k+1)+' von 5'),el('b',null,idx[i][0]));cat.append(inn);box.append(cat);
+    const rows=await loadCat(idx,i);const M=rows?buildMatcher(rows):null;
+    const form=el('form','row');form.style.marginTop='12px';const inp=el('input');inp.placeholder='Deine Antwort …';inp.setAttribute('autocomplete','off');const b=el('button',null,'Abgeben');form.append(inp,b);box.append(form);
+    const out=el('div','res');box.append(out);inp.focus();
+    form.onsubmit=async e=>{e.preventDefault();const t=inp.value.trim().slice(0,40);if(!t)return;b.disabled=true;out.textContent='Prüfe …';
+      let r=match(M,t);if(!r&&M){const alts=await wd(t);for(const a of alts){const x=match(M,a);if(x){r=x;break}}}
+      b.disabled=false;
+      if(!r){out.textContent='';out.append(el('p','hint','„'+t+'“ steht nicht in der Datenbank. Versuch eine andere Antwort.'));inp.select();beep(200,.2,.06);return}
+      const [name,k2]=M.rows[r.i];const T=TIER[k2];st.a[k]={t,k:k2,p:T.p,n:name};P.krill=Object.assign(P.krill||{},{a:st.a});save();
+      form.hidden=true;out.textContent='';out.className='res pop';
+      const big=el('div','big',t);big.style.fontSize='30px';out.append(big);if(norm2(name)!==norm2(t))out.append(el('div','hint','erkannt als '+name));
+      const tb=el('span','tierb',T.n+' · +'+T.p);tb.style.background=T.c==='holo'?'var(--holo)':T.c;out.append(tb);
+      const gems=pickN(rows.filter(x=>x[1]>=4),4,rng('kg'+k)).map(x=>x[0]);const top=rows.filter(x=>x[1]===0).slice(0,4).map(x=>x[0]);
+      const c1=el('div','chips');top.forEach(x=>c1.append(el('span',null,x)));const c2=el('div','chips');gems.forEach(x=>c2.append(el('span',null,x)));
+      out.append(el('p','hint','Häufig genannt'),c1,el('p','hint','Seltene Perlen'),c2);
+      [523,659,784].forEach((f,j)=>beep(f*(1+k2*.1),.15,.07,ac()?ac().currentTime+j*.08:0));
+      const nx=el('button',null,k<4?'Nächste Kategorie':'Auswertung');nx.style.marginTop='14px';nx.onclick=()=>show(k+1);out.append(nx)};
+  }
+  const first=st.a.length;show(P.krill&&P.krill.done?5:Math.min(first,5));
+}
+function norm2(t){return String(t).toLowerCase().replace(/[^a-z0-9äöüß]/g,'')}
+const BK={};async function loadCat(idx,i){const b=idx[i][1];if(!BK[b])BK[b]=J('data/b'+b+'.json').catch(()=>{delete BK[b];return {}});const bk=await BK[b];return bk[i]||null}
+
+// ============ 4 Fermi ============
+const FQ=[
+['Wie viele Knochen hat ein erwachsener Mensch?',206,'Ein Erwachsener hat 206 Knochen, ein Neugeborenes noch rund 300.'],
+['Wie hoch ist der Eiffelturm mit Antennen, in Metern?',330,'Seit einer neuen Antenne 2022 misst er 330 Meter.'],
+['Wie viele Tasten hat ein normales Klavier?',88,'52 weiße und 36 schwarze Tasten.'],
+['Wie weit ist der Mond im Mittel von der Erde entfernt, in Kilometern?',384400,'Im Mittel etwa 384.400 km.'],
+['Wie viele Staaten sind Mitglied der Vereinten Nationen?',193,'Seit dem Südsudan 2011 sind es 193.'],
+['Wie hoch ist der Mount Everest, in Metern?',8849,'Offiziell 8.848,86 m seit der Vermessung 2020.'],
+['Wie lang ist der Rhein, in Kilometern?',1233,'Rund 1.233 km von der Quelle bis zur Mündung.'],
+['Wie viele Menschen leben in Deutschland?',83.6e6,'Rund 83,6 Millionen (2024).'],
+['Wie viele Menschen leben in Hamburg?',1.9e6,'Rund 1,9 Millionen.'],
+['Wie viele Menschen leben auf der Erde?',8.2e9,'Rund 8,2 Milliarden (2025).'],
+['Wie schnell ist Licht im Vakuum, in Kilometern pro Sekunde?',299792,'Genau 299.792,458 km/s.'],
+['Wie schnell ist Schall in Luft bei 20 °C, in Metern pro Sekunde?',343,'Etwa 343 m/s.'],
+['Wie groß ist die Fläche Deutschlands, in Quadratkilometern?',357588,'Rund 357.600 km².'],
+['Wie viele Sitze hat der Bundestag seit der Wahl 2025?',630,'Durch die Wahlrechtsreform genau 630.'],
+['Wie lang ist die Chinesische Mauer mit allen Abschnitten, in Kilometern?',21196,'Laut chinesischer Vermessung 2012 rund 21.196 km.'],
+['Wie tief ist der Marianengraben an der tiefsten Stelle, in Metern?',10935,'Das Challengertief liegt bei rund 10.935 m.'],
+['Wie oft schlägt ein menschliches Herz ungefähr an einem Tag?',100800,'Bei 70 Schlägen pro Minute rund 100.000-mal.'],
+['Wie viele Sekunden hat ein Jahr (365 Tage)?',31536000,'365 × 24 × 60 × 60 = 31.536.000.'],
+['Wie groß ist der Durchmesser der Erde, in Kilometern?',12742,'Im Mittel 12.742 km.'],
+['Wie weit ist die Sonne von der Erde entfernt, in Kilometern?',149.6e6,'Eine Astronomische Einheit: rund 149,6 Millionen km.'],
+['Wie viele Kilometer Autobahn gibt es in Deutschland?',13200,'Rund 13.200 km.'],
+['Wie hoch ist der Burj Khalifa, in Metern?',828,'828 m, das höchste Gebäude der Welt.'],
+['Wie viele Liter Blut hat ein erwachsener Mensch ungefähr?',5,'Etwa 5 bis 6 Liter.'],
+['Wie lang ist die Elbe, in Kilometern?',1094,'Rund 1.094 km.'],
+['Wie hoch ist die Zugspitze, in Metern?',2962,'2.962 m, Deutschlands höchster Berg.'],
+['Wie viele Menschen leben in China?',1.41e9,'Rund 1,41 Milliarden.'],
+['Wie viele Sprachen werden weltweit gesprochen?',7100,'Laut Ethnologue gut 7.100.'],
+['Wie lang ist der Äquator, in Kilometern?',40075,'40.075 km.'],
+['Wie viele Haare hat ein Mensch ungefähr auf dem Kopf?',100000,'Etwa 100.000, bei Blonden etwas mehr.'],
+['Wie viele Nervenzellen hat das menschliche Gehirn?',86e9,'Rund 86 Milliarden Neuronen.'],
+['Wie viele Bienen leben im Sommer in einem Bienenvolk?',50000,'Etwa 40.000 bis 60.000.'],
+['Wie viele Tonnen wiegt das Stahlgerüst des Eiffelturms?',7300,'Das Metall wiegt rund 7.300 t, alles zusammen etwa 10.000 t.'],
+['Wie viele Länder sind Mitglied der Europäischen Union?',27,'Seit dem Brexit 27.'],
+['Wie alt ist das Universum, in Jahren?',13.8e9,'Rund 13,8 Milliarden Jahre.'],
+['Wie viele Kilometer legt Licht in einem Jahr zurück?',9.46e12,'Ein Lichtjahr: rund 9,46 Billionen km.'],
+['Wie viele Zuschauer passen in den Signal Iduna Park in Dortmund?',81365,'81.365 bei Bundesligaspielen.'],
+['Wie viele Menschen leben in Berlin?',3.7e6,'Rund 3,7 Millionen.'],
+['Wie hoch ist der Turm des Hamburger Michel, in Metern?',132,'132 m.'],
+['Wie viele Brücken hat Hamburg?',2500,'Rund 2.500, mehr als Venedig und Amsterdam zusammen.'],
+['Wie viele Rinder leben in Deutschland?',10.5e6,'Rund 10,5 Millionen (2024).'],
+['Wie viele Liter Bier trinkt ein Mensch in Deutschland im Jahr im Schnitt?',88,'Rund 88 Liter (2023).'],
+['Wie viele Smartphones wurden 2023 weltweit verkauft?',1.17e9,'Rund 1,17 Milliarden laut IDC.'],
+['Wie viele Stunden Video werden pro Minute auf YouTube hochgeladen?',500,'Rund 500 Stunden pro Minute.'],
+['Wie weit ist es Luftlinie von Hamburg nach München, in Kilometern?',612,'Rund 612 km.'],
+['Wie viele Menschen leben im Großraum Tokio?',37e6,'Rund 37 Millionen, die größte Metropolregion der Welt.'],
+['Wie viele Artikel hat die deutschsprachige Wikipedia?',3e6,'Rund 3 Millionen.'],
+['Wie viele Stufen führen im Eiffelturm bis zur Spitze?',1665,'1.665 Stufen.'],
+['Wie viele Inseln gehören zu Indonesien?',17000,'Rund 17.000, je nach Zählung.'],
+['Wie viele Zähne hat ein Erwachsener mit Weisheitszähnen?',32,'32.'],
+['Wie viele Einwohner hat Island?',390000,'Rund 390.000.'],
+['Wie lang ist der Nil, in Kilometern?',6650,'Rund 6.650 km.'],
+['Wie hoch ist der Kilimandscharo, in Metern?',5895,'5.895 m.'],
+['Wie viele Kalorien verbrennt ein Mensch ungefähr pro Tag im Ruhezustand?',1600,'Der Grundumsatz liegt bei etwa 1.400 bis 1.800 kcal.'],
+['Wie viele Tore fielen im WM-Halbfinale 2014 Deutschland gegen Brasilien insgesamt?',8,'7:1 für Deutschland, also 8 Tore.'],
+['Wie viele Studierende hat die Universität Hamburg ungefähr?',40000,'Rund 40.000.'],
+];
+function parseNum(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'');if(!s)return NaN;
+  s=s.replace(/mrd\.?|milliarden?/g,'e9').replace(/mio\.?|millionen?/g,'e6').replace(/tsd\.?|tausend/g,'e3').replace(/billionen?/g,'e12');
+  s=s.replace(/(\d)\.(?=\d{3}(\D|$))/g,'$1').replace(/,/g,'.');
+  if(!/^[0-9+\-*/().e]+$/.test(s))return NaN;
+  try{const v=calc(s);return isFinite(v)?v:NaN}catch(e){return NaN}}
+function calc(s){let i=0;const peek=()=>s[i];const num=()=>{let j=i;while(i<s.length&&/[0-9.e]/.test(s[i])){if(s[i]==='e'&&!/[0-9]/.test(s[i+1]||''))break;i++}const v=parseFloat(s.slice(j,i));if(isNaN(v))throw 0;return v};
+  const fac=()=>{if(peek()==='('){i++;const v=expr();if(s[i]!==')')throw 0;i++;return v}if(peek()==='-'){i++;return -fac()}return num()};
+  const term=()=>{let v=fac();while(peek()==='*'||peek()==='/'){const o=s[i++];const w=fac();v=o==='*'?v*w:v/w}return v};
+  const expr=()=>{let v=term();while(peek()==='+'||peek()==='-'){const o=s[i++];const w=term();v=o==='+'?v+w:v-w}return v};
+  const v=expr();if(i!==s.length)throw 0;return v}
+function Fermi(g){
+  g.append(el('p','hint','Drei Schätzfragen, je ein Versuch, ohne Googeln. Du darfst rechnen, z. B. „84 Mio * 0,3“ oder „365*24“. Gewertet wird, um welchen Faktor du danebenliegst.'));
+  const qs=pickN(FQ.map((q,i)=>i),3,rng('fermi'));const st=P.fermi&&P.fermi.a?P.fermi:{a:[]};
+  const box=el('div');g.append(box);
+  function show(k){box.textContent='';
+    if(k>=3){const fs=st.a.map(x=>x.f);const avg=Math.exp(fs.reduce((a,b)=>a+Math.log(b),0)/3);const sc=Math.round(fs.map(f=>gauss(Math.log(f),Math.log(2.2))).reduce((a,b)=>a+b,0)/3);
+      if(!P.fermi||!P.fermi.done)finish('fermi',sc,{a:st.a,share:avg.toLocaleString('de-DE',{maximumFractionDigits:1})+'×',label:' · Ø '+avg.toLocaleString('de-DE',{maximumFractionDigits:1})+'×'});
+      doneBox(g,'fermi',['Im Schnitt '+avg.toLocaleString('de-DE',{maximumFractionDigits:2})+'-fach daneben.']);return}
+    const [q,ans,info]=FQ[qs[k]];
+    box.append(el('div','hint','Frage '+(k+1)+' von 3'),el('div','fq',q));
+    const form=el('form','row');const inp=el('input');inp.inputMode='text';inp.placeholder='Deine Schätzung';inp.setAttribute('autocomplete','off');const b=el('button',null,'Festlegen');form.append(inp,b);box.append(form);
+    const prev=el('div','calc');box.append(prev);inp.oninput=()=>{const v=parseNum(inp.value);prev.textContent=isNaN(v)?'':'= '+fmt(v)};inp.focus();
+    form.onsubmit=e=>{e.preventDefault();const v=parseNum(inp.value);if(!(v>0)){prev.textContent='Bitte eine positive Zahl';return}
+      const f=Math.max(v/ans,ans/v);st.a[k]={v,f};P.fermi=Object.assign(P.fermi||{},{a:st.a});save();form.hidden=true;prev.hidden=true;
+      const out=el('div','card res pop');const lo=Math.min(v,ans)/3,hi=Math.max(v,ans)*3;const pos=x=>(Math.log(x/lo)/Math.log(hi/lo)*100);
+      const sc=el('div','scale');sc.append(el('div','ax'));[[v,'Du','#ffd166'],[ans,'Richtig','#9dffcf']].forEach(([x,l,c])=>{const m=el('div','mk');m.style.left=pos(x)+'%';m.append(l);const d=el('i');d.style.background=c;m.append(d);sc.append(m)});
+      out.append(el('div','hint','Richtige Antwort'),el('div','big chrome',fmt(ans)),sc,el('p',null,(f<1.005?'Volltreffer!':f.toLocaleString('de-DE',{maximumFractionDigits:2})+'-fach daneben')+' · Du: '+fmt(v)),el('p','hint',info));
+      beep(f<1.25?880:f<2?660:300,.15,.07);
+      const nx=el('button',null,k<2?'Nächste Frage':'Auswertung');nx.onclick=()=>show(k+1);out.append(nx);box.append(out)};
+  }
+  show(P.fermi&&P.fermi.done?3:st.a.length);
+}
+
+// ============ 5 Perceptle ============
+function Percept(g){
+  const names=['Zählen','Flugbahn','Winkel','Takt','Teilen'];
+  const tests=el('div','tests');g.append(tests);
+  const r=rng('percept');const st=P.percept&&P.percept.s?P.percept:{s:[]};
+  const box=el('div');g.append(box);
+  function marks(k){tests.textContent='';names.forEach((n,i)=>tests.append(el('span',i===k?'on':i<k?'dn':'',n+(st.s[i]!=null?' '+st.s[i]:''))))}
+  function canvas(){const c=el('canvas','pc');c.width=800;c.height=600;box.append(c);const x=c.getContext('2d');return [c,x]}
+  const pt=(c,e)=>{const b=c.getBoundingClientRect();return [(e.clientX-b.left)/b.width*c.width,(e.clientY-b.top)/b.height*c.height]};
+  function next(k,score){if(score!=null){st.s[k]=score;P.percept=Object.assign(P.percept||{},{s:st.s});save()}show(k+1)}
+  function result(k,score,text){box.append(el('div','res pop'));const o=box.lastChild;o.append(el('div','big chrome',String(score)),el('p',null,text));const b=el('button',null,k<4?'Nächster Test':'Auswertung');b.onclick=()=>next(k,score);o.append(b);beep(score>80?880:score>50?660:330,.15,.07)}
+  function show(k){box.textContent='';stopAll();marks(k);
+    if(k>=5){const avg=Math.round(st.s.reduce((a,b)=>a+b,0)/5);const grade=avg>=95?'S':avg>=85?'A':avg>=70?'B':avg>=55?'C':avg>=40?'D':'F';
+      if(!P.percept||!P.percept.done)finish('percept',avg,{s:st.s,share:'Note '+grade,label:' · Note '+grade});doneBox(g,'percept',['Note '+grade+' · '+names.map((n,i)=>n+' '+st.s[i]).join(' · ')]);return}
+    if(st.s[k]!=null){next(k);return}
+    [tCount,tTrack,tAngle,tTempo,tSplit][k](k)}
+  function tCount(k){const n=45+Math.floor(r()*41);box.append(el('p','hint','Gleich erscheinen Punkte für zwei Sekunden. Wie viele sind es?'));
+    const [c,x]=canvas();const go=el('button',null,'Start');box.append(go);
+    go.onclick=()=>{go.remove();const pts=[];let tries=0;while(pts.length<n&&tries<5000){tries++;const p=[40+r()*720,40+r()*520];if(pts.every(q=>(q[0]-p[0])**2+(q[1]-p[1])**2>26*26))pts.push(p)}
+      x.fillStyle='#fff';pts.forEach(p=>{x.beginPath();x.arc(p[0],p[1],9,0,7);x.fill()});
+      const t=setTimeout(()=>{x.clearRect(0,0,800,600);const f=el('form','row');const i=el('input');i.inputMode='numeric';i.placeholder='Anzahl';const b=el('button',null,'OK');f.append(i,b);box.append(f);i.focus();
+        f.onsubmit=e=>{e.preventDefault();const v=parseInt(i.value,10);if(!(v>=0))return;f.remove();const err=Math.abs(v-pts.length)/pts.length;result(k,gauss(err,.1),'Es waren '+pts.length+' Punkte, du hast '+v+' gesagt.')}},2000);stoppers.push(()=>clearTimeout(t))}}
+  function tTrack(k){box.append(el('p','hint','Ein Ball fliegt los und verschwindet. Tippe auf den Boden, wo er landen wird.'));
+    const [c,x]=canvas();const go=el('button',null,'Start');box.append(go);
+    const gy=540,x0=60+r()*80,vx=260+r()*220,vy=-(420+r()*200),G=600;const land=x0+vx*(-2*vy/G);const visT=(-2*vy/G)*(.38+r()*.12);
+    const draw=t=>{x.clearRect(0,0,800,600);x.strokeStyle='rgba(255,255,255,.3)';x.beginPath();x.moveTo(0,gy);x.lineTo(800,gy);x.stroke();x.fillStyle='rgba(255,255,255,.25)';for(let s=0;s<=t;s+=.04){x.beginPath();x.arc(x0+vx*s,gy+vy*s+G*s*s/2,2.5,0,7);x.fill()}x.fillStyle='#fff';x.beginPath();x.arc(x0+vx*t,gy+vy*t+G*t*t/2,11,0,7);x.fill()};
+    draw(0);go.onclick=()=>{go.remove();const t0=performance.now();let raf;const loop=n=>{const t=(n-t0)/1000;if(t>=visT){x.clearRect(0,0,800,600);x.strokeStyle='rgba(255,255,255,.3)';x.beginPath();x.moveTo(0,gy);x.lineTo(800,gy);x.stroke();
+        let used=false;c.onpointerdown=e=>{if(used)return;used=true;const [px]=pt(c,e);x.fillStyle='#ffd166';x.fillRect(px-2,gy-30,4,30);x.fillStyle='#9dffcf';x.fillRect(land-2,gy-30,4,30);const err=Math.abs(px-land)/800;result(k,gauss(err,.04),'Daneben um '+Math.round(err*100)+' % der Breite.')};return}
+      draw(t);raf=requestAnimationFrame(loop)};raf=requestAnimationFrame(loop);stoppers.push(()=>cancelAnimationFrame(raf))}}
+  function tAngle(k){const target=Math.round(15+r()*330);box.append(el('p','hint','Ziehe die Linie auf '+target+'°, gegen den Uhrzeigersinn ab der gestrichelten Linie. Loslassen bestätigt.'));
+    const [c,x]=canvas();const cx=400,cy=300,R=220;let ang=0,dragging=false,done=false;
+    const draw=()=>{x.clearRect(0,0,800,600);x.setLineDash([8,8]);x.strokeStyle='rgba(255,255,255,.35)';x.lineWidth=3;x.beginPath();x.moveTo(cx,cy);x.lineTo(cx+R,cy);x.stroke();x.setLineDash([]);x.strokeStyle='#fff';x.lineWidth=5;x.beginPath();x.moveTo(cx,cy);x.lineTo(cx+Math.cos(-ang*Math.PI/180)*R,cy+Math.sin(-ang*Math.PI/180)*R);x.stroke();x.strokeStyle='rgba(255,51,85,.7)';x.lineWidth=3;x.beginPath();x.arc(cx,cy,60,0,-ang*Math.PI/180,true);x.stroke();x.fillStyle='#fff';x.beginPath();x.arc(cx,cy,7,0,7);x.fill()};
+    const upd=e=>{const [px,py]=pt(c,e);let a=Math.atan2(-(py-cy),px-cx)*180/Math.PI;if(a<0)a+=360;ang=a;draw()};
+    c.onpointerdown=e=>{if(done)return;dragging=true;c.setPointerCapture(e.pointerId);upd(e)};c.onpointermove=e=>{if(dragging&&!done)upd(e)};
+    c.onpointerup=()=>{if(!dragging||done)return;dragging=false;done=true;let err=Math.abs(ang-target);err=Math.min(err,360-err);result(k,gauss(err,8),'Du hattest '+Math.round(ang)+'°, Ziel war '+target+'°.')};draw()}
+  function tTempo(k){const bpm=80+Math.floor(r()*41);const iv=60/bpm;box.append(el('p','hint','Du hörst 4 Schläge ('+bpm+' BPM). Tippe mit und halte den Takt danach für 8 stille Schläge.'));
+    const tb=el('button','tapbtn','Start');box.append(tb);const info=el('div','toast');box.append(info);let t0=null,taps=[],state='idle';
+    const c=()=>ac();
+    tb.onclick=()=>{const a=c();if(!a){info.textContent='Ton nicht verfügbar';return}
+      if(state==='idle'){state='run';tb.textContent='Tippen';t0=a.currentTime+.6;for(let i=0;i<4;i++)beep(i===0?1320:990,.06,.2,t0+i*iv);info.textContent='Hör zu und tippe mit …';return}
+      if(state==='run'){const t=a.currentTime;taps.push(t);const nBeat=Math.round((t-t0)/iv);if(taps.length>=4&&info.textContent!=='Weiter im Takt …')info.textContent='Weiter im Takt …';
+        const silent=taps.filter(x=>x>t0+3.5*iv);if(silent.length>=8){state='done';tb.disabled=true;
+          const offs=silent.slice(0,8).map(x=>{const b=Math.round((x-t0)/iv);return (x-(t0+b*iv))*1000});const drift=offs.reduce((s,v)=>s+v,0)/offs.length;const jit=Math.sqrt(offs.reduce((s,v)=>s+(v-drift)**2,0)/offs.length);
+          info.textContent='';const err=Math.sqrt(drift*drift+jit*jit);result(k,gauss(err,60),'Abweichung im Schnitt '+Math.round(Math.abs(drift))+' ms, Schwankung '+Math.round(jit)+' ms.')}}}}
+  function tSplit(k){const fr=[[1,4],[1,3],[2,5],[3,5],[2,3],[3,4],[1,5],[4,5],[3,8],[5,8]][Math.floor(r()*10)];const fromRight=r()<.5;const target=fromRight?1-fr[0]/fr[1]:fr[0]/fr[1];
+    box.append(el('p','hint','Markiere '+fr[0]+'/'+fr[1]+' der Strecke von '+(fromRight?'rechts':'links')+'. Loslassen bestätigt.'));
+    const [c,x]=canvas();const L=80,Rr=720,y=300;let pos=null,done=false;
+    const draw=()=>{x.clearRect(0,0,800,600);x.strokeStyle='#fff';x.lineWidth=6;x.beginPath();x.moveTo(L,y);x.lineTo(Rr,y);x.stroke();[L,Rr].forEach(p=>{x.fillRect(p-3,y-22,6,44)});if(pos!=null){x.fillStyle='#ffd166';x.fillRect(pos-3,y-40,6,80)}x.fillStyle='#fff'};
+    const upd=e=>{const [px]=pt(c,e);pos=Math.max(L,Math.min(Rr,px));draw()};
+    c.onpointerdown=e=>{if(done)return;c.setPointerCapture(e.pointerId);upd(e)};c.onpointermove=e=>{if(e.buttons&&!done)upd(e)};
+    c.onpointerup=()=>{if(pos==null||done)return;done=true;const f=(pos-L)/(Rr-L);x.fillStyle='#9dffcf';x.fillRect(L+target*(Rr-L)-3,y-40,6,80);const err=Math.abs(f-target);result(k,gauss(err,.05),'Daneben um '+(err*100).toFixed(1)+' % der Strecke.')};draw()}
+  show(P.percept&&P.percept.done?5:st.s.length);
+}
+
+// ============ 6 Magnitudle ============
+const OBJ=[['🐜','Ameise',.005],['🐝','Biene',.015],['🍓','Erdbeere',.04],['🪙','1-Euro-Münze',.023],['🥚','Hühnerei',.06],['🍎','Apfel',.08],['🎾','Tennisball',.067],['☕','Kaffeetasse',.1],['📱','Smartphone',.15],['🍌','Banane',.19],['⚽','Fußball',.22],['🍕','Pizza',.3],['🐈','Katze (Körper)',.46],['🐕','Labrador (Schulterhöhe)',.57],['🥖','Baguette',.65],['🎸','Gitarre',1.0],['🦩','Flamingo',1.3],['🧍','Mensch',1.75],['🚲','Fahrrad',1.75],['🚪','Tür',2.0],['🐘','Afrikanischer Elefant (Schulterhöhe)',3.3],['🚗','Auto (Länge)',4.5],['🦒','Giraffe',5.2],['🐊','Nilkrokodil',4.5],['🏠','Einfamilienhaus',9],['🚌','Linienbus (Länge)',12],['🦖','T-Rex (Länge)',12.3],['🌳','Eiche',25],['🐋','Blauwal',25],['✈️','Airbus A380 (Länge)',73],['🗽','Freiheitsstatue mit Sockel',93],['⛪','Hamburger Michel',132],['🗼','Eiffelturm',330],['🚢','Containerschiff (Länge)',400]];
+function Magni(g){
+  g.append(el('p','hint','Fünf Runden: Zieh das rechte Objekt auf die richtige Größe im Vergleich zum linken. Gemessen wird die längste Seite.'));
+  const r=rng('magni');const rounds=[];
+  while(rounds.length<5){const a=Math.floor(r()*OBJ.length),b=Math.floor(r()*OBJ.length);if(a===b)continue;const ratio=OBJ[b][2]/OBJ[a][2];if(ratio<1/12||ratio>12||Math.abs(Math.log(ratio))<.25)continue;if(rounds.some(x=>x[0]===a&&x[1]===b))continue;rounds.push([a,b])}
+  const st=P.magni&&P.magni.s?P.magni:{s:[]};const dots=el('div','dots');g.append(dots);const box=el('div');g.append(box);
+  function show(k){box.textContent='';dots.textContent='';rounds.forEach((_,i)=>dots.append(el('i',i<k?'on':'')));
+    if(k>=5){const avg=Math.round(st.s.reduce((a,b)=>a+b,0)/5);if(!P.magni||!P.magni.done)finish('magni',avg,{s:st.s,share:String(avg)});doneBox(g,'magni',['Runden: '+st.s.join(' · ')]);return}
+    const [a,b]=rounds[k];const A=OBJ[a],B=OBJ[b];
+    box.append(el('p',null,'Wie groß ist „'+B[1]+'“ im Vergleich zu „'+A[1]+'“?'));
+    const stage=el('div','stage');stage.append(el('div','gr'));box.append(stage);
+    const H=()=>stage.clientHeight-70;const W=()=>stage.clientWidth;
+    const ratio=B[2]/A[2];const refPx=Math.min(140,H()/Math.max(1,ratio))*1;let refH=Math.max(16,Math.min(150,ratio>1?H()/ratio*0.9:140));
+    const mk=(o,x)=>{const d=el('div','obj');const s=el('span','em',o[0]);d.append(s);d.style.left=x+'%';d.style.transform='translateX(-50%)';stage.append(d);const l=el('div','lab',o[1]);l.style.left=x+'%';stage.append(l);return s};
+    const ea=mk(A,28),eb=mk(B,70);ea.style.fontSize=refH+'px';
+    const maxPx=H(),minPx=4;const sl=el('input');sl.type='range';sl.min='0';sl.max='1000';sl.id='magSl';sl.setAttribute('aria-label','Größe');
+    const toPx=v=>minPx*Math.pow(maxPx/minPx,v/1000);const start=Math.round(r()*1000);sl.value=String(start);
+    const setB=()=>{eb.style.fontSize=toPx(+sl.value)+'px'};setB();sl.oninput=setB;box.append(sl);
+    const b2=el('button',null,'Festlegen');box.append(b2);
+    b2.onclick=()=>{const gpx=toPx(+sl.value);const truePx=refH*ratio;const err=Math.abs(Math.log(gpx/truePx));const sc=gauss(err,Math.log(1.35));st.s[k]=sc;P.magni=Object.assign(P.magni||{},{s:st.s});save();sl.disabled=true;b2.remove();
+      if(!RM.matches){eb.style.transition='font-size 500ms cubic-bezier(.23,1,.32,1)'}eb.style.fontSize=truePx+'px';
+      const f=gpx/truePx;const out=el('div','res pop');out.append(el('div','big chrome',String(sc)),el('p',null,(f>1?'Zu groß':'Zu klein')+' um Faktor '+Math.max(f,1/f).toLocaleString('de-DE',{maximumFractionDigits:2})+'. „'+B[1]+'“ ist etwa '+ratio.toLocaleString('de-DE',{maximumFractionDigits:2})+'-mal so groß wie „'+A[1]+'“.'));
+      const nx=el('button',null,k<4?'Nächste Runde':'Auswertung');nx.onclick=()=>show(k+1);out.append(nx);box.append(out);beep(sc>80?880:sc>50?660:330,.15,.07)};
+  }
+  show(P.magni&&P.magni.done?5:st.s.length);
+}
+
+renderHub();
+}
+</script>
+</body></html>

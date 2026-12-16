@@ -219,6 +219,7 @@ footer a{color:#a7aab2}
       <div class="card stack"><h2>Raum erstellen</h2><p class="hint">Du wählst Spiel und Regeln, die anderen kommen per Link oder Code.</p><button id="bHost">Raum erstellen</button></div>
       <div class="card stack"><h2>Beitreten</h2><div class="row"><input id="cIn" maxlength="4" placeholder="CODE" style="text-transform:uppercase;flex:1 1 90px"><button class="ghost" id="bJoin">Rein</button></div></div>
       <div class="card stack"><h2>Ein Gerät</h2><p class="hint">Alle sitzen zusammen und reichen ein Handy weiter.</p><button class="ghost" id="bLocal">Spieler eintragen</button></div>
+      <a class="card stack" href="daily.html" style="text-decoration:none;color:inherit;display:block"><h2>Daily</h2><p class="hint">Sechs Tagesrätsel: Wörtle, Länderreise, Krillion, Fermi, Perceptle, Magnitudle.</p><span class="chrome" style="font-family:var(--disp);font-weight:800">Heute spielen →</span></a>
     </div>
     <div class="err" id="onErr" style="margin-top:10px" aria-live="polite"></div>
     <div class="card stats" id="stats" hidden></div>
@@ -344,7 +345,7 @@ function match(M,text){
   const n=norm(text);
   if(/^[a-z0-9]{2,6}$/.test(n)&&M.acr.has(n))return {i:M.acr.get(n),how:'acr'};
   if(n.length>=4){const max=n.length<=6?1:n.length<=10?2:3;let best=-1,bd=max+1;for(const k of M.keys){if(Math.abs(k.length-n.length)>max)continue;const d=dl(n,k,max);if(d<bd){bd=d;best=M.m.get(k);if(d<=1)break}}if(best>=0)return {i:best,how:'typo'}}
-  if(w.length===1&&w[0].length>=4){let c=M.wi.get(w[0])||(w[0].endsWith('s')?M.wi.get(w[0].slice(0,-1)):null);if(c&&c.length){let b=c[0];for(const x of c)if(M.rows[x][1]<M.rows[b][1])b=x;return {i:b,how:'part'}}}
+  if(w.length===1&&w[0].length>=5){let c=M.wi.get(w[0])||(w[0].endsWith('s')?M.wi.get(w[0].slice(0,-1)):null);if(c&&c.length){let b=c[0];for(const x of c)if(M.rows[x][1]<M.rows[b][1])b=x;return {i:b,how:'part'}}}
   return null}
 function lookup(M,t){const r=match(M,t);return r?r.i:-1}
 const wdCache=new Map();
