@@ -27,7 +27,7 @@ Jeden Morgen (gegen 6:45 Uhr Berliner Zeit) entsteht `data/daily/<datum>.json`. 
   ]},
   "perceptle": "<aus raw unverändert übernehmen: variant, items, sigma>",
   "magnitudle": {"rounds": [
-    {"t": {"n": "Neptun", "e": "🔵", "m": 49528000, "f": "Äquatordurchmesser: 49.528 km"}, "r": {"n": "Jupiter", "e": "🪐", "m": 142984000}}
+    {"t": {"n": "Neptun", "e": "🔵", "i": "mdi:circle", "h": 1, "m": 49528000, "f": "Äquatordurchmesser: 49.528 km"}, "r": {"n": "Jupiter", "e": "🪐", "i": "mdi:circle", "h": 1, "m": 142984000}}
   ]}
 }
 ```
@@ -39,6 +39,7 @@ Jeden Morgen (gegen 6:45 Uhr Berliner Zeit) entsteht `data/daily/<datum>.json`. 
 - **krillion**: alle Prompts aus raw, Reihenfolge beibehalten. Pro Prompt 50–120 gültige Antworten. Format `[Anzeigename, Stufe, [Aliase]]`. Anzeigename bevorzugt deutsch, Aliase enthalten englische Namen, gängige Schreibweisen und Abkürzungen. Stufen nach geschätzter Häufigkeit unter Spielenden: 0 Plankton (die offensichtlichsten 4–8), 2 Schulwissen (geläufig), 3 Selten, 4 Deep Cut (Kenner), 5 One in a Krillion (sehr obskur, aber eindeutig gültig). Stufe 1 nicht verwenden. Bedingungen im Prompt (z. B. „englischer Name endet nicht auf -an“) streng einhalten und im deutschen Text erklären.
 - **fermi**: drei Fragen aus raw. Imperiale Einheiten in metrische umrechnen (Antwort und Rechenweg), US-Bezüge beibehalten, aber verständlich machen.
 - **perceptle**: das Objekt `perceptle` aus raw 1:1 kopieren.
-- **magnitudle**: je Runde `t` = target (zu schätzen), `r` = reference. `n` deutscher Name (Zusatz aus `sub` in Klammern, falls hilfreich), `e` ein passendes Emoji, `m` = `realM` aus raw, `f` = Fakt auf Deutsch mit metrischen Einheiten.
+- **magnitudle**: je Runde `t` = target (zu schätzen), `r` = reference. `n` deutscher Name (Zusatz aus `sub` in Klammern, falls hilfreich), `m` = `realM` aus raw, `h` = 1 wenn `horiz` in raw true ist (dann wird die Länge verglichen, sonst die Höhe), `f` = Fakt auf Deutsch mit metrischen Einheiten, `e` = passendes Emoji (nur Ersatz).
+  - `i` = Iconify-Icon-ID für die Silhouette. Suchen mit `curl -s "https://api.iconify.design/search?query=<englischer begriff>&limit=30"`. Nur gefüllte Icons aus frei lizenzierten Sets nehmen: game-icons, pinhead, mingcute (…-fill), mdi, material-symbols, healthicons, iconoven, uix-solid, twemoji, fluent-emoji-flat, noto. Bevorzugt die ganze Form in Seitenansicht (ganzer Körper statt Kopf, ganzes Bauwerk). Planeten, Kugeln, Münzen, Kekse: `mdi:circle`. Prüfen, dass `https://api.iconify.design/<set>/<name>.svg` 200 liefert.
 
 Fällt eine Quelle aus, den Abschnitt weglassen. Die Seite spielt dann für dieses Spiel ein eigenes Rätsel.
