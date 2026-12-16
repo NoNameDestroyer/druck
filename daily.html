@@ -125,6 +125,7 @@ footer a{color:#a7aab2}
   <section id="hub">
     <h1 class="chrome">Daily</h1>
     <div class="date" id="today"></div>
+    <div class="card" id="srcBox" style="margin-bottom:14px" hidden></div>
     <div class="hub" id="tiles"></div>
     <div class="card total" id="total" hidden></div>
     <footer>Eigene Nachbauten nach Wordle, Travle, Krillion, Fermi, Perceptle und Magnitudle. Krillion-Kategorien und Antworten aus dem Krillion-Antwortarchiv und dem <a href="https://github.com/StruggleYang/krillion-dataset">Krillion Daily Dive Dataset</a> (CC BY 4.0). Karte: Natural Earth über world-atlas. Wortliste: FrequencyWords (hermitdave). Inoffiziell.</footer>
@@ -145,19 +146,19 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)');
 const DAY=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 $('#today').textContent=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
-function rng(key){let a=hash(DAY+'|'+key);return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function rng(key){let a=hash(DDATE+'|'+key);return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const pickN=(arr,n,r)=>{const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)};
 const gauss=(e,tol)=>Math.round(100*Math.exp(-.5*(e/tol)**2));
 const fmt=n=>{const a=Math.abs(n);if(a>=1e9)return (n/1e9).toLocaleString('de-DE',{maximumFractionDigits:2})+' Mrd.';if(a>=1e6)return (n/1e6).toLocaleString('de-DE',{maximumFractionDigits:2})+' Mio.';return n.toLocaleString('de-DE',{maximumFractionDigits:2})};
 // ---------- Fortschritt ----------
-const PK='daily-'+DAY;let P=store.get(PK,{});
+let DDATE=DAY,PK='daily-'+DAY,P=store.get(PK,{}),D=null;
 function save(){store.set(PK,P)}
 // ---------- Ton ----------
 let AC=null;function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==='suspended')AC.resume().catch(()=>{});return AC}
 function beep(f,d,vol,when){const c=ac();if(!c)return;const t=when||c.currentTime;const o=c.createOscillator(),g=c.createGain();o.frequency.value=f;o.type='sine';g.gain.setValueAtTime(vol||.12,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(c.destination);o.start(t);o.stop(t+d)}
 
 // ---------- Spiele ----------
-const GAMES=[
+let GAMES=[
  {id:'wort',name:'Wörtle',desc:'Ein Wort, fünf Buchstaben, sechs Versuche',ic:'W'},
  {id:'reise',name:'Länderreise',desc:'Über Nachbarländer von A nach B',ic:'R'},
  {id:'krill',name:'Krillion',desc:'Fünf Kategorien, je seltener desto besser',ic:'K'},
@@ -165,6 +166,14 @@ const GAMES=[
  {id:'percept',name:'Perceptle',desc:'Fünf Wahrnehmungstests',ic:'P'},
  {id:'magni',name:'Magnitudle',desc:'Größen im Vergleich schätzen',ic:'M'},
 ];
+function realGames(){if(!D)return;GAMES=[
+ {id:'wort',name:'Wordle',desc:D.wordle?'Das NYT-Wordle von heute (englisches Wort), mit deutschem Hinweis':'Ein deutsches Wort mit fünf Buchstaben',ic:'W'},
+ {id:'reise',name:'Travle',desc:D.travle?'Heute: '+(D.travle.de_from||D.travle.from)+' → '+(D.travle.de_to||D.travle.to):'Über Nachbarländer von A nach B',ic:'R'},
+ {id:'krill',name:'Krillion',desc:D.krillion?'Die 7 Kategorien von heute, je seltener desto besser':'Fünf Kategorien, je seltener desto besser',ic:'K'},
+ {id:'fermi',name:'Fermi',desc:D.fermi?'Die 3 Schätzfragen von Fermi.gg heute':'Drei Schätzfragen, ein Versuch',ic:'F'},
+ {id:'percept',name:'Perceptle',desc:D.perceptle?'Die 5 Tests von heute, exakt wie im Original':'Fünf Wahrnehmungstests',ic:'P'},
+ {id:'magni',name:'Magnitudle',desc:D.magnitudle?'Size It Up von heute: 5 echte Vergleiche':'Größen im Vergleich schätzen',ic:'M'},
+]}
 function icon(id){const s='<svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ch'+id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".48" stop-color="#8a8e97"/><stop offset=".52" stop-color="#2c2e34"/><stop offset="1" stop-color="#e6e7eb"/></linearGradient></defs>';
   const f='url(#ch'+id+')';
   const body={wort:`<rect x="4" y="14" width="12" height="12" rx="3" fill="${f}"/><rect x="18" y="14" width="12" height="12" rx="3" fill="#9dffcf"/><rect x="32" y="14" width="12" height="12" rx="3" fill="#ffd166"/><rect x="4" y="28" width="12" height="6" rx="2" fill="#3a3b42"/>`,
@@ -207,33 +216,38 @@ async function Wort(g){
   const toast=el('div','toast','Lade Wortliste …');g.append(toast);
   let W;try{W=await J('data/words.json')}catch(e){toast.textContent='Wortliste konnte nicht laden.';return}
   const bad=new Set(['arsch','fotze','titte','nutte','huren','wichs','ficke','fickt','pisse','kacke','scheiß','geile','geiler','penis','nackt','tötet','töten','mörde','leich']);
-  const pool=W.a.filter(w=>!bad.has(w));const target=pool[Math.floor(rng('wort')()*pool.length)];const allowed=new Set(W.g);
+  const pool=W.a.filter(w=>!bad.has(w));let target=pool[Math.floor(rng('wort')()*pool.length)];let allowed=new Set(W.g);const EN=!!(D&&D.wordle&&/^[a-z]{5}$/.test(D.wordle.word));
+  if(EN){target=D.wordle.word;try{const ew=await J('data/en_words.json');allowed=new Set(ew)}catch(e){allowed=new Set([target])}allowed.add(target);
+    g.querySelector('.hint').textContent='Das Wordle der New York Times von heute. Das Wort ist englisch, Raten geht nur mit englischen Wörtern. Grün = richtige Stelle, Gelb = kommt vor, Grau = nicht drin.';
+    const hb=el('button','ghost wh','Deutschen Hinweis zeigen (−10)');hb.style.cssText='min-height:38px;padding:6px 12px;font-size:14px;display:block;margin:0 auto';const ht=el('p','hint');ht.style.textAlign='center';
+    const showH=()=>{hb.remove();ht.textContent='Hinweis: '+(D.wordle.hint||'')+(D.wordle.de?' · Auf Deutsch: '+D.wordle.de.slice(0,1)+'…':'')};
+    hb.onclick=()=>{P.wort=Object.assign(P.wort||{},{hint:true});save();showH()};g.append(hb,ht);if(P.wort&&P.wort.hint)showH()}
   const st=P.wort&&P.wort.rows?P.wort:{rows:[]};
   toast.textContent='';
   const grid=el('div','wgrid');const rows=[];for(let r=0;r<6;r++){const row=el('div','wrow');const cs=[];for(let c=0;c<5;c++){const x=el('div','wc');row.append(x);cs.push(x)}grid.append(row);rows.push({row,cs})}
   g.append(grid);
   const kb=el('div','kb');const keys={};
-  ['qwertzuiopü','asdfghjklöä','⏎yxcvbnm⌫'].forEach(line=>{const r=el('div','kr');for(const ch of line){const b=el('button',ch==='⏎'||ch==='⌫'?'w':'',ch==='⏎'?'Enter':ch==='⌫'?'⌫':ch);b.type='button';b.onclick=()=>key(ch==='⏎'?'Enter':ch==='⌫'?'Backspace':ch);r.append(b);if(ch.length===1&&ch!=='⏎'&&ch!=='⌫')keys[ch]=b}kb.append(r)});
+  (EN?['qwertyuiop','asdfghjkl','⏎zxcvbnm⌫']:['qwertzuiopü','asdfghjklöä','⏎yxcvbnm⌫']).forEach(line=>{const r=el('div','kr');for(const ch of line){const b=el('button',ch==='⏎'||ch==='⌫'?'w':'',ch==='⏎'?'Enter':ch==='⌫'?'⌫':ch);b.type='button';b.onclick=()=>key(ch==='⏎'?'Enter':ch==='⌫'?'Backspace':ch);r.append(b);if(ch.length===1&&ch!=='⏎'&&ch!=='⌫')keys[ch]=b}kb.append(r)});
   g.append(kb);
   let cur='';const over=()=>st.rows.length>=6||st.rows.some(r=>r===target);
   function score(guess){const res=Array(5).fill('x');const t=target.split('');const gs=guess.split('');gs.forEach((c,i)=>{if(c===t[i]){res[i]='g';t[i]=null}});gs.forEach((c,i)=>{if(res[i]==='g')return;const j=t.indexOf(c);if(j>=0){res[i]='y';t[j]=null}});return res}
   const rank={x:0,y:1,g:2};
   function paint(animRow){rows.forEach((R,ri)=>{const word=st.rows[ri];R.cs.forEach((c,ci)=>{c.className='wc';c.style.animationDelay='';if(word){const res=score(word);c.textContent=word[ci];c.classList.add(res[ci]);if(ri===animRow&&!RM.matches){c.classList.add('flip');c.style.animationDelay=(ci*120)+'ms'}}else if(ri===st.rows.length){c.textContent=cur[ci]||'';if(cur[ci])c.classList.add('f')}else c.textContent=''})});
     const best={};st.rows.forEach(w=>{score(w).forEach((r,i)=>{const ch=w[i];if(!best[ch]||rank[r]>rank[best[ch]])best[ch]=r})});for(const ch in keys){keys[ch].className=best[ch]||''}}
-  function end(){const won=st.rows.includes(target);const n=st.rows.indexOf(target)+1;const sc=won?[100,92,82,68,52,36][n-1]:0;
+  function end(){const won=st.rows.includes(target);const n=st.rows.indexOf(target)+1;let sc=won?[100,92,82,68,52,36][n-1]:0;if(won&&P.wort&&P.wort.hint)sc-=10;
     if(!P.wort||!P.wort.done){finish('wort',sc,{rows:st.rows,share:won?n+'/6':'X/6',label:won?' · '+n+'/6':' · X/6'})}
-    kb.hidden=true;doneBox(g,'wort',[won?'Gelöst in '+n+' Versuch'+(n>1?'en':'')+'.':'Das Wort war „'+target.toUpperCase()+'“.'])}
+    kb.hidden=true;g.querySelectorAll('.wh').forEach(x=>x.remove());const tr=EN&&D.wordle.de?' Auf Deutsch: '+D.wordle.de+'.':'';doneBox(g,'wort',[(won?'Gelöst in '+n+' Versuch'+(n>1?'en':'')+'.':'Das Wort war „'+target.toUpperCase()+'“.')+tr])}
   function key(k){if(over())return;
     if(k==='Enter'){if(cur.length<5){toast.textContent='Zu kurz';shake();return}if(!allowed.has(cur)){toast.textContent='Nicht in der Wortliste';shake();return}
       st.rows.push(cur);cur='';toast.textContent='';P.wort=Object.assign(P.wort||{},{rows:st.rows});save();paint(st.rows.length-1);
       const res=score(st.rows[st.rows.length-1]);res.forEach((r,i)=>setTimeout(()=>beep(r==='g'?880:r==='y'?660:330,.08,.06),i*120));
       if(over())setTimeout(end,RM.matches?0:800);return}
     if(k==='Backspace'){cur=cur.slice(0,-1);paint();return}
-    if(/^[a-zäöü]$/.test(k)&&cur.length<5){cur+=k;paint()}}
+    if((EN?/^[a-z]$/:/^[a-zäöü]$/).test(k)&&cur.length<5){cur+=k;paint()}}
   function shake(){const R=rows[st.rows.length];if(!R)return;R.row.classList.remove('shake');void R.row.offsetWidth;R.row.classList.add('shake')}
   const onKey=e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key==='Enter'||e.key==='Backspace'?e.key:e.key.toLowerCase();if(k==='Enter'||k==='Backspace'||/^[a-zäöü]$/.test(k)){e.preventDefault();key(k)}};
   document.addEventListener('keydown',onKey);stoppers.push(()=>document.removeEventListener('keydown',onKey));
-  paint();if(P.wort&&P.wort.done){kb.hidden=true;doneBox(g,'wort',[P.wort.share==='X/6'?'Das Wort war „'+target.toUpperCase()+'“.':'Gelöst: '+P.wort.share])}else if(over())end();
+  paint();if(P.wort&&P.wort.done){kb.hidden=true;doneBox(g,'wort',[(P.wort.share==='X/6'?'Das Wort war „'+target.toUpperCase()+'“.':'Gelöst: '+P.wort.share)+(EN&&D.wordle.de?' Auf Deutsch: '+D.wordle.de+'.':'')])}else if(over())end();
 }
 
 // ============ 2 Länderreise ============
@@ -246,7 +260,12 @@ async function Reise(g){
   const N=C.length;const bfs=(s,allowed)=>{const d=Array(N).fill(-1);d[s]=0;const q=[s];while(q.length){const u=q.shift();for(const v of C[u].nb){if(d[v]<0&&(!allowed||allowed.has(v))){d[v]=d[u]+1;q.push(v)}}}return d};
   const r=rng('reise');let start,goal,dist;
   const cand=C.map((c,i)=>i).filter(i=>C[i].nb.length>0);
-  for(let tries=0;tries<500;tries++){start=cand[Math.floor(r()*cand.length)];dist=bfs(start);const ok=cand.filter(i=>dist[i]>=3&&dist[i]<=6);if(ok.length){goal=ok[Math.floor(r()*ok.length)];break}}
+  const EN2={'United States':'United States of America','USA':'United States of America','Czech Republic':'Czechia','Democratic Republic of the Congo':'Dem. Rep. Congo','DR Congo':'Dem. Rep. Congo','Republic of the Congo':'Congo','Central African Republic':'Central African Rep.','South Sudan':'S. Sudan','Bosnia and Herzegovina':'Bosnia and Herz.','Dominican Republic':'Dominican Rep.','Equatorial Guinea':'Eq. Guinea','Eswatini':'eSwatini','Ivory Coast':"Côte d'Ivoire",'North Macedonia':'Macedonia','Western Sahara':'W. Sahara','East Timor':'Timor-Leste','Solomon Islands':'Solomon Is.'};
+  const byEn=n=>{if(!n)return -1;const t=EN2[n]||n;let i=C.findIndex(c=>c.en===t);if(i<0)i=C.findIndex(c=>c.en.toLowerCase()===t.toLowerCase());return i};
+  let real=false;
+  if(D&&D.travle){const a=byEn(D.travle.from),b=byEn(D.travle.to);if(a>=0&&b>=0){const dd=bfs(a);if(dd[b]>=2){start=a;goal=b;dist=dd;real=true}}}
+  if(!real)for(let tries=0;tries<500;tries++){start=cand[Math.floor(r()*cand.length)];dist=bfs(start);const ok=cand.filter(i=>dist[i]>=3&&dist[i]<=6);if(ok.length){goal=ok[Math.floor(r()*ok.length)];break}}
+  if(real)g.querySelector('.hint').textContent='Das Travle von heute. Reise über Nachbarländer vom Start zum Ziel. Grün = auf einem kürzesten Weg, Orange = knapp daneben, Rot = großer Umweg.';
   const dg=bfs(goal);const L=dist[goal];const opt=L-1;const onPath=i=>dist[i]>=0&&dg[i]>=0&&dist[i]+dg[i]===L;
   const near=i=>!onPath(i)&&C[i].nb.some(onPath);
   const maxG=opt+5;
@@ -321,23 +340,28 @@ async function Krill(g){
   const info=el('div','toast','Lade Datenbank …');g.append(info);
   let idx;try{idx=await J('data/index.json');try{const gl=await J('data/gloss.json');GLOSS=new Map(Object.entries(gl))}catch(e){}}catch(e){info.textContent='Datenbank konnte nicht laden.';return}
   info.textContent='';
-  const pool=idx.map((x,i)=>i).filter(i=>idx[i][2]>=250);const picks=pickN(pool,5,rng('krill'));
+  const REAL=!!(D&&D.krillion&&D.krillion.prompts&&D.krillion.prompts.length);
+  const pool=idx.map((x,i)=>i).filter(i=>idx[i][2]>=250);const picks=REAL?D.krillion.prompts.map((_,i)=>-1-i):pickN(pool,5,rng('krill'));const NP=picks.length;
+  if(REAL)g.querySelector('.hint').textContent='Die '+NP+' Kategorien von Krillion heute, je eine Antwort. Je seltener, desto mehr Punkte: Plankton 10 · Zu clever 15 · Schulwissen 30 · Selten 60 · Deep Cut 85 · One in a Krillion 100. Jeder Punkt lässt dich 10 Meter tiefer tauchen. Deutsch oder Englisch, beides zählt.';
   const st=P.krill&&P.krill.a?P.krill:{a:[]};
   const box=el('div');g.append(box);
   const dots=el('div','dots');g.prepend(dots);
   async function show(k){
     box.textContent='';dots.textContent='';picks.forEach((_,i)=>dots.append(el('i',i<k?'on':'')));
-    if(k>=5){const tot=st.a.reduce((s,x)=>s+(x?x.p:0),0);
-      if(!P.krill||!P.krill.done)finish('krill',tot/5,{a:st.a,share:tot+' P',label:' · '+tot+' P'});
-      const sum=st.a.map((x,i)=>(x?x.t+' ('+TIER[x.k].n+')':'–')).join(' · ');doneBox(g,'krill',[tot+' von 500 Krillion-Punkten.',sum]);return}
-    const i=picks[k];const cat=el('div','kcat');const inn=el('div');inn.append(el('small','hint','Kategorie '+(k+1)+' von 5'),el('b',null,idx[i][0]));cat.append(inn);box.append(cat);
-    const rows=await loadCat(idx,i);const M=rows?buildMatcher(rows):null;
+    const depth=st.a.reduce((s,x)=>s+(x?x.p:0),0);
+    if(k>=NP){const tot=depth;
+      if(!P.krill||!P.krill.done)finish('krill',tot/NP,{a:st.a,share:tot+' P · '+(tot*10)+' m',label:' · '+tot+' P'});
+      const sum=st.a.map((x,i)=>(x?x.t+' ('+TIER[x.k].n+')':'–')).join(' · ');doneBox(g,'krill',[tot+' von '+NP*100+' Krillion-Punkten · '+(tot*10).toLocaleString('de-DE')+' m tief getaucht.',sum]);return}
+    const i=picks[k];const cat=el('div','kcat');const inn=el('div');const qtxt=REAL?D.krillion.prompts[k].de:idx[i][0];inn.append(el('small','hint','Kategorie '+(k+1)+' von '+NP+(REAL?' · '+(depth*10).toLocaleString('de-DE')+' m tief':'')),el('b',null,qtxt));if(REAL)inn.append(el('small','hint','Original: '+D.krillion.prompts[k].en));cat.append(inn);box.append(cat);
+    let rows,M;
+    if(REAL){const A=D.krillion.prompts[k].answers||[];rows=A.map(a=>[a[0],a[1]]);M=buildMatcher(rows);A.forEach((a,ii)=>{(a[2]||[]).forEach(al=>{for(const v of variants(al)){if(!M.m.has(v)){M.m.set(v,ii);M.keys.push(v)}}})})}
+    else{rows=await loadCat(idx,i);M=rows?buildMatcher(rows):null}
     const form=el('form','row');form.style.marginTop='12px';const inp=el('input');inp.placeholder='Deine Antwort …';inp.setAttribute('autocomplete','off');const b=el('button',null,'Abgeben');form.append(inp,b);box.append(form);
     const out=el('div','res');box.append(out);inp.focus();
     form.onsubmit=async e=>{e.preventDefault();const t=inp.value.trim().slice(0,40);if(!t)return;b.disabled=true;out.textContent='Prüfe …';
       let r=match(M,t);if(!r&&M){const alts=await wd(t);for(const a of alts){const x=match(M,a);if(x){r=x;break}}}
       b.disabled=false;
-      if(!r){out.textContent='';out.append(el('p','hint','„'+t+'“ steht nicht in der Datenbank. Versuch eine andere Antwort.'));inp.select();beep(200,.2,.06);return}
+      if(!r){out.textContent='';out.append(el('p','hint','„'+t+'“ steht nicht in der Antwortliste. Versuch eine andere Antwort.'));inp.select();beep(200,.2,.06);return}
       const [name,k2]=M.rows[r.i];const T=TIER[k2];st.a[k]={t,k:k2,p:T.p,n:name};P.krill=Object.assign(P.krill||{},{a:st.a});save();
       form.hidden=true;out.textContent='';out.className='res pop';
       const big=el('div','big',t);big.style.fontSize='30px';out.append(big);if(norm2(name)!==norm2(t))out.append(el('div','hint','erkannt als '+name));
@@ -346,9 +370,9 @@ async function Krill(g){
       const c1=el('div','chips');top.forEach(x=>c1.append(el('span',null,x)));const c2=el('div','chips');gems.forEach(x=>c2.append(el('span',null,x)));
       out.append(el('p','hint','Häufig genannt'),c1,el('p','hint','Seltene Perlen'),c2);
       [523,659,784].forEach((f,j)=>beep(f*(1+k2*.1),.15,.07,ac()?ac().currentTime+j*.08:0));
-      const nx=el('button',null,k<4?'Nächste Kategorie':'Auswertung');nx.style.marginTop='14px';nx.onclick=()=>show(k+1);out.append(nx)};
+      const nx=el('button',null,k<NP-1?'Nächste Kategorie':'Auswertung');nx.style.marginTop='14px';nx.onclick=()=>show(k+1);out.append(nx)};
   }
-  const first=st.a.length;show(P.krill&&P.krill.done?5:Math.min(first,5));
+  const first=st.a.length;show(P.krill&&P.krill.done?NP:Math.min(first,NP));
 }
 function norm2(t){return String(t).toLowerCase().replace(/[^a-z0-9äöüß]/g,'')}
 const BK={};async function loadCat(idx,i){const b=idx[i][1];if(!BK[b])BK[b]=J('data/b'+b+'.json').catch(()=>{delete BK[b];return {}});const bk=await BK[b];return bk[i]||null}
@@ -423,21 +447,24 @@ function calc(s){let i=0;const peek=()=>s[i];const num=()=>{let j=i;while(i<s.le
   const v=expr();if(i!==s.length)throw 0;return v}
 function Fermi(g){
   g.append(el('p','hint','Drei Schätzfragen, je ein Versuch, ohne Googeln. Du darfst rechnen, z. B. „84 Mio * 0,3“ oder „365*24“. Gewertet wird, um welchen Faktor du danebenliegst.'));
-  const qs=pickN(FQ.map((q,i)=>i),3,rng('fermi'));const st=P.fermi&&P.fermi.a?P.fermi:{a:[]};
+  const REALF=!!(D&&D.fermi&&D.fermi.questions&&D.fermi.questions.length===3);
+  const QS=REALF?D.fermi.questions.map(q=>[q.q,q.answer,q.lead+(q.source?' Quelle: '+q.source+'.':''),q.unit]):pickN(FQ.map((q,i)=>i),3,rng('fermi')).map(i=>FQ[i]);
+  if(REALF)g.querySelector('.hint').textContent='Die drei Fragen von Fermi.gg heute. Je ein Versuch, ohne Googeln. Du darfst rechnen, z. B. „60 Mio / 1000“. Gewertet wird, um welchen Faktor du danebenliegst.';
+  const st=P.fermi&&P.fermi.a?P.fermi:{a:[]};
   const box=el('div');g.append(box);
   function show(k){box.textContent='';
     if(k>=3){const fs=st.a.map(x=>x.f);const avg=Math.exp(fs.reduce((a,b)=>a+Math.log(b),0)/3);const sc=Math.round(fs.map(f=>gauss(Math.log(f),Math.log(2.2))).reduce((a,b)=>a+b,0)/3);
       if(!P.fermi||!P.fermi.done)finish('fermi',sc,{a:st.a,share:avg.toLocaleString('de-DE',{maximumFractionDigits:1})+'×',label:' · Ø '+avg.toLocaleString('de-DE',{maximumFractionDigits:1})+'×'});
       doneBox(g,'fermi',['Im Schnitt '+avg.toLocaleString('de-DE',{maximumFractionDigits:2})+'-fach daneben.']);return}
-    const [q,ans,info]=FQ[qs[k]];
-    box.append(el('div','hint','Frage '+(k+1)+' von 3'),el('div','fq',q));
+    const [q,ans,info,unit]=QS[k];
+    box.append(el('div','hint','Frage '+(k+1)+' von 3'+(unit?' · Antwort in '+unit:'')),el('div','fq',q));
     const form=el('form','row');const inp=el('input');inp.inputMode='text';inp.placeholder='Deine Schätzung';inp.setAttribute('autocomplete','off');const b=el('button',null,'Festlegen');form.append(inp,b);box.append(form);
     const prev=el('div','calc');box.append(prev);inp.oninput=()=>{const v=parseNum(inp.value);prev.textContent=isNaN(v)?'':'= '+fmt(v)};inp.focus();
     form.onsubmit=e=>{e.preventDefault();const v=parseNum(inp.value);if(!(v>0)){prev.textContent='Bitte eine positive Zahl';return}
       const f=Math.max(v/ans,ans/v);st.a[k]={v,f};P.fermi=Object.assign(P.fermi||{},{a:st.a});save();form.hidden=true;prev.hidden=true;
       const out=el('div','card res pop');const lo=Math.min(v,ans)/3,hi=Math.max(v,ans)*3;const pos=x=>(Math.log(x/lo)/Math.log(hi/lo)*100);
       const sc=el('div','scale');sc.append(el('div','ax'));[[v,'Du','#ffd166'],[ans,'Richtig','#9dffcf']].forEach(([x,l,c])=>{const m=el('div','mk');m.style.left=pos(x)+'%';m.append(l);const d=el('i');d.style.background=c;m.append(d);sc.append(m)});
-      out.append(el('div','hint','Richtige Antwort'),el('div','big chrome',fmt(ans)),sc,el('p',null,(f<1.005?'Volltreffer!':f.toLocaleString('de-DE',{maximumFractionDigits:2})+'-fach daneben')+' · Du: '+fmt(v)),el('p','hint',info));
+      out.append(el('div','hint','Richtige Antwort'),el('div','big chrome',fmt(ans)+(unit?' '+unit:'')),sc,el('p',null,(f<1.005?'Volltreffer!':f.toLocaleString('de-DE',{maximumFractionDigits:2})+'-fach daneben')+' · Du: '+fmt(v)),el('p','hint',info));
       beep(f<1.25?880:f<2?660:300,.15,.07);
       const nx=el('button',null,k<2?'Nächste Frage':'Auswertung');nx.onclick=()=>show(k+1);out.append(nx);box.append(out)};
   }
@@ -446,55 +473,72 @@ function Fermi(g){
 
 // ============ 5 Perceptle ============
 function Percept(g){
-  const names=['Zählen','Flugbahn','Winkel','Takt','Teilen'];
+  const names=['Zählen','Flugbahn','Winkel','Takt','Teilen'];const ids=['count','predict','level','tempo','split'];
   const tests=el('div','tests');g.append(tests);
-  const r=rng('percept');const st=P.percept&&P.percept.s?P.percept:{s:[]};
-  const box=el('div');g.append(box);
+  const st=P.percept&&P.percept.s?P.percept:{s:[]};const box=el('div');g.append(box);
+  const W=800,H=480,GROUND=450;
+  // Parameter: echte Tagesparameter oder eigener Generator
+  let PR,variant='normal',SIG={count:.2,predict:60,level:8,tempo:60,split:.05};
+  if(D&&D.perceptle&&Array.isArray(D.perceptle.items)&&D.perceptle.items.length===5){
+    PR=D.perceptle.items;variant=D.perceptle.variant==='friday'?'friday':'normal';
+    const s=D.perceptle.sigma;if(s)ids.forEach(k=>{if(s[k])SIG[k]=+(variant==='friday'?s[k].friday:s[k].sigma)||SIG[k]})}
+  else{const r=rng('percept');const n=45+Math.floor(r()*41);const dots=[];let tries=0;while(dots.length<n&&tries<5000){tries++;const p={x:60+r()*680,y:60+r()*360};if(dots.every(q=>(q.x-p.x)**2+(q.y-p.y)**2>30*30))dots.push(p)}
+    let pr;for(let i=0;i<500;i++){const x0=60+r()*80,sp=520+r()*130,a=(50+r()*20)*Math.PI/180,vx=sp*Math.cos(a),vy=sp*Math.sin(a),T=2*vy/900,lx=x0+vx*T;if(GROUND-vy*vy/1800<30)continue;if(lx>=450&&lx<=760){pr={x0,vx,vy,T,landingX:lx,g:900};break}}
+    const fr=[[1,4],[1,3],[2,5],[3,5],[2,3],[3,4],[1,5],[4,5],[3,8],[5,8],[5,11],[7,12]][Math.floor(r()*12)];const fl=r()<.5;const f=fr[0]/fr[1];
+    PR=[{n:dots.length,dots},pr,{targetAngle:Math.round(5+r()*350),frameAngle:(r()<.5?-1:1)*(8+r()*7)},{bpm:75+Math.floor(r()*56)},{mode:'fraction',num:fr[0],den:fr[1],fromLeft:fl,x1:100,x2:700,targetX:fl?100+f*600:700-f*600}];PR[3].T=60000/PR[3].bpm}
+  const fri=variant==='friday';
+  if(D&&D.perceptle&&fri)g.insertBefore(el('p','hint','Freitags-Variante: alles etwas wilder, dafür großzügiger gewertet.'),tests);
   function marks(k){tests.textContent='';names.forEach((n,i)=>tests.append(el('span',i===k?'on':i<k?'dn':'',n+(st.s[i]!=null?' '+st.s[i]:''))))}
-  function canvas(){const c=el('canvas','pc');c.width=800;c.height=600;box.append(c);const x=c.getContext('2d');return [c,x]}
-  const pt=(c,e)=>{const b=c.getBoundingClientRect();return [(e.clientX-b.left)/b.width*c.width,(e.clientY-b.top)/b.height*c.height]};
+  function canvas(){const c=el('canvas','pc');c.width=W;c.height=H;c.style.aspectRatio=W+'/'+H;box.append(c);return [c,c.getContext('2d')]}
+  const pt=(c,e)=>{const b=c.getBoundingClientRect();return [(e.clientX-b.left)/b.width*W,(e.clientY-b.top)/b.height*H]};
+  const sc=(k,err)=>gauss(err,SIG[ids[k]]);
   function next(k,score){if(score!=null){st.s[k]=score;P.percept=Object.assign(P.percept||{},{s:st.s});save()}show(k+1)}
-  function result(k,score,text){box.append(el('div','res pop'));const o=box.lastChild;o.append(el('div','big chrome',String(score)),el('p',null,text));const b=el('button',null,k<4?'Nächster Test':'Auswertung');b.onclick=()=>next(k,score);o.append(b);beep(score>80?880:score>50?660:330,.15,.07)}
+  function result(k,score,text){const o=el('div','res pop');o.append(el('div','big chrome',String(score)),el('p',null,text));const b=el('button',null,k<4?'Nächster Test':'Auswertung');b.onclick=()=>next(k,score);o.append(b);box.append(o);beep(score>80?880:score>50?660:330,.15,.07)}
+  function ground(x){x.strokeStyle='rgba(255,255,255,.3)';x.lineWidth=2;x.beginPath();x.moveTo(0,GROUND);x.lineTo(W,GROUND);x.stroke()}
   function show(k){box.textContent='';stopAll();marks(k);
     if(k>=5){const avg=Math.round(st.s.reduce((a,b)=>a+b,0)/5);const grade=avg>=95?'S':avg>=85?'A':avg>=70?'B':avg>=55?'C':avg>=40?'D':'F';
       if(!P.percept||!P.percept.done)finish('percept',avg,{s:st.s,share:'Note '+grade,label:' · Note '+grade});doneBox(g,'percept',['Note '+grade+' · '+names.map((n,i)=>n+' '+st.s[i]).join(' · ')]);return}
     if(st.s[k]!=null){next(k);return}
-    [tCount,tTrack,tAngle,tTempo,tSplit][k](k)}
-  function tCount(k){const n=45+Math.floor(r()*41);box.append(el('p','hint','Gleich erscheinen Punkte für zwei Sekunden. Wie viele sind es?'));
+    [tCount,tTrack,tAngle,tTempo,tSplit][k](k,PR[k])}
+  function tCount(k,p){const dur=fri?2500:2000;box.append(el('p','hint',fri?'Die Punkte zappeln zweieinhalb Sekunden lang herum. Wie viele sind es?':'Gleich erscheinen Punkte für zwei Sekunden. Wie viele sind es?'));
     const [c,x]=canvas();const go=el('button',null,'Start');box.append(go);
-    go.onclick=()=>{go.remove();const pts=[];let tries=0;while(pts.length<n&&tries<5000){tries++;const p=[40+r()*720,40+r()*520];if(pts.every(q=>(q[0]-p[0])**2+(q[1]-p[1])**2>26*26))pts.push(p)}
-      x.fillStyle='#fff';pts.forEach(p=>{x.beginPath();x.arc(p[0],p[1],9,0,7);x.fill()});
-      const t=setTimeout(()=>{x.clearRect(0,0,800,600);const f=el('form','row');const i=el('input');i.inputMode='numeric';i.placeholder='Anzahl';const b=el('button',null,'OK');f.append(i,b);box.append(f);i.focus();
-        f.onsubmit=e=>{e.preventDefault();const v=parseInt(i.value,10);if(!(v>=0))return;f.remove();const err=Math.abs(v-pts.length)/pts.length;result(k,gauss(err,.1),'Es waren '+pts.length+' Punkte, du hast '+v+' gesagt.')}},2000);stoppers.push(()=>clearTimeout(t))}}
-  function tTrack(k){box.append(el('p','hint','Ein Ball fliegt los und verschwindet. Tippe auf den Boden, wo er landen wird.'));
+    go.onclick=()=>{go.remove();const t0=performance.now();let raf;const vel=p.vel||[];
+      const draw=n=>{const t=(n-t0)/1000;x.clearRect(0,0,W,H);x.fillStyle='#fff';p.dots.forEach((d,i)=>{let px=d.x,py=d.y;const v=vel[i];if(fri&&v){px+=v.x*t;py+=v.y*t;px=Math.abs(((px-10)%(2*(W-20))+2*(W-20))%(2*(W-20))-(W-20))+10;py=Math.abs(((py-10)%(2*(H-20))+2*(H-20))%(2*(H-20))-(H-20))+10}x.beginPath();x.arc(px,py,9,0,7);x.fill()});
+        if(n-t0<dur)raf=requestAnimationFrame(draw);else{x.clearRect(0,0,W,H);ask()}};raf=requestAnimationFrame(draw);stoppers.push(()=>cancelAnimationFrame(raf));
+      function ask(){const f=el('form','row');const i=el('input');i.inputMode='numeric';i.placeholder='Anzahl';const b=el('button',null,'OK');f.append(i,b);box.append(f);i.focus();
+        f.onsubmit=e=>{e.preventDefault();const v=parseInt(i.value,10);if(!(v>=0))return;f.remove();const err=Math.abs(v-p.n)/p.n;result(k,sc(k,err),'Es waren '+p.n+' Punkte, du hast '+v+' gesagt.')}}}}
+  function tTrack(k,p){box.append(el('p','hint',fri?'Schwache Schwerkraft, und die Seitenwände prallen ab. Wenn der Ball verschwindet: Tippe auf den Boden, wo er landet.':'Ein Ball fliegt los und verschwindet. Tippe auf den Boden, wo er landen wird.'));
     const [c,x]=canvas();const go=el('button',null,'Start');box.append(go);
-    const gy=540,x0=60+r()*80,vx=260+r()*220,vy=-(420+r()*200),G=600;const land=x0+vx*(-2*vy/G);const visT=(-2*vy/G)*(.38+r()*.12);
-    const draw=t=>{x.clearRect(0,0,800,600);x.strokeStyle='rgba(255,255,255,.3)';x.beginPath();x.moveTo(0,gy);x.lineTo(800,gy);x.stroke();x.fillStyle='rgba(255,255,255,.25)';for(let s=0;s<=t;s+=.04){x.beginPath();x.arc(x0+vx*s,gy+vy*s+G*s*s/2,2.5,0,7);x.fill()}x.fillStyle='#fff';x.beginPath();x.arc(x0+vx*t,gy+vy*t+G*t*t/2,11,0,7);x.fill()};
-    draw(0);go.onclick=()=>{go.remove();const t0=performance.now();let raf;const loop=n=>{const t=(n-t0)/1000;if(t>=visT){x.clearRect(0,0,800,600);x.strokeStyle='rgba(255,255,255,.3)';x.beginPath();x.moveTo(0,gy);x.lineTo(800,gy);x.stroke();
-        let used=false;c.onpointerdown=e=>{if(used)return;used=true;const [px]=pt(c,e);x.fillStyle='#ffd166';x.fillRect(px-2,gy-30,4,30);x.fillStyle='#9dffcf';x.fillRect(land-2,gy-30,4,30);const err=Math.abs(px-land)/800;result(k,gauss(err,.04),'Daneben um '+Math.round(err*100)+' % der Breite.')};return}
+    const pos=t=>{let px=p.x0+p.vx*t;if(fri){px=Math.abs(((px)%(2*W)+2*W)%(2*W));if(px>W)px=2*W-px}return [px,GROUND-(p.vy*t-p.g*t*t/2)]};
+    const vis=.45*p.T;
+    const draw=t=>{x.clearRect(0,0,W,H);ground(x);x.fillStyle='rgba(255,255,255,.25)';for(let s=0;s<=t;s+=.03){const [a,b]=pos(s);x.beginPath();x.arc(a,b,2.5,0,7);x.fill()}const [a,b]=pos(t);x.fillStyle='#fff';x.beginPath();x.arc(a,b,11,0,7);x.fill()};
+    draw(0);go.onclick=()=>{go.remove();const t0=performance.now();let raf;const loop=n=>{const t=(n-t0)/1000;if(t>=vis){x.clearRect(0,0,W,H);ground(x);
+        let used=false;c.onpointerdown=e=>{if(used)return;used=true;const [px]=pt(c,e);x.fillStyle='#ffd166';x.fillRect(px-2,GROUND-34,4,34);x.fillStyle='#9dffcf';x.fillRect(p.landingX-2,GROUND-34,4,34);const err=Math.abs(px-p.landingX);result(k,sc(k,err),'Daneben um '+Math.round(err)+' px (von '+W+').')};return}
       draw(t);raf=requestAnimationFrame(loop)};raf=requestAnimationFrame(loop);stoppers.push(()=>cancelAnimationFrame(raf))}}
-  function tAngle(k){const target=Math.round(15+r()*330);box.append(el('p','hint','Ziehe die Linie auf '+target+'°, gegen den Uhrzeigersinn ab der gestrichelten Linie. Loslassen bestätigt.'));
-    const [c,x]=canvas();const cx=400,cy=300,R=220;let ang=0,dragging=false,done=false;
-    const draw=()=>{x.clearRect(0,0,800,600);x.setLineDash([8,8]);x.strokeStyle='rgba(255,255,255,.35)';x.lineWidth=3;x.beginPath();x.moveTo(cx,cy);x.lineTo(cx+R,cy);x.stroke();x.setLineDash([]);x.strokeStyle='#fff';x.lineWidth=5;x.beginPath();x.moveTo(cx,cy);x.lineTo(cx+Math.cos(-ang*Math.PI/180)*R,cy+Math.sin(-ang*Math.PI/180)*R);x.stroke();x.strokeStyle='rgba(255,51,85,.7)';x.lineWidth=3;x.beginPath();x.arc(cx,cy,60,0,-ang*Math.PI/180,true);x.stroke();x.fillStyle='#fff';x.beginPath();x.arc(cx,cy,7,0,7);x.fill()};
-    const upd=e=>{const [px,py]=pt(c,e);let a=Math.atan2(-(py-cy),px-cx)*180/Math.PI;if(a<0)a+=360;ang=a;draw()};
-    c.onpointerdown=e=>{if(done)return;dragging=true;c.setPointerCapture(e.pointerId);upd(e)};c.onpointermove=e=>{if(dragging&&!done)upd(e)};
-    c.onpointerup=()=>{if(!dragging||done)return;dragging=false;done=true;let err=Math.abs(ang-target);err=Math.min(err,360-err);result(k,gauss(err,8),'Du hattest '+Math.round(ang)+'°, Ziel war '+target+'°.')};draw()}
-  function tTempo(k){const bpm=80+Math.floor(r()*41);const iv=60/bpm;box.append(el('p','hint','Du hörst 4 Schläge ('+bpm+' BPM). Tippe mit und halte den Takt danach für 8 stille Schläge.'));
+  function tAngle(k,p){const target=p.targetAngle,fa=p.frameAngle||0;
+    box.append(el('p','hint',target>360?'Drehe die Linie um insgesamt '+target+'° gegen den Uhrzeigersinn, ab der gestrichelten Linie. Mehrere Umdrehungen zählen. Loslassen bestätigt.':'Ziehe die Linie auf '+target+'° gegen den Uhrzeigersinn, gemessen ab der gestrichelten Linie. Loslassen bestätigt.'));
+    const [c,x]=canvas();const cx=W/2,cy=H/2,R=190;let tot=0,last=null,dragging=false,done=false;
+    const ray=(deg,len,col,w,dash)=>{x.setLineDash(dash||[]);x.strokeStyle=col;x.lineWidth=w;x.beginPath();x.moveTo(cx,cy);x.lineTo(cx+Math.cos(-deg*Math.PI/180)*len,cy+Math.sin(-deg*Math.PI/180)*len);x.stroke();x.setLineDash([])};
+    const draw=()=>{x.clearRect(0,0,W,H);ray(fa,R,'rgba(255,255,255,.4)',3,[10,10]);x.strokeStyle='rgba(255,51,85,.75)';x.lineWidth=3;x.beginPath();const turns=Math.max(0,tot)/360;for(let a=0;a<=Math.max(0,tot);a+=3){const rr=48+a/360*14;const ang=-(fa+a)*Math.PI/180;const px=cx+Math.cos(ang)*rr,py=cy+Math.sin(ang)*rr;a===0?x.moveTo(px,py):x.lineTo(px,py)}x.stroke();ray(fa+tot,R,'#fff',5);x.fillStyle='#fff';x.beginPath();x.arc(cx,cy,7,0,7);x.fill()};
+    const angOf=e=>{const [px,py]=pt(c,e);return Math.atan2(-(py-cy),px-cx)*180/Math.PI};
+    c.onpointerdown=e=>{if(done)return;dragging=true;c.setPointerCapture(e.pointerId);last=angOf(e);if(tot===0){let a=last-fa;a=((a%360)+360)%360;tot=a}draw()};
+    c.onpointermove=e=>{if(!dragging||done)return;const a=angOf(e);let d=a-last;d=((d+540)%360)-180;tot+=d;last=a;draw()};
+    c.onpointerup=()=>{if(!dragging||done)return;dragging=false;done=true;let err=Math.abs(tot-target);if(target<=360){err=((Math.abs(tot-target)%360)+360)%360;err=Math.min(err,360-err)}result(k,sc(k,err),'Du hattest '+Math.round(tot)+'°, Ziel war '+target+'°.')};draw()}
+  function tTempo(k,p){const T=p.T||60000/p.bpm,iv=T/1000;box.append(el('p','hint',fri?'Vier Schläge ('+p.bpm+' BPM) zum Mittippen. Danach tippst du 8-mal genau in die Lücken zwischen den Schlägen.':'Vier Schläge ('+p.bpm+' BPM): tippe mit. Danach hältst du den Takt für 8 stille Schläge.'));
     const tb=el('button','tapbtn','Start');box.append(tb);const info=el('div','toast');box.append(info);let t0=null,taps=[],state='idle';
-    const c=()=>ac();
-    tb.onclick=()=>{const a=c();if(!a){info.textContent='Ton nicht verfügbar';return}
-      if(state==='idle'){state='run';tb.textContent='Tippen';t0=a.currentTime+.6;for(let i=0;i<4;i++)beep(i===0?1320:990,.06,.2,t0+i*iv);info.textContent='Hör zu und tippe mit …';return}
-      if(state==='run'){const t=a.currentTime;taps.push(t);const nBeat=Math.round((t-t0)/iv);if(taps.length>=4&&info.textContent!=='Weiter im Takt …')info.textContent='Weiter im Takt …';
-        const silent=taps.filter(x=>x>t0+3.5*iv);if(silent.length>=8){state='done';tb.disabled=true;
-          const offs=silent.slice(0,8).map(x=>{const b=Math.round((x-t0)/iv);return (x-(t0+b*iv))*1000});const drift=offs.reduce((s,v)=>s+v,0)/offs.length;const jit=Math.sqrt(offs.reduce((s,v)=>s+(v-drift)**2,0)/offs.length);
-          info.textContent='';const err=Math.sqrt(drift*drift+jit*jit);result(k,gauss(err,60),'Abweichung im Schnitt '+Math.round(Math.abs(drift))+' ms, Schwankung '+Math.round(jit)+' ms.')}}}}
-  function tSplit(k){const fr=[[1,4],[1,3],[2,5],[3,5],[2,3],[3,4],[1,5],[4,5],[3,8],[5,8]][Math.floor(r()*10)];const fromRight=r()<.5;const target=fromRight?1-fr[0]/fr[1]:fr[0]/fr[1];
-    box.append(el('p','hint','Markiere '+fr[0]+'/'+fr[1]+' der Strecke von '+(fromRight?'rechts':'links')+'. Loslassen bestätigt.'));
-    const [c,x]=canvas();const L=80,Rr=720,y=300;let pos=null,done=false;
-    const draw=()=>{x.clearRect(0,0,800,600);x.strokeStyle='#fff';x.lineWidth=6;x.beginPath();x.moveTo(L,y);x.lineTo(Rr,y);x.stroke();[L,Rr].forEach(p=>{x.fillRect(p-3,y-22,6,44)});if(pos!=null){x.fillStyle='#ffd166';x.fillRect(pos-3,y-40,6,80)}x.fillStyle='#fff'};
-    const upd=e=>{const [px]=pt(c,e);pos=Math.max(L,Math.min(Rr,px));draw()};
+    tb.onclick=()=>{const a=ac();if(!a){info.textContent='Ton nicht verfügbar';return}
+      if(state==='idle'){state='run';tb.textContent='Tippen';t0=a.currentTime+.9;for(let i=0;i<4;i++)beep(i===0?1320:990,.06,.2,t0+i*iv);info.textContent='Hör zu und tippe mit …';return}
+      if(state!=='run')return;const t=a.currentTime;taps.push(t);if(t>t0+3.5*iv)info.textContent=fri?'In die Lücken …':'Weiter im Takt …';
+      const silent=taps.filter(x=>x>t0+3.5*iv);if(silent.length>=8){state='done';tb.disabled=true;info.textContent='';
+        const off=fri?.5:0;const offs=silent.slice(0,8).map(x=>{const b=Math.round((x-t0)/iv-off);return (x-(t0+(b+off)*iv))*1000});const drift=offs.reduce((s,v)=>s+v,0)/offs.length;const jit=Math.sqrt(offs.reduce((s,v)=>s+(v-drift)**2,0)/offs.length);
+        const err=Math.sqrt(drift*drift+jit*jit);result(k,sc(k,err),'Im Schnitt '+Math.round(Math.abs(drift))+' ms '+(drift<0?'zu früh':'zu spät')+', Schwankung '+Math.round(jit)+' ms.')}}}
+  function tSplit(k,p){const lbl=p.mode==='percent'?p.num+' %':p.num+'/'+p.den;
+    box.append(el('p','hint','Markiere den Punkt bei '+lbl+' der Strecke, gemessen vom '+(p.fromLeft?'linken':'rechten')+' Ende.'+(p.num/(p.mode==='percent'?100:p.den)>1?' Das ist mehr als die ganze Linie, also geh über das Ende hinaus.':'')+' Loslassen bestätigt.'));
+    const [c,x]=canvas();const y=H/2;let pos=null,done=false;
+    const draw=()=>{x.clearRect(0,0,W,H);x.strokeStyle='#fff';x.lineWidth=6;x.beginPath();x.moveTo(p.x1,y);x.lineTo(p.x2,y);x.stroke();x.fillStyle='#fff';[p.x1,p.x2].forEach(q=>x.fillRect(q-3,y-24,6,48));x.fillStyle='rgba(255,255,255,.5)';x.font='bold 22px Manrope,sans-serif';x.textAlign='center';x.fillText(p.fromLeft?'▲ Start':'Start ▲',p.fromLeft?p.x1:p.x2,y+58);if(pos!=null){x.fillStyle='#ffd166';x.fillRect(pos-3,y-44,6,88)}};
+    const upd=e=>{const [px]=pt(c,e);pos=Math.max(0,Math.min(W,px));draw()};
     c.onpointerdown=e=>{if(done)return;c.setPointerCapture(e.pointerId);upd(e)};c.onpointermove=e=>{if(e.buttons&&!done)upd(e)};
-    c.onpointerup=()=>{if(pos==null||done)return;done=true;const f=(pos-L)/(Rr-L);x.fillStyle='#9dffcf';x.fillRect(L+target*(Rr-L)-3,y-40,6,80);const err=Math.abs(f-target);result(k,gauss(err,.05),'Daneben um '+(err*100).toFixed(1)+' % der Strecke.')};draw()}
+    c.onpointerup=()=>{if(pos==null||done)return;done=true;x.fillStyle='#9dffcf';x.fillRect(p.targetX-3,y-44,6,88);const err=Math.abs(pos-p.targetX)/(p.x2-p.x1);result(k,sc(k,err),'Daneben um '+(err*100).toFixed(1)+' % der Strecke.')};draw()}
   show(P.percept&&P.percept.done?5:st.s.length);
 }
 
@@ -502,12 +546,13 @@ function Percept(g){
 const OBJ=[['🐜','Ameise',.005],['🐝','Biene',.015],['🍓','Erdbeere',.04],['🪙','1-Euro-Münze',.023],['🥚','Hühnerei',.06],['🍎','Apfel',.08],['🎾','Tennisball',.067],['☕','Kaffeetasse',.1],['📱','Smartphone',.15],['🍌','Banane',.19],['⚽','Fußball',.22],['🍕','Pizza',.3],['🐈','Katze (Körper)',.46],['🐕','Labrador (Schulterhöhe)',.57],['🥖','Baguette',.65],['🎸','Gitarre',1.0],['🦩','Flamingo',1.3],['🧍','Mensch',1.75],['🚲','Fahrrad',1.75],['🚪','Tür',2.0],['🐘','Afrikanischer Elefant (Schulterhöhe)',3.3],['🚗','Auto (Länge)',4.5],['🦒','Giraffe',5.2],['🐊','Nilkrokodil',4.5],['🏠','Einfamilienhaus',9],['🚌','Linienbus (Länge)',12],['🦖','T-Rex (Länge)',12.3],['🌳','Eiche',25],['🐋','Blauwal',25],['✈️','Airbus A380 (Länge)',73],['🗽','Freiheitsstatue mit Sockel',93],['⛪','Hamburger Michel',132],['🗼','Eiffelturm',330],['🚢','Containerschiff (Länge)',400]];
 function Magni(g){
   g.append(el('p','hint','Fünf Runden: Zieh das rechte Objekt auf die richtige Größe im Vergleich zum linken. Gemessen wird die längste Seite.'));
-  const r=rng('magni');const rounds=[];
+  const r=rng('magni');const rounds=[];let OB=OBJ;
+  if(D&&D.magnitudle&&D.magnitudle.rounds&&D.magnitudle.rounds.length){OB=[];D.magnitudle.rounds.forEach(x=>{OB.push([x.r.e,x.r.n,x.r.m]);OB.push([x.t.e,x.t.n,x.t.m,x.t.f]);rounds.push([OB.length-2,OB.length-1])});g.querySelector('.hint').textContent='Size It Up von Magnitudle heute: '+rounds.length+' Vergleiche. Zieh das rechte Objekt auf die richtige Größe neben dem linken.'}
   while(rounds.length<5){const a=Math.floor(r()*OBJ.length),b=Math.floor(r()*OBJ.length);if(a===b)continue;const ratio=OBJ[b][2]/OBJ[a][2];if(ratio<1/12||ratio>12||Math.abs(Math.log(ratio))<.25)continue;if(rounds.some(x=>x[0]===a&&x[1]===b))continue;rounds.push([a,b])}
   const st=P.magni&&P.magni.s?P.magni:{s:[]};const dots=el('div','dots');g.append(dots);const box=el('div');g.append(box);
   function show(k){box.textContent='';dots.textContent='';rounds.forEach((_,i)=>dots.append(el('i',i<k?'on':'')));
-    if(k>=5){const avg=Math.round(st.s.reduce((a,b)=>a+b,0)/5);if(!P.magni||!P.magni.done)finish('magni',avg,{s:st.s,share:String(avg)});doneBox(g,'magni',['Runden: '+st.s.join(' · ')]);return}
-    const [a,b]=rounds[k];const A=OBJ[a],B=OBJ[b];
+    if(k>=5){const avg=Math.round(st.s.reduce((a,b)=>a+b,0)/5);if(!P.magni||!P.magni.done)finish('magni',avg,{s:st.s,share:(avg*5)+'/500'});doneBox(g,'magni',['Runden: '+st.s.join(' · ')]);return}
+    const [a,b]=rounds[k];const A=OB[a],B=OB[b];
     box.append(el('p',null,'Wie groß ist „'+B[1]+'“ im Vergleich zu „'+A[1]+'“?'));
     const stage=el('div','stage');stage.append(el('div','gr'));box.append(stage);
     const H=()=>stage.clientHeight-70;const W=()=>stage.clientWidth;
@@ -520,13 +565,23 @@ function Magni(g){
     const b2=el('button',null,'Festlegen');box.append(b2);
     b2.onclick=()=>{const gpx=toPx(+sl.value);const truePx=refH*ratio;const err=Math.abs(Math.log(gpx/truePx));const sc=gauss(err,Math.log(1.35));st.s[k]=sc;P.magni=Object.assign(P.magni||{},{s:st.s});save();sl.disabled=true;b2.remove();
       if(!RM.matches){eb.style.transition='font-size 500ms cubic-bezier(.23,1,.32,1)'}eb.style.fontSize=truePx+'px';
-      const f=gpx/truePx;const out=el('div','res pop');out.append(el('div','big chrome',String(sc)),el('p',null,(f>1?'Zu groß':'Zu klein')+' um Faktor '+Math.max(f,1/f).toLocaleString('de-DE',{maximumFractionDigits:2})+'. „'+B[1]+'“ ist etwa '+ratio.toLocaleString('de-DE',{maximumFractionDigits:2})+'-mal so groß wie „'+A[1]+'“.'));
+      const f=gpx/truePx;const out=el('div','res pop');out.append(el('div','big chrome',String(sc)),el('p',null,(f>1?'Zu groß':'Zu klein')+' um Faktor '+Math.max(f,1/f).toLocaleString('de-DE',{maximumFractionDigits:2})+'. „'+B[1]+'“ ist etwa '+ratio.toLocaleString('de-DE',{maximumFractionDigits:2})+'-mal so groß wie „'+A[1]+'“.'+(B[3]?' '+B[3]+'.':'')));
       const nx=el('button',null,k<4?'Nächste Runde':'Auswertung');nx.onclick=()=>show(k+1);out.append(nx);box.append(out);beep(sc>80?880:sc>50?660:330,.15,.07)};
   }
   show(P.magni&&P.magni.done?5:st.s.length);
 }
 
-renderHub();
+async function init(){
+  const box=$('#srcBox');
+  try{D=await J('data/daily/'+DAY+'.json')}catch(e){try{D=await J('data/daily/latest.json')}catch(e2){D=null}}
+  if(D&&D.date){DDATE=D.date;PK='daily-'+DDATE;P=store.get(PK,{});realGames()}
+  box.hidden=false;box.textContent='';
+  if(D&&D.date===DAY){box.append(el('b',null,'Die echten Rätsel von heute, auf Deutsch'),el('p','hint','Wordle, Travle, Krillion'+(D.krillion?' #'+D.krillion.day:'')+', Fermi.gg, Perceptle und Magnitudle – dieselben Aufgaben wie in den Originalen, übersetzt.'))}
+  else if(D){const d=new Date(D.date+'T12:00:00');box.append(el('b',null,'Die Rätsel von heute kommen am Morgen'),el('p','hint','Bis dahin spielst du die echten Rätsel vom '+d.toLocaleDateString('de-DE',{day:'numeric',month:'long'})+'.'))}
+  else box.append(el('b',null,'Eigene Rätsel'),el('p','hint','Die echten Tagesrätsel sind gerade nicht verfügbar, deshalb gibt es eigene.'));
+  renderHub();
+}
+init();
 }
 </script>
 </body></html>
