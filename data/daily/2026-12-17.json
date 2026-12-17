@@ -1,0 +1,5281 @@
+{
+ "date": "2026-12-17",
+ "wordle": {
+  "word": "vroom",
+  "lang": "en",
+  "de": "Brumm (Motorengeräusch)",
+  "hint": "Lautmalerei für einen aufheulenden Motor, wie bei Kindern, die mit Spielzeugautos spielen"
+ },
+ "travle": {
+  "from": "Spain",
+  "to": "South Korea",
+  "de_from": "Spanien",
+  "de_to": "Südkorea"
+ },
+ "krillion": {
+  "day": 155,
+  "prompts": [
+   {
+    "en": "Name a movie with aliens in it (1,000+ IMDb votes)",
+    "de": "Nenne einen Film, in dem Außerirdische vorkommen (mindestens 1.000 Bewertungen auf IMDb)",
+    "answers": [
+     [
+      "E.T. – Der Außerirdische",
+      0,
+      [
+       "E.T.",
+       "ET",
+       "E.T. the Extra-Terrestrial"
+      ]
+     ],
+     [
+      "Alien",
+      0,
+      [
+       "Alien – Das unheimliche Wesen aus einer fremden Welt"
+      ]
+     ],
+     [
+      "Independence Day",
+      0,
+      [
+       "ID4"
+      ]
+     ],
+     [
+      "Men in Black",
+      0,
+      [
+       "MIB"
+      ]
+     ],
+     [
+      "Avatar",
+      0,
+      [
+       "Avatar – Aufbruch nach Pandora"
+      ]
+     ],
+     [
+      "Krieg der Welten",
+      0,
+      [
+       "War of the Worlds"
+      ]
+     ],
+     [
+      "Predator",
+      0
+     ],
+     [
+      "Unheimliche Begegnung der dritten Art",
+      0,
+      [
+       "Close Encounters of the Third Kind"
+      ]
+     ],
+     [
+      "Aliens – Die Rückkehr",
+      2,
+      [
+       "Aliens"
+      ]
+     ],
+     [
+      "Signs – Zeichen",
+      2,
+      [
+       "Signs"
+      ]
+     ],
+     [
+      "Arrival",
+      2
+     ],
+     [
+      "District 9",
+      2
+     ],
+     [
+      "Transformers",
+      2
+     ],
+     [
+      "Mars Attacks!",
+      2,
+      [
+       "Mars Attacks"
+      ]
+     ],
+     [
+      "Das Ding aus einer anderen Welt",
+      2,
+      [
+       "The Thing",
+       "Das Ding"
+      ]
+     ],
+     [
+      "Super 8",
+      2
+     ],
+     [
+      "Nope",
+      2
+     ],
+     [
+      "Edge of Tomorrow",
+      2
+     ],
+     [
+      "Cloverfield",
+      2
+     ],
+     [
+      "Paul – Ein Alien auf der Flucht",
+      2,
+      [
+       "Paul"
+      ]
+     ],
+     [
+      "Lilo & Stitch",
+      2,
+      [
+       "Lilo und Stitch",
+       "Lilo and Stitch"
+      ]
+     ],
+     [
+      "Guardians of the Galaxy",
+      2
+     ],
+     [
+      "Superman",
+      2,
+      [
+       "Man of Steel"
+      ]
+     ],
+     [
+      "Prometheus",
+      2,
+      [
+       "Prometheus – Dunkle Zeichen"
+      ]
+     ],
+     [
+      "Alien: Covenant",
+      2
+     ],
+     [
+      "Alien: Romulus",
+      2
+     ],
+     [
+      "Independence Day: Wiederkehr",
+      2,
+      [
+       "Independence Day: Resurgence"
+      ]
+     ],
+     [
+      "Battleship",
+      2
+     ],
+     [
+      "World Invasion: Battle Los Angeles",
+      2,
+      [
+       "Battle: Los Angeles",
+       "Battle Los Angeles"
+      ]
+     ],
+     [
+      "Galaxy Quest",
+      2,
+      [
+       "Galaxy Quest – Planlos durchs Weltall"
+      ]
+     ],
+     [
+      "Das fünfte Element",
+      2,
+      [
+       "The Fifth Element"
+      ]
+     ],
+     [
+      "Starship Troopers",
+      2
+     ],
+     [
+      "Krieg der Sterne",
+      2,
+      [
+       "Star Wars",
+       "Eine neue Hoffnung",
+       "A New Hope"
+      ]
+     ],
+     [
+      "Das Imperium schlägt zurück",
+      2,
+      [
+       "The Empire Strikes Back"
+      ]
+     ],
+     [
+      "Die Rückkehr der Jedi-Ritter",
+      2,
+      [
+       "Return of the Jedi"
+      ]
+     ],
+     [
+      "Der Tag, an dem die Erde stillstand",
+      2,
+      [
+       "The Day the Earth Stood Still"
+      ]
+     ],
+     [
+      "Monsters vs. Aliens",
+      2,
+      [
+       "Monsters und Aliens"
+      ]
+     ],
+     [
+      "Space Jam",
+      2
+     ],
+     [
+      "The Avengers",
+      2,
+      [
+       "Avengers"
+      ]
+     ],
+     [
+      "Alien vs. Predator",
+      2,
+      [
+       "AVP",
+       "Alien vs Predator"
+      ]
+     ],
+     [
+      "A Quiet Place",
+      2
+     ],
+     [
+      "Men in Black II",
+      2,
+      [
+       "Men in Black 2"
+      ]
+     ],
+     [
+      "Men in Black 3",
+      2
+     ],
+     [
+      "Star Trek",
+      2
+     ],
+     [
+      "Toy Story",
+      3
+     ],
+     [
+      "Under the Skin",
+      3
+     ],
+     [
+      "Attack the Block",
+      3
+     ],
+     [
+      "Die Coneheads",
+      3,
+      [
+       "Coneheads"
+      ]
+     ],
+     [
+      "Evolution",
+      3
+     ],
+     [
+      "Sie leben!",
+      3,
+      [
+       "They Live",
+       "Sie leben"
+      ]
+     ],
+     [
+      "Die Körperfresser kommen",
+      3,
+      [
+       "Invasion of the Body Snatchers"
+      ]
+     ],
+     [
+      "Invasion",
+      3,
+      [
+       "The Invasion"
+      ]
+     ],
+     [
+      "Der Blob",
+      3,
+      [
+       "The Blob"
+      ]
+     ],
+     [
+      "Das Dorf der Verdammten",
+      3,
+      [
+       "Village of the Damned"
+      ]
+     ],
+     [
+      "Critters",
+      3,
+      [
+       "Critters – Sie sind da!"
+      ]
+     ],
+     [
+      "Mac und Me",
+      3,
+      [
+       "Mac and Me"
+      ]
+     ],
+     [
+      "Das Wunder in der 8. Straße",
+      3,
+      [
+       "*batteries not included",
+       "Batteries Not Included"
+      ]
+     ],
+     [
+      "Der Flug des Navigators",
+      3,
+      [
+       "Flight of the Navigator"
+      ]
+     ],
+     [
+      "Explorers – Ein phantastisches Abenteuer",
+      3,
+      [
+       "Explorers"
+      ]
+     ],
+     [
+      "Cocoon",
+      3
+     ],
+     [
+      "Himmel und Huhn",
+      3,
+      [
+       "Chicken Little"
+      ]
+     ],
+     [
+      "Planet 51",
+      3
+     ],
+     [
+      "Milo und Mars",
+      3,
+      [
+       "Mars Needs Moms"
+      ]
+     ],
+     [
+      "Earth to Echo",
+      3
+     ],
+     [
+      "Jupiter Ascending",
+      3
+     ],
+     [
+      "Valerian – Die Stadt der tausend Planeten",
+      3,
+      [
+       "Valerian",
+       "Valerian and the City of a Thousand Planets"
+      ]
+     ],
+     [
+      "Pacific Rim",
+      3
+     ],
+     [
+      "Life",
+      3
+     ],
+     [
+      "Auslöschung",
+      3,
+      [
+       "Annihilation"
+      ]
+     ],
+     [
+      "10 Cloverfield Lane",
+      3
+     ],
+     [
+      "Skyline",
+      3
+     ],
+     [
+      "The Faculty – Trau keinem Lehrer",
+      3,
+      [
+       "The Faculty"
+      ]
+     ],
+     [
+      "The World’s End",
+      3,
+      [
+       "The World's End"
+      ]
+     ],
+     [
+      "Men in Black: International",
+      3
+     ],
+     [
+      "Captain Marvel",
+      3
+     ],
+     [
+      "Starman",
+      3
+     ],
+     [
+      "Enemy Mine – Geliebter Feind",
+      3,
+      [
+       "Enemy Mine"
+      ]
+     ],
+     [
+      "Der Gigant aus dem All",
+      3,
+      [
+       "The Iron Giant"
+      ]
+     ],
+     [
+      "Megamind",
+      3
+     ],
+     [
+      "Oblivion",
+      3
+     ],
+     [
+      "Ender’s Game",
+      3,
+      [
+       "Ender's Game",
+       "Das große Spiel"
+      ]
+     ],
+     [
+      "Nachbarn der 3. Art",
+      3,
+      [
+       "The Watch"
+      ]
+     ],
+     [
+      "Spaceballs",
+      3
+     ],
+     [
+      "Predators",
+      3
+     ],
+     [
+      "Prey",
+      3
+     ],
+     [
+      "Home – Ein smektakulärer Trip",
+      3,
+      [
+       "Home"
+      ]
+     ],
+     [
+      "Slither – Voll auf den Schleim gegangen",
+      4,
+      [
+       "Slither"
+      ]
+     ],
+     [
+      "Dark City",
+      4
+     ],
+     [
+      "Plan 9 aus dem Weltall",
+      4,
+      [
+       "Plan 9 from Outer Space",
+       "Plan 9"
+      ]
+     ],
+     [
+      "Space Invaders",
+      4,
+      [
+       "Killer Klowns from Outer Space"
+      ]
+     ],
+     [
+      "The Hidden – Das unsagbar Böse",
+      4,
+      [
+       "The Hidden"
+      ]
+     ],
+     [
+      "Lifeforce – Die tödliche Bedrohung",
+      4,
+      [
+       "Lifeforce"
+      ]
+     ],
+     [
+      "Feuer am Himmel",
+      4,
+      [
+       "Fire in the Sky"
+      ]
+     ],
+     [
+      "Der Mann, der vom Himmel fiel",
+      4,
+      [
+       "The Man Who Fell to Earth"
+      ]
+     ],
+     [
+      "Der phantastische Planet",
+      4,
+      [
+       "Fantastic Planet",
+       "La Planète sauvage"
+      ]
+     ],
+     [
+      "Gefahr aus dem Weltall",
+      4,
+      [
+       "It Came from Outer Space"
+      ]
+     ],
+     [
+      "Alarm im Weltall",
+      4,
+      [
+       "Forbidden Planet"
+      ]
+     ],
+     [
+      "Bad Taste",
+      4
+     ],
+     [
+      "Dark Skies – Sie sind unter uns",
+      4,
+      [
+       "Dark Skies"
+      ]
+     ],
+     [
+      "Kin-dza-dza!",
+      5,
+      [
+       "Kin-dza-dza"
+      ]
+     ],
+     [
+      "Liquid Sky",
+      5
+     ],
+     [
+      "Der Bruder vom anderen Stern",
+      5,
+      [
+       "The Brother from Another Planet"
+      ]
+     ],
+     [
+      "Die Besucher",
+      5,
+      [
+       "Communion"
+      ]
+     ],
+     [
+      "Fliegende Untertassen greifen an",
+      5,
+      [
+       "Earth vs. the Flying Saucers"
+      ]
+     ],
+     [
+      "Planet des Grauens",
+      5,
+      [
+       "Galaxy of Terror"
+      ]
+     ],
+     [
+      "Xtro",
+      5
+     ]
+    ]
+   },
+   {
+    "en": "Name something that’s naturally pink",
+    "de": "Nenne etwas, das von Natur aus rosa ist",
+    "answers": [
+     [
+      "Flamingo",
+      0
+     ],
+     [
+      "Schwein",
+      0,
+      [
+       "Pig",
+       "Ferkel",
+       "Sau"
+      ]
+     ],
+     [
+      "Kirschblüte",
+      0,
+      [
+       "Cherry blossom",
+       "Sakura"
+      ]
+     ],
+     [
+      "Lachs",
+      0,
+      [
+       "Salmon",
+       "Lachsfleisch"
+      ]
+     ],
+     [
+      "Rose",
+      0,
+      [
+       "Rosen"
+      ]
+     ],
+     [
+      "Zunge",
+      0,
+      [
+       "Tongue"
+      ]
+     ],
+     [
+      "Lippen",
+      2,
+      [
+       "Lips",
+       "Lippe"
+      ]
+     ],
+     [
+      "Garnele",
+      2,
+      [
+       "Shrimp",
+       "Krabbe",
+       "Prawn",
+       "Krevette"
+      ]
+     ],
+     [
+      "Axolotl",
+      2
+     ],
+     [
+      "Rosenquarz",
+      2,
+      [
+       "Rose quartz"
+      ]
+     ],
+     [
+      "Grapefruit",
+      2,
+      [
+       "Pink grapefruit",
+       "Pampelmuse"
+      ]
+     ],
+     [
+      "Wassermelone",
+      2,
+      [
+       "Watermelon"
+      ]
+     ],
+     [
+      "Drachenfrucht",
+      2,
+      [
+       "Dragon fruit",
+       "Pitaya",
+       "Pitahaya"
+      ]
+     ],
+     [
+      "Zahnfleisch",
+      2,
+      [
+       "Gums"
+      ]
+     ],
+     [
+      "Pfingstrose",
+      2,
+      [
+       "Peony",
+       "Päonie"
+      ]
+     ],
+     [
+      "Hortensie",
+      2,
+      [
+       "Hydrangea"
+      ]
+     ],
+     [
+      "Nelke",
+      2,
+      [
+       "Carnation"
+      ]
+     ],
+     [
+      "Tulpe",
+      2,
+      [
+       "Tulip"
+      ]
+     ],
+     [
+      "Magnolie",
+      2,
+      [
+       "Magnolia"
+      ]
+     ],
+     [
+      "Fuchsie",
+      2,
+      [
+       "Fuchsia"
+      ]
+     ],
+     [
+      "Orchidee",
+      2,
+      [
+       "Orchid"
+      ]
+     ],
+     [
+      "Himalaya-Salz",
+      2,
+      [
+       "Himalayan salt",
+       "Pink salt",
+       "Himalayasalz"
+      ]
+     ],
+     [
+      "Regenwurm",
+      2,
+      [
+       "Earthworm",
+       "Wurm"
+      ]
+     ],
+     [
+      "Sonnenuntergang",
+      2,
+      [
+       "Sunset",
+       "Abendrot",
+       "Morgenrot"
+      ]
+     ],
+     [
+      "Nacktmull",
+      3,
+      [
+       "Naked mole rat"
+      ]
+     ],
+     [
+      "Amazonasdelfin",
+      3,
+      [
+       "Pink river dolphin",
+       "Boto",
+       "Flussdelfin"
+      ]
+     ],
+     [
+      "Rosalöffler",
+      3,
+      [
+       "Roseate spoonbill"
+      ]
+     ],
+     [
+      "Azalee",
+      3,
+      [
+       "Azalea"
+      ]
+     ],
+     [
+      "Rhododendron",
+      3
+     ],
+     [
+      "Oleander",
+      3
+     ],
+     [
+      "Heidekraut",
+      3,
+      [
+       "Heather",
+       "Erika",
+       "Heide"
+      ]
+     ],
+     [
+      "Lotusblume",
+      3,
+      [
+       "Lotus",
+       "Pink lotus"
+      ]
+     ],
+     [
+      "Seerose",
+      3,
+      [
+       "Water lily"
+      ]
+     ],
+     [
+      "Koralle",
+      3,
+      [
+       "Coral"
+      ]
+     ],
+     [
+      "Rosa Pfeffer",
+      3,
+      [
+       "Pink peppercorn",
+       "Pink pepper"
+      ]
+     ],
+     [
+      "Rhabarber",
+      3,
+      [
+       "Rhubarb"
+      ]
+     ],
+     [
+      "Litschi",
+      3,
+      [
+       "Lychee",
+       "Litchi"
+      ]
+     ],
+     [
+      "Guave",
+      3,
+      [
+       "Guava"
+      ]
+     ],
+     [
+      "Feige",
+      3,
+      [
+       "Fig"
+      ]
+     ],
+     [
+      "Forelle",
+      3,
+      [
+       "Trout"
+      ]
+     ],
+     [
+      "Nagelbett",
+      3,
+      [
+       "Fingernägel",
+       "Nail bed"
+      ]
+     ],
+     [
+      "Lunge",
+      3,
+      [
+       "Lungs"
+      ]
+     ],
+     [
+      "Gehirn",
+      3,
+      [
+       "Brain"
+      ]
+     ],
+     [
+      "Rattenschwanz",
+      3,
+      [
+       "Rat tail",
+       "Mäuseschwanz"
+      ]
+     ],
+     [
+      "Pfotenballen",
+      3,
+      [
+       "Paw pads",
+       "Pfote"
+      ]
+     ],
+     [
+      "Albino-Augen",
+      3,
+      [
+       "Albino eyes"
+      ]
+     ],
+     [
+      "Flamingoblume",
+      3,
+      [
+       "Anthurium"
+      ]
+     ],
+     [
+      "Kosmee",
+      3,
+      [
+       "Cosmos",
+       "Schmuckkörbchen"
+      ]
+     ],
+     [
+      "Dahlie",
+      3,
+      [
+       "Dahlia"
+      ]
+     ],
+     [
+      "Mandelblüte",
+      3,
+      [
+       "Almond blossom"
+      ]
+     ],
+     [
+      "Apfelblüte",
+      3,
+      [
+       "Apple blossom"
+      ]
+     ],
+     [
+      "Pfirsichblüte",
+      3,
+      [
+       "Peach blossom"
+      ]
+     ],
+     [
+      "Löwenmäulchen",
+      3,
+      [
+       "Snapdragon"
+      ]
+     ],
+     [
+      "Bougainvillea",
+      3,
+      [
+       "Bougainvillee"
+      ]
+     ],
+     [
+      "Hibiskus",
+      3,
+      [
+       "Hibiscus"
+      ]
+     ],
+     [
+      "Lake Hillier",
+      4,
+      [
+       "Rosa See",
+       "Pink lake"
+      ]
+     ],
+     [
+      "Pink Sands Beach",
+      4,
+      [
+       "Rosa Strand",
+       "Pink beach",
+       "Elafonisi"
+      ]
+     ],
+     [
+      "Gürtelmull",
+      4,
+      [
+       "Pink fairy armadillo",
+       "Gürteltier"
+      ]
+     ],
+     [
+      "Orchideenmantis",
+      4,
+      [
+       "Orchid mantis"
+      ]
+     ],
+     [
+      "Rosakakadu",
+      4,
+      [
+       "Galah",
+       "Rosa Kakadu"
+      ]
+     ],
+     [
+      "Rosapelikan",
+      4,
+      [
+       "Rosy pelican",
+       "Great white pelican"
+      ]
+     ],
+     [
+      "Rosa Diamant",
+      4,
+      [
+       "Pink diamond"
+      ]
+     ],
+     [
+      "Rosa Turmalin",
+      4,
+      [
+       "Pink tourmaline",
+       "Rubellit"
+      ]
+     ],
+     [
+      "Polarlicht",
+      4,
+      [
+       "Aurora",
+       "Nordlicht"
+      ]
+     ],
+     [
+      "Wicke",
+      4,
+      [
+       "Sweet pea",
+       "Duftwicke"
+      ]
+     ],
+     [
+      "Kreppmyrte",
+      4,
+      [
+       "Crape myrtle",
+       "Lagerstroemie"
+      ]
+     ],
+     [
+      "Lac Rose",
+      5,
+      [
+       "Retba-See",
+       "Lake Retba"
+      ]
+     ],
+     [
+      "Hutt Lagoon",
+      5
+     ],
+     [
+      "Rhodochrosit",
+      5,
+      [
+       "Rhodochrosite"
+      ]
+     ],
+     [
+      "Morganit",
+      5,
+      [
+       "Morganite"
+      ]
+     ],
+     [
+      "Kunzit",
+      5,
+      [
+       "Kunzite"
+      ]
+     ],
+     [
+      "Rosenstar",
+      5,
+      [
+       "Rosy starling"
+      ]
+     ],
+     [
+      "Rosentaube",
+      5,
+      [
+       "Pink pigeon"
+      ]
+     ],
+     [
+      "Rosa Nacktschnecke",
+      5,
+      [
+       "Pink slug",
+       "Kaputar-Nacktschnecke"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a city or town that starts with B",
+    "de": "Nenne eine Stadt oder einen Ort, der mit B beginnt (deutscher oder englischer Name)",
+    "answers": [
+     [
+      "Berlin",
+      0
+     ],
+     [
+      "Barcelona",
+      0
+     ],
+     [
+      "Bremen",
+      0
+     ],
+     [
+      "Bonn",
+      0
+     ],
+     [
+      "Brüssel",
+      0,
+      [
+       "Brussels",
+       "Bruxelles",
+       "Brussel"
+      ]
+     ],
+     [
+      "Boston",
+      0
+     ],
+     [
+      "Bangkok",
+      0
+     ],
+     [
+      "Budapest",
+      0
+     ],
+     [
+      "Bielefeld",
+      2
+     ],
+     [
+      "Bochum",
+      2
+     ],
+     [
+      "Braunschweig",
+      2,
+      [
+       "Brunswick"
+      ]
+     ],
+     [
+      "Bamberg",
+      2
+     ],
+     [
+      "Bayreuth",
+      2
+     ],
+     [
+      "Baden-Baden",
+      2
+     ],
+     [
+      "Bern",
+      2,
+      [
+       "Berne"
+      ]
+     ],
+     [
+      "Basel",
+      2,
+      [
+       "Bâle"
+      ]
+     ],
+     [
+      "Bratislava",
+      2,
+      [
+       "Pressburg"
+      ]
+     ],
+     [
+      "Belgrad",
+      2,
+      [
+       "Belgrade",
+       "Beograd"
+      ]
+     ],
+     [
+      "Bukarest",
+      2,
+      [
+       "Bucharest",
+       "București"
+      ]
+     ],
+     [
+      "Brügge",
+      2,
+      [
+       "Bruges",
+       "Brugge"
+      ]
+     ],
+     [
+      "Bordeaux",
+      2
+     ],
+     [
+      "Birmingham",
+      2
+     ],
+     [
+      "Bristol",
+      2
+     ],
+     [
+      "Bath",
+      2
+     ],
+     [
+      "Belfast",
+      2
+     ],
+     [
+      "Brighton",
+      2
+     ],
+     [
+      "Buenos Aires",
+      2
+     ],
+     [
+      "Bogotá",
+      2,
+      [
+       "Bogota"
+      ]
+     ],
+     [
+      "Brasília",
+      2,
+      [
+       "Brasilia"
+      ]
+     ],
+     [
+      "Baltimore",
+      2
+     ],
+     [
+      "Buffalo",
+      2
+     ],
+     [
+      "Bologna",
+      2
+     ],
+     [
+      "Bari",
+      2
+     ],
+     [
+      "Bergamo",
+      2
+     ],
+     [
+      "Bilbao",
+      2
+     ],
+     [
+      "Benidorm",
+      2
+     ],
+     [
+      "Bergen",
+      2
+     ],
+     [
+      "Bombay",
+      2,
+      [
+       "Mumbai"
+      ]
+     ],
+     [
+      "Bangalore",
+      2,
+      [
+       "Bengaluru"
+      ]
+     ],
+     [
+      "Beirut",
+      2,
+      [
+       "Beyrouth"
+      ]
+     ],
+     [
+      "Bagdad",
+      2,
+      [
+       "Baghdad"
+      ]
+     ],
+     [
+      "Busan",
+      2,
+      [
+       "Pusan"
+      ]
+     ],
+     [
+      "Brisbane",
+      2
+     ],
+     [
+      "Beverly Hills",
+      2
+     ],
+     [
+      "Peking",
+      2,
+      [
+       "Beijing"
+      ]
+     ],
+     [
+      "Bremerhaven",
+      2
+     ],
+     [
+      "Bethlehem",
+      3,
+      [
+       "Betlehem"
+      ]
+     ],
+     [
+      "Bottrop",
+      3
+     ],
+     [
+      "Bocholt",
+      3
+     ],
+     [
+      "Böblingen",
+      3,
+      [
+       "Boeblingen"
+      ]
+     ],
+     [
+      "Bautzen",
+      3
+     ],
+     [
+      "Bad Homburg",
+      3
+     ],
+     [
+      "Bergisch Gladbach",
+      3
+     ],
+     [
+      "Bitterfeld",
+      3
+     ],
+     [
+      "Bingen",
+      3
+     ],
+     [
+      "Biberach",
+      3
+     ],
+     [
+      "Bad Kissingen",
+      3
+     ],
+     [
+      "Berchtesgaden",
+      3
+     ],
+     [
+      "Bregenz",
+      3
+     ],
+     [
+      "Bozen",
+      3,
+      [
+       "Bolzano"
+      ]
+     ],
+     [
+      "Brescia",
+      3
+     ],
+     [
+      "Brest",
+      3
+     ],
+     [
+      "Biarritz",
+      3
+     ],
+     [
+      "Bournemouth",
+      3
+     ],
+     [
+      "Blackpool",
+      3
+     ],
+     [
+      "Bradford",
+      3
+     ],
+     [
+      "Baton Rouge",
+      3
+     ],
+     [
+      "Berkeley",
+      3
+     ],
+     [
+      "Baku",
+      3
+     ],
+     [
+      "Brünn",
+      3,
+      [
+       "Brno"
+      ]
+     ],
+     [
+      "Babylon",
+      3,
+      [
+       "Babel"
+      ]
+     ],
+     [
+      "Burgas",
+      4
+     ],
+     [
+      "Banja Luka",
+      4
+     ],
+     [
+      "Besançon",
+      4,
+      [
+       "Besancon"
+      ]
+     ],
+     [
+      "Bakersfield",
+      4
+     ],
+     [
+      "Burbank",
+      4
+     ],
+     [
+      "Bismarck",
+      4
+     ],
+     [
+      "Billings",
+      4
+     ],
+     [
+      "Burlington",
+      4
+     ],
+     [
+      "Bloomington",
+      4
+     ],
+     [
+      "Bursa",
+      4
+     ],
+     [
+      "Bischkek",
+      4,
+      [
+       "Bishkek"
+      ]
+     ],
+     [
+      "Bamako",
+      4
+     ],
+     [
+      "Bridgetown",
+      4
+     ],
+     [
+      "Bloemfontein",
+      4
+     ],
+     [
+      "Brazzaville",
+      4
+     ],
+     [
+      "Bhopal",
+      4
+     ],
+     [
+      "Buchara",
+      4,
+      [
+       "Bukhara"
+      ]
+     ],
+     [
+      "Białystok",
+      4,
+      [
+       "Bialystok"
+      ]
+     ],
+     [
+      "Braga",
+      4
+     ],
+     [
+      "Burgos",
+      4
+     ],
+     [
+      "Bayonne",
+      4
+     ],
+     [
+      "Braunau",
+      4,
+      [
+       "Braunau am Inn"
+      ]
+     ],
+     [
+      "Bad Ischl",
+      4
+     ],
+     [
+      "Baden bei Wien",
+      4,
+      [
+       "Baden"
+      ]
+     ],
+     [
+      "Bellinzona",
+      4
+     ],
+     [
+      "Biel/Bienne",
+      4,
+      [
+       "Biel",
+       "Bienne"
+      ]
+     ],
+     [
+      "Byzanz",
+      4,
+      [
+       "Byzantium",
+       "Byzantion"
+      ]
+     ],
+     [
+      "Batumi",
+      4
+     ],
+     [
+      "Belo Horizonte",
+      4
+     ],
+     [
+      "Barranquilla",
+      4
+     ],
+     [
+      "Bolton",
+      4
+     ],
+     [
+      "Blackburn",
+      4
+     ],
+     [
+      "Belém",
+      4,
+      [
+       "Belem"
+      ]
+     ],
+     [
+      "Bangor",
+      4
+     ],
+     [
+      "Brașov",
+      4,
+      [
+       "Brasov",
+       "Kronstadt"
+      ]
+     ],
+     [
+      "Bangui",
+      5
+     ],
+     [
+      "Banjul",
+      5
+     ],
+     [
+      "Bujumbura",
+      5
+     ],
+     [
+      "Bissau",
+      5
+     ],
+     [
+      "Bandar Seri Begawan",
+      5
+     ],
+     [
+      "Basseterre",
+      5
+     ],
+     [
+      "Belmopan",
+      5
+     ],
+     [
+      "Blantyre",
+      5
+     ],
+     [
+      "Bulawayo",
+      5
+     ],
+     [
+      "Benin City",
+      5
+     ],
+     [
+      "Bydgoszcz",
+      5,
+      [
+       "Bromberg"
+      ]
+     ],
+     [
+      "Bodø",
+      5,
+      [
+       "Bodo"
+      ]
+     ],
+     [
+      "Borås",
+      5,
+      [
+       "Boras"
+      ]
+     ],
+     [
+      "Bariloche",
+      5,
+      [
+       "San Carlos de Bariloche"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name something that gets shorter as you use it up (no food)",
+    "de": "Nenne etwas, das beim Benutzen immer kürzer wird (kein Essen)",
+    "answers": [
+     [
+      "Bleistift",
+      0,
+      [
+       "Pencil",
+       "Stift"
+      ]
+     ],
+     [
+      "Kerze",
+      0,
+      [
+       "Candle"
+      ]
+     ],
+     [
+      "Seife",
+      0,
+      [
+       "Soap",
+       "Seifenstück",
+       "Kernseife"
+      ]
+     ],
+     [
+      "Radiergummi",
+      0,
+      [
+       "Eraser",
+       "Radierer"
+      ]
+     ],
+     [
+      "Klebeband",
+      0,
+      [
+       "Tape",
+       "Tesafilm",
+       "Tesa",
+       "Kreppband"
+      ]
+     ],
+     [
+      "Toilettenpapier",
+      0,
+      [
+       "Klopapier",
+       "Toilet paper",
+       "Toilet roll"
+      ]
+     ],
+     [
+      "Kreide",
+      0,
+      [
+       "Chalk",
+       "Tafelkreide"
+      ]
+     ],
+     [
+      "Zigarette",
+      0,
+      [
+       "Cigarette",
+       "Kippe"
+      ]
+     ],
+     [
+      "Buntstift",
+      2,
+      [
+       "Colored pencil",
+       "Farbstift"
+      ]
+     ],
+     [
+      "Wachsmalstift",
+      2,
+      [
+       "Crayon",
+       "Wachsmalkreide"
+      ]
+     ],
+     [
+      "Lippenstift",
+      2,
+      [
+       "Lipstick"
+      ]
+     ],
+     [
+      "Deostick",
+      2,
+      [
+       "Deodorant",
+       "Deo"
+      ]
+     ],
+     [
+      "Klebestift",
+      2,
+      [
+       "Glue stick",
+       "Pritt"
+      ]
+     ],
+     [
+      "Räucherstäbchen",
+      2,
+      [
+       "Incense",
+       "Incense stick"
+      ]
+     ],
+     [
+      "Zigarre",
+      2,
+      [
+       "Cigar"
+      ]
+     ],
+     [
+      "Streichholz",
+      2,
+      [
+       "Match",
+       "Zündholz"
+      ]
+     ],
+     [
+      "Zündschnur",
+      2,
+      [
+       "Fuse",
+       "Lunte"
+      ]
+     ],
+     [
+      "Küchenrolle",
+      2,
+      [
+       "Paper towel",
+       "Haushaltsrolle",
+       "Küchenpapier"
+      ]
+     ],
+     [
+      "Frischhaltefolie",
+      2,
+      [
+       "Cling film",
+       "Plastic wrap",
+       "Klarsichtfolie"
+      ]
+     ],
+     [
+      "Alufolie",
+      2,
+      [
+       "Aluminum foil",
+       "Tin foil",
+       "Aluminiumfolie"
+      ]
+     ],
+     [
+      "Zahnseide",
+      2,
+      [
+       "Dental floss",
+       "Floss"
+      ]
+     ],
+     [
+      "Wunderkerze",
+      2,
+      [
+       "Sparkler"
+      ]
+     ],
+     [
+      "Lippenpflegestift",
+      2,
+      [
+       "Labello",
+       "Chapstick",
+       "Lip balm"
+      ]
+     ],
+     [
+      "Faden",
+      3,
+      [
+       "Thread",
+       "Garn",
+       "Nähgarn",
+       "Garnrolle"
+      ]
+     ],
+     [
+      "Wolle",
+      3,
+      [
+       "Yarn",
+       "Wollknäuel",
+       "Strickwolle"
+      ]
+     ],
+     [
+      "Schnur",
+      3,
+      [
+       "String",
+       "Bindfaden",
+       "Kordel"
+      ]
+     ],
+     [
+      "Geschenkpapier",
+      3,
+      [
+       "Wrapping paper"
+      ]
+     ],
+     [
+      "Kassenrolle",
+      3,
+      [
+       "Bonrolle",
+       "Receipt roll"
+      ]
+     ],
+     [
+      "Trimmerfaden",
+      3,
+      [
+       "Mähfaden",
+       "Trimmer line"
+      ]
+     ],
+     [
+      "Lötzinn",
+      3,
+      [
+       "Solder"
+      ]
+     ],
+     [
+      "Zeichenkohle",
+      3,
+      [
+       "Charcoal",
+       "Kohlestift"
+      ]
+     ],
+     [
+      "Pastellkreide",
+      3,
+      [
+       "Pastel",
+       "Pastels"
+      ]
+     ],
+     [
+      "Kajalstift",
+      3,
+      [
+       "Kajal",
+       "Eyeliner",
+       "Eyeliner pencil"
+      ]
+     ],
+     [
+      "Augenbrauenstift",
+      3,
+      [
+       "Brow pencil",
+       "Eyebrow pencil"
+      ]
+     ],
+     [
+      "Schneiderkreide",
+      3,
+      [
+       "Tailor's chalk"
+      ]
+     ],
+     [
+      "Zimmermannsbleistift",
+      3,
+      [
+       "Carpenter's pencil"
+      ]
+     ],
+     [
+      "Bleistiftmine",
+      3,
+      [
+       "Druckbleistiftmine",
+       "Pencil lead",
+       "Graphitmine"
+      ]
+     ],
+     [
+      "Rasierseife",
+      3,
+      [
+       "Shaving soap"
+      ]
+     ],
+     [
+      "Badebombe",
+      3,
+      [
+       "Bath bomb"
+      ]
+     ],
+     [
+      "Holzscheit",
+      3,
+      [
+       "Firewood",
+       "Brennholz",
+       "Log"
+      ]
+     ],
+     [
+      "Fackel",
+      3,
+      [
+       "Torch"
+      ]
+     ],
+     [
+      "Zigarillo",
+      3,
+      [
+       "Cigarillo"
+      ]
+     ],
+     [
+      "Joint",
+      3
+     ],
+     [
+      "Grillkohle",
+      3,
+      [
+       "Holzkohle",
+       "Charcoal briquette"
+      ]
+     ],
+     [
+      "Teelicht",
+      3,
+      [
+       "Tea light"
+      ]
+     ],
+     [
+      "Angelschnur",
+      3,
+      [
+       "Fishing line"
+      ]
+     ],
+     [
+      "Paketband",
+      3,
+      [
+       "Packing tape"
+      ]
+     ],
+     [
+      "Backpapier",
+      3,
+      [
+       "Baking paper",
+       "Parchment paper"
+      ]
+     ],
+     [
+      "Shisha-Kohle",
+      3,
+      [
+       "Hookah coal"
+      ]
+     ],
+     [
+      "Docht",
+      3,
+      [
+       "Wick",
+       "Kerzendocht"
+      ]
+     ],
+     [
+      "Räucherspirale",
+      4,
+      [
+       "Mosquito coil",
+       "Mückenspirale"
+      ]
+     ],
+     [
+      "Schweißelektrode",
+      4,
+      [
+       "Welding rod",
+       "Schweißdraht",
+       "Elektrode"
+      ]
+     ],
+     [
+      "Bremsbelag",
+      4,
+      [
+       "Brake pad",
+       "Bremsklotz"
+      ]
+     ],
+     [
+      "Trennscheibe",
+      4,
+      [
+       "Cutting disc",
+       "Flexscheibe"
+      ]
+     ],
+     [
+      "Schleifstein",
+      4,
+      [
+       "Whetstone",
+       "Wetzstein"
+      ]
+     ],
+     [
+      "Sprengschnur",
+      4,
+      [
+       "Detonating cord"
+      ]
+     ],
+     [
+      "Filmrolle",
+      4,
+      [
+       "Film roll",
+       "Kleinbildfilm"
+      ]
+     ],
+     [
+      "Pflasterrolle",
+      4,
+      [
+       "Leukoplast",
+       "Medical tape"
+      ]
+     ],
+     [
+      "Mullbinde",
+      4,
+      [
+       "Bandage",
+       "Verband"
+      ]
+     ],
+     [
+      "Müllbeutelrolle",
+      4,
+      [
+       "Bin bags",
+       "Müllsäcke"
+      ]
+     ],
+     [
+      "Messerklinge",
+      4,
+      [
+       "Knife blade",
+       "Klinge"
+      ]
+     ],
+     [
+      "Besen",
+      4,
+      [
+       "Broom",
+       "Besenborsten"
+      ]
+     ],
+     [
+      "Moxa-Stange",
+      5,
+      [
+       "Moxa",
+       "Moxa stick"
+      ]
+     ],
+     [
+      "Kohlebürste",
+      5,
+      [
+       "Carbon brush",
+       "Motorkohle"
+      ]
+     ],
+     [
+      "Bürstendichtung",
+      5,
+      [
+       "Brush seal"
+      ]
+     ],
+     [
+      "Elektrodendraht",
+      5,
+      [
+       "Fülldraht",
+       "Flux-core wire"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a one-word food or drink that ends in I",
+    "de": "Nenne ein Essen oder Getränk aus einem Wort, das auf -i endet",
+    "answers": [
+     [
+      "Spaghetti",
+      0,
+      [
+       "Spagetti"
+      ]
+     ],
+     [
+      "Salami",
+      0
+     ],
+     [
+      "Sushi",
+      0
+     ],
+     [
+      "Kiwi",
+      0
+     ],
+     [
+      "Zucchini",
+      0,
+      [
+       "Zucchetti"
+      ]
+     ],
+     [
+      "Brokkoli",
+      0,
+      [
+       "Broccoli"
+      ]
+     ],
+     [
+      "Chili",
+      0,
+      [
+       "Chilli"
+      ]
+     ],
+     [
+      "Martini",
+      0
+     ],
+     [
+      "Ravioli",
+      2
+     ],
+     [
+      "Tortellini",
+      2
+     ],
+     [
+      "Fusilli",
+      2
+     ],
+     [
+      "Rigatoni",
+      2
+     ],
+     [
+      "Makkaroni",
+      2,
+      [
+       "Macaroni",
+       "Maccheroni"
+      ]
+     ],
+     [
+      "Cannelloni",
+      2
+     ],
+     [
+      "Tortelloni",
+      2
+     ],
+     [
+      "Gnocchi",
+      2
+     ],
+     [
+      "Panini",
+      2
+     ],
+     [
+      "Biscotti",
+      2
+     ],
+     [
+      "Cantuccini",
+      2
+     ],
+     [
+      "Bellini",
+      2
+     ],
+     [
+      "Daiquiri",
+      2
+     ],
+     [
+      "Lassi",
+      2,
+      [
+       "Mango Lassi"
+      ]
+     ],
+     [
+      "Chai",
+      2
+     ],
+     [
+      "Peperoni",
+      2,
+      [
+       "Pepperoni"
+      ]
+     ],
+     [
+      "Wasabi",
+      2
+     ],
+     [
+      "Teriyaki",
+      2
+     ],
+     [
+      "Kimchi",
+      2
+     ],
+     [
+      "Pastrami",
+      2
+     ],
+     [
+      "Halloumi",
+      2,
+      [
+       "Hallumi"
+      ]
+     ],
+     [
+      "Müsli",
+      2,
+      [
+       "Muesli",
+       "Müesli"
+      ]
+     ],
+     [
+      "Tzatziki",
+      2,
+      [
+       "Zaziki"
+      ]
+     ],
+     [
+      "Souvlaki",
+      2,
+      [
+       "Suflaki"
+      ]
+     ],
+     [
+      "Litschi",
+      2,
+      [
+       "Litchi"
+      ]
+     ],
+     [
+      "Maki",
+      2
+     ],
+     [
+      "Sashimi",
+      2
+     ],
+     [
+      "Mochi",
+      2
+     ],
+     [
+      "Chianti",
+      2
+     ],
+     [
+      "Negroni",
+      2
+     ],
+     [
+      "Campari",
+      2
+     ],
+     [
+      "Pepsi",
+      2
+     ],
+     [
+      "Kohlrabi",
+      2
+     ],
+     [
+      "Rösti",
+      2,
+      [
+       "Roesti"
+      ]
+     ],
+     [
+      "Crostini",
+      3
+     ],
+     [
+      "Amaretti",
+      3
+     ],
+     [
+      "Sukiyaki",
+      3
+     ],
+     [
+      "Biryani",
+      3,
+      [
+       "Biriyani"
+      ]
+     ],
+     [
+      "Chapati",
+      3,
+      [
+       "Chapatti"
+      ]
+     ],
+     [
+      "Roti",
+      3
+     ],
+     [
+      "Puri",
+      3,
+      [
+       "Poori"
+      ]
+     ],
+     [
+      "Bhaji",
+      3,
+      [
+       "Onion bhaji"
+      ]
+     ],
+     [
+      "Tahini",
+      3
+     ],
+     [
+      "Kaki",
+      3,
+      [
+       "Khaki"
+      ]
+     ],
+     [
+      "Peperoncini",
+      3
+     ],
+     [
+      "Nigiri",
+      3
+     ],
+     [
+      "Onigiri",
+      3
+     ],
+     [
+      "Yakitori",
+      3
+     ],
+     [
+      "Takoyaki",
+      3
+     ],
+     [
+      "Raki",
+      3,
+      [
+       "Rakı"
+      ]
+     ],
+     [
+      "Asti",
+      3
+     ],
+     [
+      "Bacardi",
+      3
+     ],
+     [
+      "Pelmeni",
+      3
+     ],
+     [
+      "Blini",
+      3
+     ],
+     [
+      "Ćevapčići",
+      3,
+      [
+       "Cevapcici",
+       "Cevapi"
+      ]
+     ],
+     [
+      "Chimichurri",
+      3
+     ],
+     [
+      "Kulfi",
+      3
+     ],
+     [
+      "Idli",
+      3
+     ],
+     [
+      "Tandoori",
+      3
+     ],
+     [
+      "Aioli",
+      3,
+      [
+       "Aïoli"
+      ]
+     ],
+     [
+      "Bulgogi",
+      3
+     ],
+     [
+      "Brei",
+      3,
+      [
+       "Haferbrei",
+       "Grießbrei"
+      ]
+     ],
+     [
+      "Okonomiyaki",
+      4
+     ],
+     [
+      "Dashi",
+      4
+     ],
+     [
+      "Umeboshi",
+      4
+     ],
+     [
+      "Frascati",
+      4
+     ],
+     [
+      "Tokaji",
+      4
+     ],
+     [
+      "Pirozhki",
+      4,
+      [
+       "Piroschki",
+       "Pirogi"
+      ]
+     ],
+     [
+      "Vareniki",
+      4,
+      [
+       "Wareniki"
+      ]
+     ],
+     [
+      "Bhindi",
+      4
+     ],
+     [
+      "Jalebi",
+      4
+     ],
+     [
+      "Rasmalai",
+      4
+     ],
+     [
+      "Panipuri",
+      4,
+      [
+       "Pani puri"
+      ]
+     ],
+     [
+      "Bhelpuri",
+      4,
+      [
+       "Bhel puri"
+      ]
+     ],
+     [
+      "Tteokbokki",
+      4,
+      [
+       "Topokki"
+      ]
+     ],
+     [
+      "Makgeolli",
+      4
+     ],
+     [
+      "Radi",
+      4
+     ],
+     [
+      "Birchermüesli",
+      4,
+      [
+       "Bircher Muesli"
+      ]
+     ],
+     [
+      "Gipfeli",
+      4
+     ],
+     [
+      "Syrniki",
+      5
+     ],
+     [
+      "Weggli",
+      5
+     ],
+     [
+      "Mailänderli",
+      5
+     ],
+     [
+      "Pappardelli",
+      5
+     ],
+     [
+      "Malfatti",
+      5
+     ],
+     [
+      "Grissini",
+      3
+     ],
+     [
+      "Tartufi",
+      5
+     ]
+    ]
+   },
+   {
+    "en": "Name a type of artwork",
+    "de": "Nenne eine Art von Kunstwerk",
+    "answers": [
+     [
+      "Gemälde",
+      0,
+      [
+       "Painting",
+       "Bild",
+       "Malerei"
+      ]
+     ],
+     [
+      "Skulptur",
+      0,
+      [
+       "Sculpture",
+       "Plastik",
+       "Bildhauerei"
+      ]
+     ],
+     [
+      "Zeichnung",
+      0,
+      [
+       "Drawing"
+      ]
+     ],
+     [
+      "Fotografie",
+      0,
+      [
+       "Photograph",
+       "Photo",
+       "Foto"
+      ]
+     ],
+     [
+      "Wandbild",
+      0,
+      [
+       "Mural",
+       "Wandmalerei"
+      ]
+     ],
+     [
+      "Porträt",
+      0,
+      [
+       "Portrait",
+       "Bildnis"
+      ]
+     ],
+     [
+      "Statue",
+      0,
+      [
+       "Standbild"
+      ]
+     ],
+     [
+      "Aquarell",
+      2,
+      [
+       "Watercolor",
+       "Watercolour",
+       "Wasserfarbenbild"
+      ]
+     ],
+     [
+      "Ölgemälde",
+      2,
+      [
+       "Oil painting",
+       "Ölbild"
+      ]
+     ],
+     [
+      "Stillleben",
+      2,
+      [
+       "Still life"
+      ]
+     ],
+     [
+      "Landschaftsgemälde",
+      2,
+      [
+       "Landscape",
+       "Landschaftsbild"
+      ]
+     ],
+     [
+      "Selbstporträt",
+      2,
+      [
+       "Self-portrait",
+       "Selbstbildnis"
+      ]
+     ],
+     [
+      "Graffiti",
+      2
+     ],
+     [
+      "Street Art",
+      2,
+      [
+       "Straßenkunst"
+      ]
+     ],
+     [
+      "Mosaik",
+      2,
+      [
+       "Mosaic"
+      ]
+     ],
+     [
+      "Fresko",
+      2,
+      [
+       "Fresco"
+      ]
+     ],
+     [
+      "Radierung",
+      2,
+      [
+       "Etching"
+      ]
+     ],
+     [
+      "Holzschnitt",
+      2,
+      [
+       "Woodcut"
+      ]
+     ],
+     [
+      "Lithografie",
+      2,
+      [
+       "Lithograph",
+       "Lithographie"
+      ]
+     ],
+     [
+      "Siebdruck",
+      2,
+      [
+       "Screen print",
+       "Serigrafie",
+       "Silkscreen"
+      ]
+     ],
+     [
+      "Skizze",
+      2,
+      [
+       "Sketch"
+      ]
+     ],
+     [
+      "Karikatur",
+      2,
+      [
+       "Caricature",
+       "Cartoon"
+      ]
+     ],
+     [
+      "Comic",
+      2
+     ],
+     [
+      "Installation",
+      2,
+      [
+       "Kunstinstallation"
+      ]
+     ],
+     [
+      "Keramik",
+      2,
+      [
+       "Ceramics",
+       "Töpferei",
+       "Pottery"
+      ]
+     ],
+     [
+      "Wandteppich",
+      2,
+      [
+       "Tapestry",
+       "Gobelin"
+      ]
+     ],
+     [
+      "Buntglasfenster",
+      2,
+      [
+       "Stained glass",
+       "Glasmalerei",
+       "Kirchenfenster"
+      ]
+     ],
+     [
+      "Origami",
+      2
+     ],
+     [
+      "Kalligrafie",
+      2,
+      [
+       "Calligraphy",
+       "Kalligraphie"
+      ]
+     ],
+     [
+      "Büste",
+      2,
+      [
+       "Bust"
+      ]
+     ],
+     [
+      "Relief",
+      2,
+      [
+       "Bas-Relief",
+       "Flachrelief"
+      ]
+     ],
+     [
+      "Collage",
+      2
+     ],
+     [
+      "Höhlenmalerei",
+      2,
+      [
+       "Cave painting",
+       "Felsmalerei"
+      ]
+     ],
+     [
+      "Illustration",
+      2
+     ],
+     [
+      "Pastell",
+      3,
+      [
+       "Pastel",
+       "Pastellbild"
+      ]
+     ],
+     [
+      "Kohlezeichnung",
+      3,
+      [
+       "Charcoal drawing"
+      ]
+     ],
+     [
+      "Bleistiftzeichnung",
+      3,
+      [
+       "Pencil drawing"
+      ]
+     ],
+     [
+      "Acrylbild",
+      3,
+      [
+       "Acrylic painting",
+       "Acrylgemälde"
+      ]
+     ],
+     [
+      "Akt",
+      3,
+      [
+       "Nude",
+       "Aktbild",
+       "Aktzeichnung"
+      ]
+     ],
+     [
+      "Triptychon",
+      3,
+      [
+       "Triptych"
+      ]
+     ],
+     [
+      "Ikone",
+      3,
+      [
+       "Icon"
+      ]
+     ],
+     [
+      "Miniatur",
+      3,
+      [
+       "Miniature"
+      ]
+     ],
+     [
+      "Kupferstich",
+      3,
+      [
+       "Copper engraving",
+       "Engraving",
+       "Gravur"
+      ]
+     ],
+     [
+      "Linolschnitt",
+      3,
+      [
+       "Linocut"
+      ]
+     ],
+     [
+      "Gouache",
+      3
+     ],
+     [
+      "Tempera",
+      3
+     ],
+     [
+      "Performance",
+      3,
+      [
+       "Performancekunst",
+       "Performance art"
+      ]
+     ],
+     [
+      "Videokunst",
+      3,
+      [
+       "Video art"
+      ]
+     ],
+     [
+      "Land Art",
+      3,
+      [
+       "Landart",
+       "Earth art"
+      ]
+     ],
+     [
+      "Digitale Kunst",
+      3,
+      [
+       "Digital art",
+       "Digital Painting"
+      ]
+     ],
+     [
+      "Pixel-Art",
+      3,
+      [
+       "Pixel art",
+       "Pixelkunst"
+      ]
+     ],
+     [
+      "NFT",
+      3
+     ],
+     [
+      "Schablonenkunst",
+      3,
+      [
+       "Stencil",
+       "Stencil art"
+      ]
+     ],
+     [
+      "Mobile",
+      3
+     ],
+     [
+      "Mandala",
+      3
+     ],
+     [
+      "Scherenschnitt",
+      3,
+      [
+       "Paper cutting",
+       "Papercut"
+      ]
+     ],
+     [
+      "Quilt",
+      3
+     ],
+     [
+      "Stickerei",
+      3,
+      [
+       "Embroidery"
+      ]
+     ],
+     [
+      "Glaskunst",
+      3,
+      [
+       "Glass art"
+      ]
+     ],
+     [
+      "Holzschnitzerei",
+      3,
+      [
+       "Wood carving",
+       "Schnitzerei"
+      ]
+     ],
+     [
+      "Eisskulptur",
+      3,
+      [
+       "Ice sculpture"
+      ]
+     ],
+     [
+      "Sandskulptur",
+      3,
+      [
+       "Sand sculpture",
+       "Sandburg"
+      ]
+     ],
+     [
+      "Petroglyphe",
+      3,
+      [
+       "Petroglyph",
+       "Felsritzung"
+      ]
+     ],
+     [
+      "Animation",
+      3,
+      [
+       "Zeichentrick"
+      ]
+     ],
+     [
+      "Tattoo",
+      3,
+      [
+       "Tätowierung"
+      ]
+     ],
+     [
+      "Body Painting",
+      3,
+      [
+       "Bodypainting",
+       "Körperbemalung"
+      ]
+     ],
+     [
+      "Plakat",
+      3,
+      [
+       "Poster"
+      ]
+     ],
+     [
+      "Kunstdruck",
+      3,
+      [
+       "Art print",
+       "Druckgrafik",
+       "Print"
+      ]
+     ],
+     [
+      "Polaroid",
+      3
+     ],
+     [
+      "Denkmal",
+      3,
+      [
+       "Monument"
+      ]
+     ],
+     [
+      "Diptychon",
+      4,
+      [
+       "Diptych"
+      ]
+     ],
+     [
+      "Monotypie",
+      4,
+      [
+       "Monotype"
+      ]
+     ],
+     [
+      "Aquatinta",
+      4,
+      [
+       "Aquatint"
+      ]
+     ],
+     [
+      "Sgraffito",
+      4
+     ],
+     [
+      "Trompe-l’œil",
+      4,
+      [
+       "Trompe-l'oeil",
+       "Trompe l'oeil"
+      ]
+     ],
+     [
+      "Assemblage",
+      4
+     ],
+     [
+      "Readymade",
+      4,
+      [
+       "Ready-made"
+      ]
+     ],
+     [
+      "Happening",
+      4
+     ],
+     [
+      "Lichtkunst",
+      4,
+      [
+       "Light art"
+      ]
+     ],
+     [
+      "Kinetische Kunst",
+      4,
+      [
+       "Kinetic art"
+      ]
+     ],
+     [
+      "Ikebana",
+      4
+     ],
+     [
+      "Bonsai",
+      4
+     ],
+     [
+      "Sandmalerei",
+      4,
+      [
+       "Sand painting",
+       "Sandmandala"
+      ]
+     ],
+     [
+      "Silhouette",
+      4
+     ],
+     [
+      "Intarsie",
+      4,
+      [
+       "Marquetry",
+       "Intarsia"
+      ]
+     ],
+     [
+      "Emaille",
+      4,
+      [
+       "Enamel"
+      ]
+     ],
+     [
+      "Batik",
+      4
+     ],
+     [
+      "Makramee",
+      4,
+      [
+       "Macramé",
+       "Macrame"
+      ]
+     ],
+     [
+      "Totempfahl",
+      4,
+      [
+       "Totem pole"
+      ]
+     ],
+     [
+      "Fotomontage",
+      4,
+      [
+       "Photomontage"
+      ]
+     ],
+     [
+      "Ukiyo-e",
+      4,
+      [
+       "Farbholzschnitt"
+      ]
+     ],
+     [
+      "Holografie",
+      4,
+      [
+       "Hologram",
+       "Hologramm"
+      ]
+     ],
+     [
+      "Henna",
+      4,
+      [
+       "Mehndi"
+      ]
+     ],
+     [
+      "Storyboard",
+      4
+     ],
+     [
+      "Diorama",
+      4
+     ],
+     [
+      "Maske",
+      4,
+      [
+       "Mask"
+      ]
+     ],
+     [
+      "Fries",
+      4,
+      [
+       "Frieze"
+      ]
+     ],
+     [
+      "Kintsugi",
+      4
+     ],
+     [
+      "Mezzotinto",
+      5,
+      [
+       "Mezzotint",
+       "Schabkunst"
+      ]
+     ],
+     [
+      "Enkaustik",
+      5,
+      [
+       "Encaustic"
+      ]
+     ],
+     [
+      "Anamorphose",
+      5,
+      [
+       "Anamorphosis"
+      ]
+     ],
+     [
+      "Frottage",
+      5
+     ],
+     [
+      "Décollage",
+      5,
+      [
+       "Decollage"
+      ]
+     ],
+     [
+      "Daguerreotypie",
+      5,
+      [
+       "Daguerreotype"
+      ]
+     ],
+     [
+      "Thangka",
+      5,
+      [
+       "Thanka"
+      ]
+     ],
+     [
+      "Zentangle",
+      5
+     ],
+     [
+      "Holzstich",
+      5,
+      [
+       "Wood engraving"
+      ]
+     ],
+     [
+      "Kaltnadelradierung",
+      5,
+      [
+       "Drypoint"
+      ]
+     ],
+     [
+      "Giclée",
+      5,
+      [
+       "Giclee"
+      ]
+     ],
+     [
+      "Azulejo",
+      5,
+      [
+       "Azulejos"
+      ]
+     ],
+     [
+      "Urushi",
+      5,
+      [
+       "Lackkunst",
+       "Lacquerware"
+      ]
+     ],
+     [
+      "Cloisonné",
+      5,
+      [
+       "Cloisonne"
+      ]
+     ],
+     [
+      "Netsuke",
+      5
+     ],
+     [
+      "Fabergé-Ei",
+      5,
+      [
+       "Faberge egg",
+       "Fabergé egg"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+    "de": "Nenne eine Spielerstatistik aus Fußball, Basketball, Cricket, Baseball, Rugby oder American Football",
+    "answers": [
+     [
+      "Tore",
+      0,
+      [
+       "Goals",
+       "Tor"
+      ]
+     ],
+     [
+      "Punkte",
+      0,
+      [
+       "Points"
+      ]
+     ],
+     [
+      "Vorlagen",
+      0,
+      [
+       "Assists",
+       "Torvorlagen",
+       "Assist"
+      ]
+     ],
+     [
+      "Rebounds",
+      0,
+      [
+       "Rebound"
+      ]
+     ],
+     [
+      "Home Runs",
+      0,
+      [
+       "Homerun",
+       "Home Run",
+       "HR"
+      ]
+     ],
+     [
+      "Touchdowns",
+      0,
+      [
+       "Touchdown",
+       "TD"
+      ]
+     ],
+     [
+      "Gelbe Karten",
+      2,
+      [
+       "Yellow cards",
+       "Gelbe Karte"
+      ]
+     ],
+     [
+      "Rote Karten",
+      2,
+      [
+       "Red cards",
+       "Rote Karte"
+      ]
+     ],
+     [
+      "Torschüsse",
+      2,
+      [
+       "Shots",
+       "Schüsse"
+      ]
+     ],
+     [
+      "Schüsse aufs Tor",
+      2,
+      [
+       "Shots on target",
+       "Shots on goal"
+      ]
+     ],
+     [
+      "Passquote",
+      2,
+      [
+       "Pass completion",
+       "Passgenauigkeit"
+      ]
+     ],
+     [
+      "Pässe",
+      2,
+      [
+       "Passes"
+      ]
+     ],
+     [
+      "Ballverluste",
+      2,
+      [
+       "Turnovers"
+      ]
+     ],
+     [
+      "Steals",
+      2,
+      [
+       "Ballgewinne"
+      ]
+     ],
+     [
+      "Blocks",
+      2,
+      [
+       "Blocked shots",
+       "Geblockte Würfe"
+      ]
+     ],
+     [
+      "Fouls",
+      2,
+      [
+       "Foul"
+      ]
+     ],
+     [
+      "Freiwurfquote",
+      2,
+      [
+       "Free throw percentage",
+       "Freiwürfe"
+      ]
+     ],
+     [
+      "Dreier",
+      2,
+      [
+       "Three-pointers",
+       "3-Punkte-Würfe",
+       "Dreipunktewürfe"
+      ]
+     ],
+     [
+      "Wurfquote",
+      2,
+      [
+       "Field goal percentage",
+       "FG%"
+      ]
+     ],
+     [
+      "Spielminuten",
+      2,
+      [
+       "Minutes played",
+       "Minuten"
+      ]
+     ],
+     [
+      "Einsätze",
+      2,
+      [
+       "Appearances",
+       "Spiele"
+      ]
+     ],
+     [
+      "Zu-null-Spiele",
+      2,
+      [
+       "Clean sheets",
+       "Weiße Weste"
+      ]
+     ],
+     [
+      "Paraden",
+      2,
+      [
+       "Saves",
+       "Torwartparaden"
+      ]
+     ],
+     [
+      "Tacklings",
+      2,
+      [
+       "Tackles",
+       "Tackle"
+      ]
+     ],
+     [
+      "Runs",
+      2,
+      [
+       "Läufe"
+      ]
+     ],
+     [
+      "Schlagdurchschnitt",
+      2,
+      [
+       "Batting average",
+       "AVG"
+      ]
+     ],
+     [
+      "RBI",
+      2,
+      [
+       "Runs batted in"
+      ]
+     ],
+     [
+      "ERA",
+      2,
+      [
+       "Earned run average"
+      ]
+     ],
+     [
+      "Strikeouts",
+      2,
+      [
+       "Strikeout",
+       "K"
+      ]
+     ],
+     [
+      "Hits",
+      2,
+      [
+       "Treffer"
+      ]
+     ],
+     [
+      "Wickets",
+      2,
+      [
+       "Wicket"
+      ]
+     ],
+     [
+      "Versuche",
+      2,
+      [
+       "Tries",
+       "Try"
+      ]
+     ],
+     [
+      "Passing Yards",
+      2,
+      [
+       "Passing-Yards",
+       "Passyards"
+      ]
+     ],
+     [
+      "Rushing Yards",
+      2,
+      [
+       "Rushing-Yards",
+       "Laufyards"
+      ]
+     ],
+     [
+      "Receiving Yards",
+      2,
+      [
+       "Receiving-Yards",
+       "Fangyards"
+      ]
+     ],
+     [
+      "Sacks",
+      2,
+      [
+       "Sack"
+      ]
+     ],
+     [
+      "Interceptions",
+      2,
+      [
+       "Interception",
+       "INT"
+      ]
+     ],
+     [
+      "Field Goals",
+      2,
+      [
+       "Field Goal",
+       "Feldtore"
+      ]
+     ],
+     [
+      "Double-Double",
+      3,
+      [
+       "Double Double"
+      ]
+     ],
+     [
+      "Triple-Double",
+      3,
+      [
+       "Triple Double"
+      ]
+     ],
+     [
+      "Elfmetertore",
+      3,
+      [
+       "Penalty goals",
+       "Elfmeter",
+       "Penalties"
+      ]
+     ],
+     [
+      "Kopfballtore",
+      3,
+      [
+       "Headed goals"
+      ]
+     ],
+     [
+      "Eigentore",
+      3,
+      [
+       "Own goals"
+      ]
+     ],
+     [
+      "Abseits",
+      3,
+      [
+       "Offsides",
+       "Abseitsstellungen"
+      ]
+     ],
+     [
+      "Expected Goals",
+      3,
+      [
+       "xG"
+      ]
+     ],
+     [
+      "Flanken",
+      3,
+      [
+       "Crosses"
+      ]
+     ],
+     [
+      "Dribblings",
+      3,
+      [
+       "Dribbles"
+      ]
+     ],
+     [
+      "Balleroberungen",
+      3,
+      [
+       "Ball recoveries"
+      ]
+     ],
+     [
+      "Klärungen",
+      3,
+      [
+       "Clearances"
+      ]
+     ],
+     [
+      "Laufdistanz",
+      3,
+      [
+       "Distance covered",
+       "Laufleistung",
+       "Kilometer"
+      ]
+     ],
+     [
+      "Plus-Minus",
+      3,
+      [
+       "Plus/Minus",
+       "+/-"
+      ]
+     ],
+     [
+      "Offensivrebounds",
+      3,
+      [
+       "Offensive rebounds"
+      ]
+     ],
+     [
+      "Defensivrebounds",
+      3,
+      [
+       "Defensive rebounds"
+      ]
+     ],
+     [
+      "Stolen Bases",
+      3,
+      [
+       "Gestohlene Bases"
+      ]
+     ],
+     [
+      "Walks",
+      3,
+      [
+       "Base on balls",
+       "BB"
+      ]
+     ],
+     [
+      "Doubles",
+      3,
+      [
+       "Double"
+      ]
+     ],
+     [
+      "Triples",
+      3,
+      [
+       "Triple"
+      ]
+     ],
+     [
+      "Siege",
+      3,
+      [
+       "Wins",
+       "Pitcher-Siege"
+      ]
+     ],
+     [
+      "Grand Slams",
+      3,
+      [
+       "Grand Slam"
+      ]
+     ],
+     [
+      "Strike Rate",
+      3,
+      [
+       "Strike-Rate"
+      ]
+     ],
+     [
+      "Centuries",
+      3,
+      [
+       "Century",
+       "Hunderter"
+      ]
+     ],
+     [
+      "Fänge",
+      3,
+      [
+       "Catches"
+      ]
+     ],
+     [
+      "Sixes",
+      3,
+      [
+       "Six"
+      ]
+     ],
+     [
+      "Hattrick",
+      3,
+      [
+       "Hat-trick",
+       "Hat trick"
+      ]
+     ],
+     [
+      "Erhöhungen",
+      3,
+      [
+       "Conversions"
+      ]
+     ],
+     [
+      "Straftritte",
+      3,
+      [
+       "Penalty kicks",
+       "Penalty goals"
+      ]
+     ],
+     [
+      "Raumgewinn",
+      3,
+      [
+       "Metres gained",
+       "Meters gained"
+      ]
+     ],
+     [
+      "Completions",
+      3,
+      [
+       "Komplettierte Pässe"
+      ]
+     ],
+     [
+      "Passer Rating",
+      3,
+      [
+       "Passer-Rating"
+      ]
+     ],
+     [
+      "Fumbles",
+      3,
+      [
+       "Fumble"
+      ]
+     ],
+     [
+      "Receptions",
+      3,
+      [
+       "Gefangene Pässe"
+      ]
+     ],
+     [
+      "Torschussvorlagen",
+      4,
+      [
+       "Key passes",
+       "Schlüsselpässe"
+      ]
+     ],
+     [
+      "Expected Assists",
+      4,
+      [
+       "xA"
+      ]
+     ],
+     [
+      "Kopfballduelle",
+      4,
+      [
+       "Aerial duels",
+       "Luftzweikämpfe"
+      ]
+     ],
+     [
+      "Zweikampfquote",
+      4,
+      [
+       "Duels won",
+       "Gewonnene Zweikämpfe"
+      ]
+     ],
+     [
+      "Sprints",
+      4
+     ],
+     [
+      "Höchstgeschwindigkeit",
+      4,
+      [
+       "Top speed",
+       "Topspeed"
+      ]
+     ],
+     [
+      "PER",
+      4,
+      [
+       "Player Efficiency Rating"
+      ]
+     ],
+     [
+      "OPS",
+      4,
+      [
+       "On-base plus slugging"
+      ]
+     ],
+     [
+      "WAR",
+      4,
+      [
+       "Wins Above Replacement"
+      ]
+     ],
+     [
+      "WHIP",
+      4
+     ],
+     [
+      "On-Base Percentage",
+      4,
+      [
+       "OBP"
+      ]
+     ],
+     [
+      "Slugging Percentage",
+      4,
+      [
+       "SLG"
+      ]
+     ],
+     [
+      "Innings Pitched",
+      4,
+      [
+       "IP"
+      ]
+     ],
+     [
+      "Shutouts",
+      4,
+      [
+       "Shutout"
+      ]
+     ],
+     [
+      "No-Hitter",
+      4,
+      [
+       "No-hitter"
+      ]
+     ],
+     [
+      "Economy Rate",
+      4,
+      [
+       "Economy"
+      ]
+     ],
+     [
+      "Half-Centuries",
+      4,
+      [
+       "Fifties",
+       "Fifty"
+      ]
+     ],
+     [
+      "Ducks",
+      4,
+      [
+       "Duck"
+      ]
+     ],
+     [
+      "Maiden Overs",
+      4,
+      [
+       "Maidens",
+       "Maiden"
+      ]
+     ],
+     [
+      "Run-outs",
+      4,
+      [
+       "Run out"
+      ]
+     ],
+     [
+      "Bowling Average",
+      4,
+      [
+       "Bowling-Durchschnitt"
+      ]
+     ],
+     [
+      "Fours",
+      4,
+      [
+       "Boundaries",
+       "Vierer"
+      ]
+     ],
+     [
+      "Drop Goals",
+      4,
+      [
+       "Dropkicks",
+       "Drop goal"
+      ]
+     ],
+     [
+      "Carries",
+      4,
+      [
+       "Ballträger-Läufe"
+      ]
+     ],
+     [
+      "Line Breaks",
+      4,
+      [
+       "Linebreaks"
+      ]
+     ],
+     [
+      "Offloads",
+      4,
+      [
+       "Offload"
+      ]
+     ],
+     [
+      "Missed Tackles",
+      4,
+      [
+       "Verpasste Tackles"
+      ]
+     ],
+     [
+      "Extra Points",
+      4,
+      [
+       "PAT",
+       "Point after touchdown"
+      ]
+     ],
+     [
+      "Yards per Carry",
+      4,
+      [
+       "YPC"
+      ]
+     ],
+     [
+      "QBR",
+      4,
+      [
+       "Total QBR"
+      ]
+     ],
+     [
+      "Punts",
+      4,
+      [
+       "Punt"
+      ]
+     ],
+     [
+      "True Shooting",
+      5,
+      [
+       "TS%",
+       "True shooting percentage"
+      ]
+     ],
+     [
+      "Usage Rate",
+      5,
+      [
+       "USG%"
+      ]
+     ],
+     [
+      "Perfect Game",
+      5
+     ],
+     [
+      "Stumpings",
+      5,
+      [
+       "Stumping"
+      ]
+     ],
+     [
+      "Five-Wicket Hauls",
+      5,
+      [
+       "Fifer",
+       "Five-for"
+      ]
+     ],
+     [
+      "Not Outs",
+      5,
+      [
+       "Not out"
+      ]
+     ],
+     [
+      "Lineout Steals",
+      5,
+      [
+       "Gestohlene Einwürfe"
+      ]
+     ],
+     [
+      "Handling Errors",
+      5,
+      [
+       "Knock-ons"
+      ]
+     ],
+     [
+      "Tackles for Loss",
+      5,
+      [
+       "TFL"
+      ]
+     ],
+     [
+      "Forced Fumbles",
+      5,
+      [
+       "Forced fumble"
+      ]
+     ],
+     [
+      "Pass Deflections",
+      5,
+      [
+       "Passes defended"
+      ]
+     ],
+     [
+      "Kick Return Yards",
+      5,
+      [
+       "Return yards"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "fermi": {
+  "questions": [
+   {
+    "q": "Wie viele neue Autos, Lkw und Busse laufen weltweit jede Minute vom Band?",
+    "unit": "Fahrzeuge",
+    "answer": 183,
+    "lead": "Starte bei den 8 Milliarden Menschen auf der Erde. Wie viele Autos gibt es? Vielleicht eins auf 6 Menschen, also rund 1,3 Milliarden. Ein Auto hält etwa 15 Jahre, also müssen die Fabriken jedes Jahr ungefähr ein Fünfzehntel davon neu bauen. Dann noch auf Minuten herunterrechnen.",
+    "source": "OICA world production statistics, 2025"
+   },
+   {
+    "q": "Walmart, die größte US-Supermarktkette, ist der größte private Arbeitgeber der Welt. Wie viele Menschen arbeiten dort weltweit?",
+    "unit": "Beschäftigte",
+    "answer": 2100000,
+    "lead": "In fast jeder US-Kleinstadt steht ein Walmart. Sagen wir 5.000 Märkte. Wie viele Leute arbeiten in einem? Ein paar Hundert klingt plausibel, dazu kommen Märkte im Ausland und Lager, also rechne mit 400 pro Markt.",
+    "source": "Walmart annual report, fiscal 2026"
+   },
+   {
+    "q": "Taylor Swifts „Eras Tour“ ist die umsatzstärkste Konzerttournee aller Zeiten. Wie viel Geld hat sie mit Tickets eingespielt – pro Minute, die Swift auf der Bühne stand?",
+    "unit": "US-Dollar",
+    "answer": 71500,
+    "lead": "Starte mit einer Stadionshow: etwa 70.000 Fans. Was kostete ein Ticket? Manche gingen für Tausende weg, die meisten aber für ein paar Hundert Dollar. Rechne mit 200 Dollar. Und die Show dauerte rund 3 Stunden.",
+    "source": "The New York Times; Swift's touring company"
+   }
+  ]
+ },
+ "perceptle": {
+  "variant": "normal",
+  "items": [
+   {
+    "variant": "normal",
+    "n": 83,
+    "dots": [
+     {
+      "x": 375.0901563116349,
+      "y": 251.41284437151626
+     },
+     {
+      "x": 499.4527399796061,
+      "y": 148.24220282724127
+     },
+     {
+      "x": 307.9912036191672,
+      "y": 391.5259559568949
+     },
+     {
+      "x": 371.3407186884433,
+      "y": 152.48333847383037
+     },
+     {
+      "x": 611.0347412526608,
+      "y": 157.40269809262827
+     },
+     {
+      "x": 75.83407245809212,
+      "y": 215.60893810354173
+     },
+     {
+      "x": 587.6934195961803,
+      "y": 74.59385816007853
+     },
+     {
+      "x": 287.34961370937526,
+      "y": 312.40369223756716
+     },
+     {
+      "x": 490.9911239380017,
+      "y": 88.30940659390762
+     },
+     {
+      "x": 567.0018686470576,
+      "y": 407.3928920738399
+     },
+     {
+      "x": 64.1376939532347,
+      "y": 309.9987169052474
+     },
+     {
+      "x": 293.14134494867176,
+      "y": 225.70995000191033
+     },
+     {
+      "x": 475.7107199821621,
+      "y": 420.3445045975968
+     },
+     {
+      "x": 260.3007599990815,
+      "y": 113.42840785859153
+     },
+     {
+      "x": 350.5498506803997,
+      "y": 105.17412621760741
+     },
+     {
+      "x": 295.25484517915174,
+      "y": 147.7527238568291
+     },
+     {
+      "x": 672.1231163339689,
+      "y": 197.05447762971744
+     },
+     {
+      "x": 738.3648368623108,
+      "y": 390.9698582137935
+     },
+     {
+      "x": 198.94342520739883,
+      "y": 228.3757674926892
+     },
+     {
+      "x": 286.35152970440686,
+      "y": 422.8094602073543
+     },
+     {
+      "x": 301.06072096386924,
+      "y": 442.83960175001994
+     },
+     {
+      "x": 458.2078616367653,
+      "y": 326.25474168686196
+     },
+     {
+      "x": 114.76635087979957,
+      "y": 320.890048800502
+     },
+     {
+      "x": 304.26062538987026,
+      "y": 263.16580042941496
+     },
+     {
+      "x": 103.8153138011694,
+      "y": 296.7682367307134
+     },
+     {
+      "x": 149.5206873305142,
+      "y": 92.48830902623013
+     },
+     {
+      "x": 615.095831034705,
+      "y": 247.80457793967798
+     },
+     {
+      "x": 177.7083793701604,
+      "y": 334.96748857200146
+     },
+     {
+      "x": 385.2664558123797,
+      "y": 321.91769981523976
+     },
+     {
+      "x": 576.6369779896922,
+      "y": 264.25292857689783
+     },
+     {
+      "x": 226.6191489319317,
+      "y": 163.70676584308967
+     },
+     {
+      "x": 632.7562902751379,
+      "y": 283.22181873722
+     },
+     {
+      "x": 418.9946350851096,
+      "y": 288.422013274394
+     },
+     {
+      "x": 212.67599588260055,
+      "y": 89.06079521402717
+     },
+     {
+      "x": 529.3667509430088,
+      "y": 158.6939610587433
+     },
+     {
+      "x": 397.94417183846235,
+      "y": 184.58020222606137
+     },
+     {
+      "x": 174.11841071676463,
+      "y": 228.19903848692775
+     },
+     {
+      "x": 338.7778504914604,
+      "y": 208.3161890343763
+     },
+     {
+      "x": 103.23519353056327,
+      "y": 74.13527096621692
+     },
+     {
+      "x": 348.2049297564663,
+      "y": 184.23896488267928
+     },
+     {
+      "x": 562.4544257298112,
+      "y": 440.5984710692428
+     },
+     {
+      "x": 296.0422465624288,
+      "y": 128.99994909763336
+     },
+     {
+      "x": 325.83202798385173,
+      "y": 183.31912757828832
+     },
+     {
+      "x": 193.6800705920905,
+      "y": 336.51814609998837
+     },
+     {
+      "x": 61.31167068146169,
+      "y": 204.5260586333461
+     },
+     {
+      "x": 715.5307990359142,
+      "y": 385.4036478418857
+     },
+     {
+      "x": 144.36055284226313,
+      "y": 373.70711772236973
+     },
+     {
+      "x": 391.0399360512383,
+      "y": 152.28199433302507
+     },
+     {
+      "x": 577.2364343120717,
+      "y": 317.365918494761
+     },
+     {
+      "x": 446.45819544792175,
+      "y": 170.62818250618875
+     },
+     {
+      "x": 222.49750785529613,
+      "y": 286.3727980153635
+     },
+     {
+      "x": 575.7335305749439,
+      "y": 284.40129704540595
+     },
+     {
+      "x": 705.6885133264586,
+      "y": 349.5830191182904
+     },
+     {
+      "x": 101.55244888039306,
+      "y": 112.97566444380209
+     },
+     {
+      "x": 547.7899742824957,
+      "y": 304.62926117004827
+     },
+     {
+      "x": 370.14159366022795,
+      "y": 90.02130133798346
+     },
+     {
+      "x": 274.8804140579887,
+      "y": 166.4731764048338
+     },
+     {
+      "x": 566.0299237119034,
+      "y": 358.0280276481062
+     },
+     {
+      "x": 359.58748198347166,
+      "y": 403.25629910686985
+     },
+     {
+      "x": 524.5797046250664,
+      "y": 289.9793616007082
+     },
+     {
+      "x": 309.4779082178138,
+      "y": 297.4739464232698
+     },
+     {
+      "x": 522.8075619623996,
+      "y": 353.4916553949006
+     },
+     {
+      "x": 152.7891839016229,
+      "y": 312.33891487820074
+     },
+     {
+      "x": 226.59201333066449,
+      "y": 257.36785428831354
+     },
+     {
+      "x": 720.4206901951693,
+      "y": 435.8595944731496
+     },
+     {
+      "x": 126.25893765827641,
+      "y": 220.97122686449438
+     },
+     {
+      "x": 637.1472613676451,
+      "y": 347.1545863104984
+     },
+     {
+      "x": 647.7391800307669,
+      "y": 369.9225086555816
+     },
+     {
+      "x": 435.6463986984454,
+      "y": 282.06448369892314
+     },
+     {
+      "x": 533.4023282025009,
+      "y": 115.35705944290385
+     },
+     {
+      "x": 223.7272676709108,
+      "y": 305.3586252918467
+     },
+     {
+      "x": 417.22263974137604,
+      "y": 264.5571314380504
+     },
+     {
+      "x": 638.2299340725876,
+      "y": 216.3126513804309
+     },
+     {
+      "x": 84.65753962518647,
+      "y": 63.72562197735533
+     },
+     {
+      "x": 71.56061175046489,
+      "y": 98.0422568693757
+     },
+     {
+      "x": 496.1643103696406,
+      "y": 223.71685666963458
+     },
+     {
+      "x": 401.996646435,
+      "y": 420.1690624654293
+     },
+     {
+      "x": 401.49575194111094,
+      "y": 211.77873719017953
+     },
+     {
+      "x": 624.1364323324524,
+      "y": 336.9217790151015
+     },
+     {
+      "x": 739.5828341366723,
+      "y": 262.53658834379166
+     },
+     {
+      "x": 310.5615082127042,
+      "y": 414.8557582590729
+     },
+     {
+      "x": 267.2120235580951,
+      "y": 420.74014803627506
+     },
+     {
+      "x": 140.95758091425523,
+      "y": 77.81620734604076
+     }
+    ],
+    "vel": [
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     }
+    ]
+   },
+   {
+    "variant": "normal",
+    "x0": 123.9638401567936,
+    "vx": 315.3936775623466,
+    "vy": 468.998786115217,
+    "T": 1.0422195247004822,
+    "landingX": 452.67328887935963,
+    "g": 900,
+    "bounces": 0
+   },
+   {
+    "variant": "normal",
+    "targetAngle": 325,
+    "frameAngle": 13.45447322097607,
+    "stripeOffsets": [
+     -71.70507615897804,
+     -39.84645302873105,
+     189.48447533417493
+    ]
+   },
+   {
+    "variant": "normal",
+    "bpm": 86,
+    "T": 697.6744186046511
+   },
+   {
+    "variant": "normal",
+    "mode": "fraction",
+    "num": 8,
+    "den": 15,
+    "fromLeft": false,
+    "x1": 100,
+    "x2": 700,
+    "targetX": 380
+   }
+  ],
+  "sigma": {
+   "count": {
+    "sigma": 0.2,
+    "friday": 0.32
+   },
+   "predict": {
+    "sigma": 60,
+    "friday": 90
+   },
+   "level": {
+    "sigma": 8,
+    "friday": 14
+   },
+   "tempo": {
+    "sigma": 60,
+    "friday": 85
+   },
+   "split": {
+    "sigma": 0.05,
+    "friday": 0.1
+   }
+  }
+ },
+ "magnitudle": {
+  "rounds": [
+   {
+    "t": {
+     "n": "Löwe (ausgewachsenes Männchen)",
+     "e": "🦁",
+     "i": "pinhead:lion",
+     "h": 1,
+     "m": 2.5634288272157564,
+     "f": "Kopf-Rumpf-Länge: 2,1 m"
+    },
+    "r": {
+     "n": "Pelikanschnabel (ausgewachsener Vogel)",
+     "e": "🐦",
+     "i": "iconoven:pelican",
+     "h": 1,
+     "m": 0.45
+    }
+   },
+   {
+    "t": {
+     "n": "Goldhamster (ausgewachsen)",
+     "e": "🐹",
+     "i": "uix-solid:hamster",
+     "h": 1,
+     "m": 0.188,
+     "f": "Kopf-Rumpf-Länge: 17,5 cm"
+    },
+    "r": {
+     "n": "Französische Bulldogge (Rüde)",
+     "e": "🐶",
+     "i": "uix-solid:dog-breed-bulldog",
+     "h": 1,
+     "m": 0.505
+    }
+   },
+   {
+    "t": {
+     "n": "Sphere in Las Vegas (Außenhülle)",
+     "e": "🌐",
+     "i": "mdi:circle",
+     "h": 1,
+     "m": 157.2768,
+     "f": "Kugelförmige Veranstaltungshalle in Las Vegas mit riesiger LED-Außenhaut, rund 157 m Durchmesser"
+    },
+    "r": {
+     "n": "Hoover Dam",
+     "e": "🏞️",
+     "i": "pinhead:dam",
+     "h": 0,
+     "m": 221.4
+    }
+   },
+   {
+    "t": {
+     "n": "Emu (ausgewachsen)",
+     "e": "🐦",
+     "i": "game-icons:ostrich",
+     "h": 0,
+     "m": 1.75,
+     "f": "Standhöhe: 1,75 m"
+    },
+    "r": {
+     "n": "Strauß (Männchen)",
+     "e": "🐦",
+     "i": "game-icons:ostrich",
+     "h": 0,
+     "m": 2.4
+    }
+   },
+   {
+    "t": {
+     "n": "Leitkegel",
+     "e": "🚧",
+     "i": "mdi:traffic-cone",
+     "h": 0,
+     "m": 0.7112,
+     "f": "Pylon zum Absichern von Gefahrenstellen und Lenken des Verkehrs; abgebildet ist das 71 cm hohe Modell „Revolution“ von JBC, von der Seite"
+    },
+    "r": {
+     "n": "Ampel",
+     "e": "🚦",
+     "i": "mdi:traffic-light",
+     "h": 0,
+     "m": 1.116
+    }
+   }
+  ]
+ }
+}
