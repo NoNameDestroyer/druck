@@ -1,2761 +1,3272 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "wordle": {
-  "word": "tread",
+  "word": "stuck",
   "lang": "en",
-  "de": "treten; Lauffläche, Reifenprofil",
-  "hint": "Den Fuß aufsetzen – oder das Rillenmuster, das einem Autoreifen Halt gibt"
+  "de": "festgefahren, stecken geblieben",
+  "hint": "So fühlst du dich, wenn es weder vor noch zurück geht – im Schlamm, im Aufzug oder bei einem Rätsel"
  },
  "travle": {
-  "from": "Benin",
-  "to": "Sierra Leone",
-  "de_from": "Benin",
-  "de_to": "Sierra Leone"
+  "from": "Western Sahara",
+  "to": "Uganda",
+  "de_from": "Westsahara",
+  "de_to": "Uganda"
  },
  "krillion": {
-  "day": 156,
+  "day": 157,
   "prompts": [
    {
-    "en": "Name a job where you perform for a live audience",
-    "de": "Nenne einen Beruf, bei dem man live vor Publikum auftritt",
+    "en": "Name something you squeeze to use",
+    "de": "Nenne etwas, das man zusammendrückt oder ausdrückt, um es zu benutzen",
     "answers": [
      [
-      "Sänger",
+      "Zahnpastatube",
       0,
       [
-       "Singer",
-       "Sängerin",
-       "Vocalist"
+       "Zahnpasta",
+       "Toothpaste",
+       "Zahncreme"
       ]
      ],
      [
-      "Schauspieler",
+      "Ketchupflasche",
       0,
       [
-       "Actor",
-       "Actress",
-       "Schauspielerin",
-       "Theaterschauspieler",
-       "Stage actor"
+       "Ketchup",
+       "Ketchup bottle"
       ]
      ],
      [
-      "Comedian",
+      "Schwamm",
       0,
       [
-       "Stand-up-Comedian",
-       "Stand-up comedian",
-       "Komiker",
-       "Comic",
-       "Comedienne"
+       "Sponge",
+       "Spülschwamm"
       ]
      ],
      [
-      "Musiker",
+      "Zitrone",
       0,
       [
-       "Musician",
-       "Musikerin"
+       "Lemon",
+       "Zitronen"
       ]
      ],
      [
-      "Tänzer",
+      "Senfflasche",
       0,
       [
-       "Dancer",
-       "Tänzerin"
+       "Senf",
+       "Mustard",
+       "Mustard bottle"
       ]
      ],
      [
-      "Zauberer",
+      "Klebertube",
       0,
       [
-       "Magician",
-       "Magier",
-       "Zauberkünstler"
+       "Kleber",
+       "Glue",
+       "Klebstoff",
+       "Glue bottle"
       ]
      ],
      [
-      "Clown",
+      "Stressball",
       0,
       [
-       "Zirkusclown"
+       "Stress ball",
+       "Knautschball"
       ]
      ],
      [
-      "DJ",
+      "Shampooflasche",
       2,
       [
-       "Disc Jockey",
-       "Diskjockey"
+       "Shampoo"
       ]
      ],
      [
-      "Rapper",
+      "Lotion",
       2,
       [
-       "Rapperin",
-       "Hip-Hop-Künstler"
+       "Handcreme",
+       "Hand cream",
+       "Hand lotion",
+       "Creme",
+       "Bodylotion",
+       "Cremetube"
       ]
      ],
      [
-      "Balletttänzer",
+      "Sonnencreme",
       2,
       [
-       "Ballet dancer",
-       "Ballerina",
-       "Ballett"
+       "Sunscreen",
+       "Sun cream"
       ]
      ],
      [
-      "Opernsänger",
+      "Honigflasche",
       2,
       [
-       "Opera singer",
-       "Opernsängerin"
+       "Honig",
+       "Honey",
+       "Honey bear"
       ]
      ],
      [
-      "Pianist",
+      "Limette",
       2,
       [
-       "Pianistin",
-       "Klavierspieler",
-       "Piano player"
+       "Lime"
       ]
      ],
      [
-      "Gitarrist",
+      "Orange",
       2,
       [
-       "Guitarist",
-       "Gitarristin"
-      ]
-     ],
-     [
-      "Schlagzeuger",
-      2,
-      [
-       "Drummer",
-       "Trommler"
-      ]
-     ],
-     [
-      "Dirigent",
-      2,
-      [
-       "Conductor",
-       "Dirigentin"
-      ]
-     ],
-     [
-      "Akrobat",
-      2,
-      [
-       "Acrobat",
-       "Akrobatin"
-      ]
-     ],
-     [
-      "Jongleur",
-      2,
-      [
-       "Juggler"
-      ]
-     ],
-     [
-      "Moderator",
-      2,
-      [
-       "Host",
-       "Presenter",
-       "Moderatorin",
-       "Fernsehmoderator"
-      ]
-     ],
-     [
-      "Geiger",
-      2,
-      [
-       "Violinist",
-       "Violinspieler",
-       "Violinistin"
-      ]
-     ],
-     [
-      "Kabarettist",
-      2,
-      [
-       "Cabaret artist",
-       "Kabarettistin"
-      ]
-     ],
-     [
-      "Profisportler",
-      2,
-      [
-       "Athlete",
-       "Sportler"
-      ]
-     ],
-     [
-      "Fußballspieler",
-      2,
-      [
-       "Footballer",
-       "Soccer player",
-       "Fußballer"
-      ]
-     ],
-     [
-      "Wrestler",
-      2,
-      [
-       "Professional wrestler",
-       "Catcher"
-      ]
-     ],
-     [
-      "Musicaldarsteller",
-      2,
-      [
-       "Musical theatre performer",
-       "Broadway performer"
-      ]
-     ],
-     [
-      "Straßenmusiker",
-      2,
-      [
-       "Busker",
-       "Street performer",
-       "Straßenkünstler"
-      ]
-     ],
-     [
-      "Stripper",
-      2,
-      [
-       "Stripperin",
-       "Exotic dancer"
-      ]
-     ],
-     [
-      "Dragqueen",
-      2,
-      [
-       "Drag queen",
-       "Drag performer"
-      ]
-     ],
-     [
-      "Model",
-      2,
-      [
-       "Laufstegmodel",
-       "Runway model",
-       "Mannequin"
-      ]
-     ],
-     [
-      "Bauchredner",
-      3,
-      [
-       "Ventriloquist"
-      ]
-     ],
-     [
-      "Puppenspieler",
-      3,
-      [
-       "Puppeteer",
-       "Marionettenspieler"
-      ]
-     ],
-     [
-      "Pantomime",
-      3,
-      [
-       "Mime",
-       "Mime artist"
-      ]
-     ],
-     [
-      "Redner",
-      3,
-      [
-       "Public speaker",
-       "Keynote speaker",
-       "Motivational speaker",
-       "Motivationstrainer"
-      ]
-     ],
-     [
-      "Trapezkünstler",
-      3,
-      [
-       "Trapeze artist"
-      ]
-     ],
-     [
-      "Seiltänzer",
-      3,
-      [
-       "Tightrope walker",
-       "Hochseilartist"
-      ]
-     ],
-     [
-      "Feuerspucker",
-      3,
-      [
-       "Fire breather",
-       "Fire eater",
-       "Feuerschlucker"
-      ]
-     ],
-     [
-      "Hypnotiseur",
-      3,
-      [
-       "Hypnotist",
-       "Showhypnotiseur"
-      ]
-     ],
-     [
-      "Mentalist",
-      3,
-      [
-       "Mind reader",
-       "Gedankenleser"
-      ]
-     ],
-     [
-      "Improvisationsschauspieler",
-      3,
-      [
-       "Improviser",
-       "Improv comedian",
-       "Improschauspieler"
-      ]
-     ],
-     [
-      "Cellist",
-      3,
-      [
-       "Cellistin"
-      ]
-     ],
-     [
-      "Trompeter",
-      3,
-      [
-       "Trumpeter"
-      ]
-     ],
-     [
-      "Saxofonist",
-      3,
-      [
-       "Saxophonist"
-      ]
-     ],
-     [
-      "Flötist",
-      3,
-      [
-       "Flautist",
-       "Flutist"
-      ]
-     ],
-     [
-      "Bassist",
-      3,
-      [
-       "Bass player"
-      ]
-     ],
-     [
-      "Organist",
-      3,
-      [
-       "Church organist",
-       "Kirchenorganist"
-      ]
-     ],
-     [
-      "Harfenist",
-      3,
-      [
-       "Harpist"
-      ]
-     ],
-     [
-      "Dichter",
-      3,
-      [
-       "Poet",
-       "Spoken word artist",
-       "Slam-Poet",
-       "Poetry-Slammer"
-      ]
-     ],
-     [
-      "Pfarrer",
-      3,
-      [
-       "Priest",
-       "Preacher",
-       "Pastor",
-       "Prediger"
-      ]
-     ],
-     [
-      "Burlesque-Tänzerin",
-      3,
-      [
-       "Burlesque dancer"
-      ]
-     ],
-     [
-      "Stepptänzer",
-      3,
-      [
-       "Tap dancer"
-      ]
-     ],
-     [
-      "Cheerleader",
-      3
-     ],
-     [
-      "Eiskunstläufer",
-      3,
-      [
-       "Figure skater"
-      ]
-     ],
-     [
-      "Dompteur",
-      3,
-      [
-       "Lion tamer",
-       "Tierbändiger",
-       "Animal trainer"
-      ]
-     ],
-     [
-      "Geschichtenerzähler",
-      3,
-      [
-       "Storyteller",
-       "Erzähler"
-      ]
-     ],
-     [
-      "Imitator",
-      3,
-      [
-       "Impressionist",
-       "Impersonator",
-       "Stimmenimitator"
-      ]
-     ],
-     [
-      "Boxer",
-      3,
-      [
-       "Boxprofi"
-      ]
-     ],
-     [
-      "Orchestermusiker",
-      3,
-      [
-       "Orchestra musician"
-      ]
-     ],
-     [
-      "Chorsänger",
-      3,
-      [
-       "Choir singer",
-       "Chorist"
-      ]
-     ],
-     [
-      "Stuntman",
-      3,
-      [
-       "Stunt performer",
-       "Stuntfrau"
-      ]
-     ],
-     [
-      "Politiker",
-      3,
-      [
-       "Politician"
-      ]
-     ],
-     [
-      "Zirkusdirektor",
-      3,
-      [
-       "Ringmaster"
-      ]
-     ],
-     [
-      "Entfesselungskünstler",
-      4,
-      [
-       "Escape artist",
-       "Escapologist"
-      ]
-     ],
-     [
-      "Schlangenmensch",
-      4,
-      [
-       "Contortionist",
-       "Kontorsionist"
-      ]
-     ],
-     [
-      "Schwertschlucker",
-      4,
-      [
-       "Sword swallower"
-      ]
-     ],
-     [
-      "Messerwerfer",
-      4,
-      [
-       "Knife thrower"
-      ]
-     ],
-     [
-      "Beatboxer",
-      4,
-      [
-       "Beatboxing"
-      ]
-     ],
-     [
-      "Flamencotänzer",
-      4,
-      [
-       "Flamenco dancer"
-      ]
-     ],
-     [
-      "Bauchtänzerin",
-      4,
-      [
-       "Belly dancer"
-      ]
-     ],
-     [
-      "Auktionator",
-      4,
-      [
-       "Auctioneer"
-      ]
-     ],
-     [
-      "Toastmaster",
-      4,
-      [
-       "Zeremonienmeister",
-       "Master of ceremonies"
-      ]
-     ],
-     [
-      "Warm-upper",
-      4,
-      [
-       "Warm-up comedian",
-       "Anheizer"
-      ]
-     ],
-     [
-      "Rodeoreiter",
-      4,
-      [
-       "Rodeo rider",
-       "Cowboy"
-      ]
-     ],
-     [
-      "Torero",
-      4,
-      [
-       "Bullfighter",
-       "Matador",
-       "Stierkämpfer"
-      ]
-     ],
-     [
-      "Kunstreiter",
-      4,
-      [
-       "Equestrian vaulter",
-       "Trick rider"
-      ]
-     ],
-     [
-      "Backgroundsänger",
-      4,
-      [
-       "Backup singer",
-       "Backing vocalist"
-      ]
-     ],
-     [
-      "Elvis-Imitator",
-      4,
-      [
-       "Elvis impersonator"
-      ]
-     ],
-     [
-      "Souffleur",
-      4,
-      [
-       "Prompter"
-      ]
-     ],
-     [
-      "Stadionsprecher",
-      4,
-      [
-       "Stadium announcer",
-       "Ringsprecher",
-       "Ring announcer"
-      ]
-     ],
-     [
-      "Museumsführer",
-      4,
-      [
-       "Tour guide",
-       "Fremdenführer"
-      ]
-     ],
-     [
-      "Dudelsackspieler",
-      4,
-      [
-       "Bagpiper",
-       "Piper"
-      ]
-     ],
-     [
-      "Posaunist",
-      4,
-      [
-       "Trombonist"
-      ]
-     ],
-     [
-      "Klarinettist",
-      4,
-      [
-       "Clarinetist"
-      ]
-     ],
-     [
-      "Oboist",
-      4
-     ],
-     [
-      "Fagottist",
-      4,
-      [
-       "Bassoonist"
-      ]
-     ],
-     [
-      "Banjospieler",
-      4,
-      [
-       "Banjo player",
-       "Banjoist"
-      ]
-     ],
-     [
-      "Akkordeonist",
-      4,
-      [
-       "Accordionist",
-       "Akkordeonspieler"
-      ]
-     ],
-     [
-      "Percussionist",
-      4,
-      [
-       "Perkussionist"
-      ]
-     ],
-     [
-      "Zweitbesetzung",
-      4,
-      [
-       "Understudy"
-      ]
-     ],
-     [
-      "Spielshow-Moderator",
-      4,
-      [
-       "Game show host",
-       "Quizmaster"
-      ]
-     ],
-     [
-      "Feuertänzer",
-      4,
-      [
-       "Fire dancer"
-      ]
-     ],
-     [
-      "Poledancer",
-      4,
-      [
-       "Pole dancer"
-      ]
-     ],
-     [
-      "Synchronschwimmer",
-      4,
-      [
-       "Synchronized swimmer"
-      ]
-     ],
-     [
-      "Kunstpfeifer",
-      5,
-      [
-       "Whistler",
-       "Kunstpfeiferin"
-      ]
-     ],
-     [
-      "Flohzirkusdirektor",
-      5,
-      [
-       "Flea circus director"
-      ]
-     ],
-     [
-      "Glasharfenspieler",
-      5,
-      [
-       "Glass harpist"
-      ]
-     ],
-     [
-      "Thereminspieler",
-      5,
-      [
-       "Theremin player",
-       "Thereminist"
-      ]
-     ],
-     [
-      "Rakugo-Erzähler",
-      5,
-      [
-       "Rakugoka",
-       "Rakugo"
-      ]
-     ],
-     [
-      "Kabuki-Darsteller",
-      5,
-      [
-       "Kabuki actor"
-      ]
-     ],
-     [
-      "Geisha",
-      5
-     ],
-     [
-      "Menschliche Kanonenkugel",
-      5,
-      [
-       "Human cannonball"
-      ]
-     ],
-     [
-      "Glockenspieler",
-      5,
-      [
-       "Carillonneur",
-       "Carilloneur"
-      ]
-     ],
-     [
-      "Schnellzeichner",
-      5,
-      [
-       "Lightning artist"
-      ]
-     ],
-     [
-      "Bänkelsänger",
-      5,
-      [
-       "Moritatensänger"
-      ]
-     ],
-     [
-      "Schattenspieler",
-      5,
-      [
-       "Shadow puppeteer",
-       "Dalang"
-      ]
-     ],
-     [
-      "Kunstfurzer",
-      5,
-      [
-       "Flatulist"
-      ]
-     ],
-     [
-      "Jodler",
-      5,
-      [
-       "Yodeler",
-       "Yodeller"
-      ]
-     ],
-     [
-      "Lebende Statue",
-      5,
-      [
-       "Living statue",
-       "Human statue"
-      ]
-     ],
-     [
-      "Büttenredner",
-      5,
-      [
-       "Carnival speaker"
-      ]
-     ]
-    ]
-   },
-   {
-    "en": "Name a fictional monkey, ape, or other non-human primate",
-    "de": "Nenne einen fiktiven Affen oder anderen nichtmenschlichen Primaten (Film, Serie, Buch, Spiel …)",
-    "answers": [
-     [
-      "King Kong",
-      0,
-      [
-       "Kong"
-      ]
-     ],
-     [
-      "Donkey Kong",
-      0
-     ],
-     [
-      "Coco der neugierige Affe",
-      0,
-      [
-       "Curious George",
-       "George",
-       "Coco",
-       "Neugieriger George"
-      ]
-     ],
-     [
-      "Rafiki",
-      0
-     ],
-     [
-      "Caesar",
-      0,
-      [
-       "Cäsar",
-       "Caesar (Planet der Affen)"
-      ]
-     ],
-     [
-      "Abu",
-      0,
-      [
-       "Abu (Aladdin)"
-      ]
-     ],
-     [
-      "Herr Nilsson",
-      0,
-      [
-       "Mr. Nilsson"
-      ]
-     ],
-     [
-      "Diddy Kong",
-      0
-     ],
-     [
-      "King Louie",
-      2,
-      [
-       "King Louis",
-       "König Louie"
-      ]
-     ],
-     [
-      "Boots",
-      2,
-      [
-       "Boots (Dora)"
-      ]
-     ],
-     [
-      "Sun Wukong",
-      2,
-      [
-       "Son Goku",
-       "Monkey King",
-       "Wukong",
-       "Affenkönig"
-      ]
-     ],
-     [
-      "Terk",
-      2,
-      [
-       "Terkina",
-       "Terk (Tarzan)"
-      ]
-     ],
-     [
-      "Kala",
-      2,
-      [
-       "Kala (Tarzan)"
-      ]
-     ],
-     [
-      "Kerchak",
-      2,
-      [
-       "Kertschak"
-      ]
-     ],
-     [
-      "Monkey",
-      2,
-      [
-       "Monkey (Kung Fu Panda)",
-       "Meister Affe",
-       "Master Monkey"
-      ]
-     ],
-     [
-      "Dixie Kong",
-      2
-     ],
-     [
-      "Cranky Kong",
-      2
-     ],
-     [
-      "Funky Kong",
-      2
-     ],
-     [
-      "King Julien",
-      2,
-      [
-       "King Julian",
-       "König Julien"
-      ]
-     ],
-     [
-      "Mojo Jojo",
-      2
-     ],
-     [
-      "Cheeta",
-      2,
-      [
-       "Cheetah",
-       "Chita"
-      ]
-     ],
-     [
-      "Chimchar",
-      2,
-      [
-       "Panflam"
-      ]
-     ],
-     [
-      "Gorilla Grodd",
-      2,
-      [
-       "Grodd"
-      ]
-     ],
-     [
-      "Winston",
-      2,
-      [
-       "Winston (Overwatch)"
-      ]
-     ],
-     [
-      "Jack",
-      2,
-      [
-       "Jack the Monkey",
-       "Jack der Affe",
-       "Jack (Fluch der Karibik)"
-      ]
-     ],
-     [
-      "Maurice",
-      2,
-      [
-       "Maurice (Madagascar)"
-      ]
-     ],
-     [
-      "Mort",
-      2,
-      [
-       "Mort (Madagascar)"
-      ]
-     ],
-     [
-      "Grape Ape",
-      2
-     ],
-     [
-      "Dr. Zaius",
-      2,
-      [
-       "Doctor Zaius",
-       "Zaius"
-      ]
-     ],
-     [
-      "Cornelius",
-      2
-     ],
-     [
-      "Zira",
-      2
-     ],
-     [
-      "Koba",
-      3
-     ],
-     [
-      "Mason",
-      3,
-      [
-       "Mason (Madagascar)"
-      ]
-     ],
-     [
-      "Phil",
-      3,
-      [
-       "Phil (Madagascar)"
-      ]
-     ],
-     [
-      "Marcel",
-      3,
-      [
-       "Marcel (Friends)"
-      ]
-     ],
-     [
-      "Mankey",
-      3,
-      [
-       "Menki"
-      ]
-     ],
-     [
-      "Primeape",
-      3,
-      [
-       "Rasaff"
-      ]
-     ],
-     [
-      "Infernape",
-      3,
-      [
-       "Panferno"
-      ]
-     ],
-     [
-      "Aipom",
-      3,
-      [
-       "Griffel"
-      ]
-     ],
-     [
-      "Grookey",
-      3,
-      [
-       "Chimpep"
-      ]
-     ],
-     [
-      "Rillaboom",
-      3,
-      [
-       "Gortrom"
-      ]
-     ],
-     [
-      "Slaking",
-      3,
-      [
-       "Letarking"
-      ]
-     ],
-     [
-      "Monferno",
-      3,
-      [
-       "Panpyro"
-      ]
-     ],
-     [
-      "Oranguru",
-      3,
-      [
-       "Kommandutan"
-      ]
-     ],
-     [
-      "Passimian",
-      3,
-      [
-       "Quartermak"
-      ]
-     ],
-     [
-      "Annihilape",
-      3,
-      [
-       "Epitaff"
-      ]
-     ],
-     [
-      "Amy",
-      3,
-      [
-       "Amy (Congo)"
-      ]
-     ],
-     [
-      "Johnny",
-      3,
-      [
-       "Johnny (Sing)"
-      ]
-     ],
-     [
-      "Mighty Joe Young",
-      3,
-      [
-       "Joe Young",
-       "Mein großer Freund Joe"
-      ]
-     ],
-     [
-      "Specter",
-      3,
-      [
-       "Specter (Ape Escape)",
-       "Spectre"
-      ]
-     ],
-     [
-      "Aiai",
-      3,
-      [
-       "AiAi",
-       "Super Monkey Ball"
-      ]
-     ],
-     [
-      "Donkey Kong Jr.",
-      3,
-      [
-       "Donkey Kong Junior"
-      ]
-     ],
-     [
-      "Candy Kong",
-      3
-     ],
-     [
-      "Chunky Kong",
-      3
-     ],
-     [
-      "Lanky Kong",
-      3
-     ],
-     [
-      "Tiny Kong",
-      3
-     ],
-     [
-      "Kiddy Kong",
-      3,
-      [
-       "Dinky Kong"
-      ]
-     ],
-     [
-      "Ham III",
-      3,
-      [
-       "Ham",
-       "Ham (Space Chimps)"
-      ]
-     ],
-     [
-      "Bubbles",
-      3,
-      [
-       "Bubbles (Dragon Ball)"
-      ]
-     ],
-     [
-      "Monsieur Mallah",
-      3,
-      [
-       "Mallah"
-      ]
-     ],
-     [
-      "Detective Chimp",
-      3,
-      [
-       "Bobo T. Chimpanzee"
-      ]
-     ],
-     [
-      "Ivan",
-      3,
-      [
-       "The One and Only Ivan",
-       "Der unvergleichliche Ivan"
-      ]
-     ],
-     [
-      "Beppo",
-      3,
-      [
-       "Beppo the Super Monkey"
-      ]
-     ],
-     [
-      "Dexter",
-      3,
-      [
-       "Dexter (Nachts im Museum)",
-       "Dexter (Night at the Museum)"
-      ]
-     ],
-     [
-      "Monchhichi",
-      3,
-      [
-       "Monchichi"
-      ]
-     ],
-     [
-      "Zoboomafoo",
-      3,
-      [
-       "Zoboo"
-      ]
-     ],
-     [
-      "Scar King",
-      3,
-      [
-       "Skar King"
-      ]
-     ],
-     [
-      "Der Bibliothekar",
-      4,
-      [
-       "The Librarian",
-       "Librarian",
-       "Bibliothekar (Scheibenwelt)"
-      ]
-     ],
-     [
-      "Hanuman",
-      4
-     ],
-     [
-      "Proximus Caesar",
-      4,
-      [
-       "Proximus"
-      ]
-     ],
-     [
-      "Noa",
-      4,
-      [
-       "Noa (Planet der Affen)"
-      ]
-     ],
-     [
-      "Raka",
-      4
-     ],
-     [
-      "Aldo",
-      4,
-      [
-       "General Aldo"
-      ]
-     ],
-     [
-      "General Ursus",
-      4,
-      [
-       "Ursus"
-      ]
-     ],
-     [
-      "General Thade",
-      4,
-      [
-       "Thade"
-      ]
-     ],
-     [
-      "Ari",
-      4,
-      [
-       "Ari (Planet der Affen)"
-      ]
-     ],
-     [
-      "Bad Ape",
-      4,
-      [
-       "Böser Affe"
-      ]
-     ],
-     [
-      "Blue Eyes",
-      4,
-      [
-       "Blauauge"
-      ]
-     ],
-     [
-      "Rocket",
-      4,
-      [
-       "Rocket (Planet der Affen)"
-      ]
-     ],
-     [
-      "Buck",
-      4,
-      [
-       "Buck (Planet der Affen)"
-      ]
-     ],
-     [
-      "Flynt",
-      4,
-      [
-       "Flynt (Tarzan)"
-      ]
-     ],
-     [
-      "Mungo",
-      4,
-      [
-       "Mungo (Tarzan)"
-      ]
-     ],
-     [
-      "Magilla Gorilla",
-      4
-     ],
-     [
-      "Lancelot Link",
-      4,
-      [
-       "Lancelot Link Secret Chimp"
-      ]
-     ],
-     [
-      "Clyde",
-      4,
-      [
-       "Clyde (Orang-Utan)",
-       "Every Which Way but Loose"
-      ]
-     ],
-     [
-      "Mr. Teeny",
-      4,
-      [
-       "Mr Teeny"
-      ]
-     ],
-     [
-      "Evil Monkey",
-      4,
-      [
-       "Chris' böser Affe",
-       "The Evil Monkey"
-      ]
-     ],
-     [
-      "Dunston",
-      4,
-      [
-       "Dunston (Dunston – Allein im Hotel)"
-      ]
-     ],
-     [
-      "Thwackey",
-      4,
-      [
-       "Chimstix"
-      ]
-     ],
-     [
-      "Vegimak",
-      4,
-      [
-       "Pansage"
-      ]
-     ],
-     [
-      "Grillmak",
-      4,
-      [
-       "Pansear"
-      ]
-     ],
-     [
-      "Sodamak",
-      4,
-      [
-       "Panpour"
-      ]
-     ],
-     [
-      "Vigoroth",
-      4,
-      [
-       "Muntier"
-      ]
-     ],
-     [
-      "Ambipom",
-      4,
-      [
-       "Ambidiffel"
-      ]
-     ],
-     [
-      "Optimus Primal",
-      4
-     ],
-     [
-      "Nikko",
-      4,
-      [
-       "Chief flying monkey",
-       "Winkie-Affe"
-      ]
-     ],
-     [
-      "Finley",
-      4,
-      [
-       "Finley (Oz)",
-       "Finley (Die fantastische Welt von Oz)"
-      ]
-     ],
-     [
-      "Rotpeter",
-      4,
-      [
-       "Red Peter"
-      ]
-     ],
-     [
-      "Mizaru",
-      4
-     ],
-     [
-      "Kikazaru",
-      4
-     ],
-     [
-      "Iwazaru",
-      4
-     ],
-     [
-      "Solovar",
-      4,
-      [
-       "King Solovar"
-      ]
-     ],
-     [
-      "Professor Bobo",
-      4
-     ],
-     [
-      "Enma",
-      4,
-      [
-       "Monkey King Enma",
-       "Affenkönig Enma"
-      ]
-     ],
-     [
-      "Ape-X",
-      4,
-      [
-       "Ape X"
-      ]
-     ],
-     [
-      "Dr. Milo",
-      5,
-      [
-       "Milo",
-       "Milo (Planet der Affen)"
-      ]
-     ],
-     [
-      "Ishmael",
-      5,
-      [
-       "Ismael"
-      ]
-     ],
-     [
-      "Bingo",
-      5,
-      [
-       "Bingo (Banana Splits)"
-      ]
-     ],
-     [
-      "Sir Oran Haut-Ton",
-      5,
-      [
-       "Oran Haut-ton"
-      ]
-     ],
-     [
-      "Zephir",
-      5,
-      [
-       "Zephyr",
-       "Zephir (Babar)"
-      ]
-     ],
-     [
-      "Nkima",
-      5,
-      [
-       "Nkima (Tarzan)"
-      ]
-     ],
-     [
-      "Akut",
-      5,
-      [
-       "Akut (Tarzan)"
-      ]
-     ],
-     [
-      "Tublat",
-      5
-     ],
-     [
-      "Ultra-Humanite",
-      5,
-      [
-       "The Ultra-Humanite"
-      ]
-     ],
-     [
-      "Gleek",
-      5,
-      [
-       "Gleek (Super Friends)"
-      ]
-     ],
-     [
-      "Blip",
-      5,
-      [
-       "Blip (Space Ghost)"
-      ]
-     ],
-     [
-      "Igoo",
-      5
-     ],
-     [
-      "Konga",
-      5
-     ],
-     [
-      "Link",
-      5,
-      [
-       "Link (1986)"
-      ]
-     ]
-    ]
-   },
-   {
-    "en": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
-    "de": "Nenne eine Zutat, die man bei Subway (Sandwich), Chipotle (Bowl) oder Starbucks (Getränk) dazubekommt",
-    "answers": [
-     [
-      "Salat",
-      0,
-      [
-       "Lettuce",
-       "Eisbergsalat",
-       "Iceberg lettuce",
-       "Romaine lettuce",
-       "Römersalat"
-      ]
-     ],
-     [
-      "Käse",
-      0,
-      [
-       "Cheese"
-      ]
-     ],
-     [
-      "Tomaten",
-      0,
-      [
-       "Tomatoes",
-       "Tomate",
-       "Tomato"
-      ]
-     ],
-     [
-      "Guacamole",
-      0,
-      [
-       "Guac"
-      ]
-     ],
-     [
-      "Reis",
-      0,
-      [
-       "Rice",
-       "White rice",
-       "Weißer Reis"
-      ]
-     ],
-     [
-      "Hähnchen",
-      0,
-      [
-       "Chicken",
-       "Huhn",
-       "Hühnchen",
-       "Grilled chicken"
-      ]
-     ],
-     [
-      "Zwiebeln",
-      0,
-      [
-       "Onions",
-       "Zwiebel",
-       "Red onions",
-       "Rote Zwiebeln"
-      ]
-     ],
-     [
-      "Schlagsahne",
-      0,
-      [
-       "Whipped cream",
-       "Sahne"
-      ]
-     ],
-     [
-      "Gurken",
-      2,
-      [
-       "Cucumbers",
-       "Cucumber",
-       "Salatgurke"
-      ]
-     ],
-     [
-      "Oliven",
-      2,
-      [
-       "Olives",
-       "Black olives",
-       "Schwarze Oliven"
-      ]
-     ],
-     [
-      "Jalapeños",
-      2,
-      [
-       "Jalapenos",
-       "Jalapeno"
-      ]
-     ],
-     [
-      "Schwarze Bohnen",
-      2,
-      [
-       "Black beans",
-       "Bohnen",
-       "Beans"
-      ]
-     ],
-     [
-      "Mais",
-      2,
-      [
-       "Corn",
-       "Corn salsa",
-       "Maissalsa"
-      ]
-     ],
-     [
-      "Salsa",
-      2,
-      [
-       "Tomatensalsa",
-       "Tomato salsa",
-       "Pico de Gallo"
-      ]
-     ],
-     [
-      "Sauerrahm",
-      2,
-      [
-       "Sour cream",
-       "Saure Sahne"
-      ]
-     ],
-     [
-      "Espresso",
-      2,
-      [
-       "Espresso-Shot",
-       "Espresso shot",
-       "Kaffee",
-       "Coffee"
-      ]
-     ],
-     [
-      "Milch",
-      2,
-      [
-       "Milk",
-       "Vollmilch",
-       "Whole milk"
-      ]
-     ],
-     [
-      "Hafermilch",
-      2,
-      [
-       "Oat milk",
-       "Haferdrink",
-       "Oatmilk"
-      ]
-     ],
-     [
-      "Vanillesirup",
-      2,
-      [
-       "Vanilla syrup",
-       "Vanille",
-       "Vanilla"
-      ]
-     ],
-     [
-      "Karamellsirup",
-      2,
-      [
-       "Caramel syrup",
-       "Karamell",
-       "Caramel"
-      ]
-     ],
-     [
-      "Schinken",
-      2,
-      [
-       "Ham",
-       "Black forest ham"
-      ]
-     ],
-     [
-      "Salami",
-      2,
-      [
-       "Genoa Salami"
-      ]
-     ],
-     [
-      "Thunfisch",
-      2,
-      [
-       "Tuna"
-      ]
-     ],
-     [
-      "Truthahn",
-      2,
-      [
-       "Turkey",
-       "Pute",
-       "Putenbrust",
-       "Turkey breast"
-      ]
-     ],
-     [
-      "Speck",
-      2,
-      [
-       "Bacon"
+       "Oranges",
+       "Apfelsine"
       ]
      ],
      [
       "Mayonnaise",
       2,
       [
-       "Mayo"
+       "Mayo",
+       "Mayoflasche"
       ]
      ],
      [
-      "Senf",
+      "Zange",
       2,
       [
-       "Mustard",
-       "Yellow mustard"
+       "Pliers",
+       "Kombizange"
       ]
      ],
      [
-      "Paprika",
+      "Hupe",
       2,
       [
-       "Green peppers",
-       "Bell peppers",
-       "Grüne Paprika",
-       "Peppers"
+       "Horn",
+       "Ballhupe",
+       "Bike horn",
+       "Bicycle horn"
       ]
      ],
      [
-      "Spinat",
+      "Spritzbeutel",
       2,
       [
-       "Spinach",
-       "Baby spinach"
+       "Piping bag",
+       "Pastry bag",
+       "Icing bag"
       ]
      ],
      [
-      "Steak",
+      "Pipette",
       2,
       [
-       "Beef steak",
-       "Rindersteak"
+       "Dropper",
+       "Eye dropper",
+       "Tropfer"
       ]
      ],
      [
-      "Zucker",
+      "Wasserpistole",
       2,
       [
-       "Sugar"
+       "Water gun",
+       "Squirt gun",
+       "Wasserspritzpistole"
       ]
      ],
      [
-      "Eis",
+      "Augentropfen",
       2,
       [
-       "Ice",
-       "Eiswürfel",
-       "Ice cubes"
+       "Eye drops"
       ]
      ],
      [
-      "Avocado",
+      "Fahrradbremse",
       2,
       [
-       "Smashed avocado"
+       "Bremse",
+       "Bike brake",
+       "Brake lever",
+       "Bremshebel",
+       "Hand brake"
       ]
      ],
      [
-      "Zimt",
+      "Pinzette",
       2,
       [
-       "Cinnamon",
-       "Zimtpulver"
+       "Tweezers"
       ]
      ],
      [
-      "Essiggurken",
+      "Sprühflasche",
       2,
       [
-       "Pickles",
-       "Saure Gurken"
+       "Spray bottle",
+       "Spritzflasche"
       ]
      ],
      [
-      "Mandelmilch",
+      "Spülmittel",
       2,
       [
-       "Almond milk",
-       "Mandeldrink"
+       "Dish soap",
+       "Dishwashing liquid"
       ]
      ],
      [
-      "Sojamilch",
+      "Wäscheklammer",
       2,
       [
-       "Soy milk",
-       "Sojadrink"
+       "Clothespin",
+       "Clothes peg"
       ]
      ],
      [
-      "Ketchup",
-      2
+      "Duschgel",
+      2,
+      [
+       "Body wash",
+       "Shower gel"
+      ]
      ],
      [
-      "Carnitas",
+      "Trinkflasche",
+      2,
+      [
+       "Squeeze bottle",
+       "Sports bottle",
+       "Sportflasche",
+       "Quetschflasche",
+       "Water bottle"
+      ]
+     ],
+     [
+      "Quetschie",
+      2,
+      [
+       "Fruchtpüree im Beutel",
+       "Squeeze pouch",
+       "Applesauce pouch",
+       "Fruit pouch"
+      ]
+     ],
+     [
+      "Dudelsack",
       3,
       [
-       "Pork",
-       "Schweinefleisch"
+       "Bagpipes",
+       "Bagpipe"
       ]
      ],
      [
-      "Barbacoa",
-      3
-     ],
-     [
-      "Sofritas",
+      "Akkordeon",
       3,
       [
-       "Tofu"
+       "Accordion",
+       "Ziehharmonika",
+       "Schifferklavier"
       ]
      ],
      [
-      "Pintobohnen",
+      "Knoblauchpresse",
       3,
       [
-       "Pinto beans"
+       "Garlic press"
       ]
      ],
      [
-      "Brauner Reis",
+      "Zitronenpresse",
       3,
       [
-       "Brown rice",
-       "Vollkornreis"
+       "Lemon squeezer",
+       "Juicer",
+       "Saftpresse"
       ]
      ],
      [
-      "Fajita-Gemüse",
+      "Pistole",
       3,
       [
-       "Fajita veggies",
-       "Fajita vegetables"
+       "Gun",
+       "Abzug",
+       "Trigger",
+       "Pistolenabzug"
       ]
      ],
      [
-      "Queso blanco",
+      "Heißklebepistole",
       3,
       [
-       "Queso",
-       "Käsesauce"
+       "Glue gun",
+       "Hot glue gun"
       ]
      ],
      [
-      "Kokosmilch",
+      "Tacker",
       3,
       [
-       "Coconut milk",
-       "Kokosdrink"
+       "Stapler",
+       "Hefter"
       ]
      ],
      [
-      "Haselnusssirup",
+      "Gartenschere",
       3,
       [
-       "Hazelnut syrup",
-       "Haselnuss",
-       "Hazelnut"
+       "Pruning shears",
+       "Secateurs",
+       "Pruners"
       ]
      ],
      [
-      "Mokkasauce",
+      "Nagelknipser",
       3,
       [
-       "Mocha sauce",
-       "Schokoladensauce",
-       "Chocolate sauce",
-       "Mokka",
-       "Schokolade"
+       "Nail clippers",
+       "Nail clipper"
       ]
      ],
      [
-      "Kürbisgewürz",
+      "Wimpernzange",
       3,
       [
-       "Pumpkin spice",
-       "Pumpkin sauce",
-       "Kürbissauce"
+       "Eyelash curler"
       ]
      ],
      [
-      "Matcha",
+      "Handtrainer",
       3,
       [
-       "Matcha-Pulver",
-       "Matcha powder"
+       "Grip strengthener",
+       "Hand gripper",
+       "Grip trainer"
       ]
      ],
      [
-      "Pepperoni",
+      "Blasebalg",
       3,
       [
-       "Peperoniwurst"
+       "Bellows"
       ]
      ],
      [
-      "Cheddar",
+      "Farbtube",
       3,
       [
-       "Cheddar cheese"
+       "Paint tube",
+       "Acrylfarbe",
+       "Ölfarbe",
+       "Paint"
       ]
      ],
      [
-      "Provolone",
+      "Zuckerguss",
       3,
       [
-       "Provolone cheese"
+       "Icing",
+       "Frosting",
+       "Dekorierstift"
       ]
      ],
      [
-      "Mozzarella",
-      3
-     ],
-     [
-      "Pfeffer",
+      "Lipgloss",
       3,
       [
-       "Black pepper",
-       "Schwarzer Pfeffer"
+       "Lip gloss",
+       "Lipglosstube"
       ]
      ],
      [
-      "Salz",
+      "Haargel",
       3,
       [
-       "Salt"
+       "Hair gel",
+       "Gel"
       ]
      ],
      [
-      "Honigsenf",
+      "Haarspülung",
       3,
       [
-       "Honey mustard"
+       "Conditioner",
+       "Spülung"
       ]
      ],
      [
-      "Ranch-Dressing",
+      "Nussknacker",
       3,
       [
-       "Ranch",
-       "Peppercorn ranch"
+       "Nutcracker"
       ]
      ],
      [
-      "Barbecue-Sauce",
+      "Gummiente",
       3,
       [
-       "BBQ sauce",
-       "Barbecue"
+       "Rubber duck",
+       "Quietscheente"
       ]
      ],
      [
-      "Süße Zwiebelsauce",
+      "Quietschspielzeug",
       3,
       [
-       "Sweet onion",
-       "Sweet onion sauce",
-       "Sweet Onion Teriyaki"
+       "Squeaky toy",
+       "Dog toy",
+       "Squeaker"
       ]
      ],
      [
-      "Chipotle-Sauce",
+      "Locher",
       3,
       [
-       "Chipotle Southwest",
-       "Southwest sauce",
-       "Baja chipotle"
+       "Hole punch",
+       "Hole puncher"
       ]
      ],
      [
-      "Fleischbällchen",
+      "Schere",
       3,
       [
-       "Meatballs",
-       "Meatball"
+       "Scissors"
       ]
      ],
      [
-      "Roastbeef",
+      "Salbe",
       3,
       [
-       "Roast beef"
+       "Ointment",
+       "Wundsalbe",
+       "Neosporin"
       ]
      ],
      [
-      "Olivenöl",
+      "Scharfe Soße",
       3,
       [
-       "Olive oil",
-       "Öl",
-       "Oil"
+       "Hot sauce",
+       "Sriracha"
       ]
      ],
      [
-      "Essig",
+      "Wischmopp",
       3,
       [
-       "Vinegar",
-       "Red wine vinegar",
-       "Rotweinessig"
+       "Mop",
+       "Mopp"
       ]
      ],
      [
-      "Cold Foam",
+      "Waschlappen",
       3,
       [
-       "Kalter Milchschaum",
-       "Sweet cream cold foam",
-       "Milchschaum"
+       "Washcloth",
+       "Lappen",
+       "Rag"
       ]
      ],
      [
-      "Honig",
+      "Teebeutel",
       3,
       [
-       "Honey",
-       "Honey blend"
+       "Tea bag"
       ]
      ],
      [
-      "Ei",
+      "Schokosirup",
       3,
       [
-       "Egg",
-       "Eier",
-       "Egg patty"
+       "Chocolate syrup",
+       "Schokoladensoße"
       ]
      ],
      [
-      "Magermilch",
-      3,
-      [
-       "Skim milk",
-       "Nonfat milk",
-       "Fettarme Milch"
-      ]
-     ],
-     [
-      "Kakaopulver",
-      3,
-      [
-       "Cocoa powder",
-       "Kakao"
-      ]
-     ],
-     [
-      "Chorizo",
-      4
-     ],
-     [
-      "Banana Peppers",
+      "Bratenspritze",
       4,
       [
-       "Banana pepper",
-       "Peperoni"
+       "Turkey baster",
+       "Baster"
       ]
      ],
      [
-      "Pepper Jack",
+      "Blutdruckmanschette",
       4,
       [
-       "Pepper jack cheese"
+       "Blood pressure cuff",
+       "Blutdruckmessgerät",
+       "Blutdruckpumpe"
       ]
      ],
      [
-      "Monterey Jack",
+      "Grillzange",
       4,
       [
-       "Monterey Jack cheese"
+       "Tongs",
+       "Küchenzange"
       ]
      ],
      [
-      "Schweizer Käse",
+      "Eisportionierer",
       4,
       [
-       "Swiss cheese"
+       "Ice cream scoop"
       ]
      ],
      [
-      "American Cheese",
+      "Parfümzerstäuber",
       4,
       [
-       "American",
-       "Amerikanischer Käse"
+       "Perfume atomizer",
+       "Zerstäuber"
       ]
      ],
      [
-      "Parmesan",
+      "Silikonkartusche",
       4,
       [
-       "Parmesan cheese"
+       "Caulking gun",
+       "Caulk gun",
+       "Kartuschenpistole"
       ]
      ],
      [
-      "Oregano",
-      4
-     ],
-     [
-      "Süßstoff",
+      "Tomatenmark",
       4,
       [
-       "Stevia",
-       "Splenda",
-       "Sweetener"
+       "Tomato paste"
       ]
      ],
      [
-      "Weiße Schokoladensauce",
+      "Wasabi",
       4,
       [
-       "White chocolate mocha",
-       "Weiße Schokolade",
-       "White mocha sauce"
+       "Wasabipaste",
+       "Wasabi tube"
       ]
      ],
      [
-      "Pfefferminzsirup",
+      "Zapfpistole",
       4,
       [
-       "Peppermint syrup",
-       "Pfefferminz",
-       "Peppermint"
+       "Gas pump",
+       "Gas nozzle"
       ]
      ],
      [
-      "Lebkuchensirup",
+      "Feuerlöscher",
       4,
       [
-       "Gingerbread syrup",
-       "Lebkuchen",
-       "Gingerbread"
+       "Fire extinguisher"
       ]
      ],
      [
-      "Brown-Sugar-Sirup",
+      "Kupplungshebel",
       4,
       [
-       "Brown sugar syrup",
-       "Brauner Zucker",
-       "Brown sugar"
+       "Clutch lever",
+       "Kupplung"
       ]
      ],
      [
-      "Karamell-Drizzle",
+      "Schraubzwinge",
       4,
       [
-       "Caramel drizzle",
-       "Karamellsauce"
+       "Clamp",
+       "Klemme"
       ]
      ],
      [
-      "Mokka-Drizzle",
+      "Schuhcreme",
       4,
       [
-       "Mocha drizzle"
+       "Shoe polish"
       ]
      ],
      [
-      "Java Chips",
+      "Plusterfarbe (Puffy Paint)",
       4,
       [
-       "Java chip",
-       "Frappuccino chips",
-       "Schokostückchen"
+       "Puffy paint",
+       "Fabric paint"
       ]
      ],
      [
-      "Chai",
+      "Käsetuch",
       4,
       [
-       "Chai-Konzentrat",
-       "Chai tea concentrate"
+       "Cheesecloth",
+       "Passiertuch"
       ]
      ],
      [
-      "Half and Half",
+      "Kartoffelpresse",
       4,
       [
-       "Half-and-half",
-       "Halbrahm"
+       "Potato ricer",
+       "Spätzlepresse"
       ]
      ],
      [
-      "Sweet Cream",
+      "Energy-Gel",
       4,
       [
-       "Vanilla sweet cream"
+       "Energy gel",
+       "Energiegel",
+       "Gu"
       ]
      ],
      [
-      "Limonade",
+      "Streichkäse aus der Tube",
       4,
       [
-       "Lemonade"
+       "Easy Cheese",
+       "Tubenkäse",
+       "Squeeze cheese"
       ]
      ],
      [
-      "Chipotle-Honig-Vinaigrette",
+      "Abisolierzange",
       4,
       [
-       "Chipotle honey vinaigrette",
-       "Vinaigrette"
+       "Wire stripper",
+       "Wire strippers"
       ]
      ],
      [
-      "Scharfe Salsa",
+      "Bolzenschneider",
       4,
       [
-       "Hot salsa",
-       "Tomatillo red chili salsa",
-       "Red salsa"
+       "Bolt cutter",
+       "Bolt cutters"
       ]
      ],
      [
-      "Grüne Salsa",
+      "Korrekturroller",
       4,
       [
-       "Green salsa",
-       "Tomatillo green chili salsa",
-       "Salsa verde"
+       "Korrekturstift",
+       "Correction pen"
       ]
      ],
      [
-      "Teriyaki-Sauce",
+      "Aloe-vera-Gel",
       4,
       [
-       "Teriyaki"
+       "Aloe vera",
+       "Aloe"
       ]
      ],
      [
-      "Sriracha",
-      4,
-      [
-       "Creamy sriracha",
-       "Scharfe Sauce",
-       "Hot sauce"
-      ]
-     ],
-     [
-      "Buffalosauce",
-      4,
-      [
-       "Buffalo sauce"
-      ]
-     ],
-     [
-      "Knoblauch-Aioli",
-      4,
-      [
-       "Garlic aioli",
-       "Roasted garlic aioli",
-       "Aioli"
-      ]
-     ],
-     [
-      "Veggie-Patty",
-      4,
-      [
-       "Veggie patty",
-       "Gemüsepatty"
-      ]
-     ],
-     [
-      "Zuckerfreier Vanillesirup",
-      4,
-      [
-       "Sugar-free vanilla syrup"
-      ]
-     ],
-     [
-      "Classic Syrup",
-      4,
-      [
-       "Classic-Sirup",
-       "Zuckersirup",
-       "Simple syrup"
-      ]
-     ],
-     [
-      "Erdbeerpüree",
+      "Ambu-Beutel",
       5,
       [
-       "Strawberry puree",
-       "Erdbeeren",
-       "Strawberry",
-       "Erdbeere"
+       "Beatmungsbeutel",
+       "Bag valve mask",
+       "Ambu bag"
       ]
      ],
      [
-      "Gefriergetrocknete Drachenfrucht",
+      "Nasensauger",
       5,
       [
-       "Dragonfruit",
-       "Drachenfrucht",
-       "Pitaya"
+       "Nasal aspirator",
+       "Nasenpumpe"
       ]
      ],
      [
-      "Toffee-Nuss-Sirup",
+      "Klistierspritze",
       5,
       [
-       "Toffee nut syrup",
-       "Toffee nut"
+       "Enema",
+       "Klistier"
       ]
      ],
      [
-      "Zimt-Dolce-Sirup",
+      "Ohrenspritze",
       5,
       [
-       "Cinnamon dolce syrup",
-       "Cinnamon dolce"
+       "Bulb syringe",
+       "Ear syringe"
       ]
      ],
      [
-      "Muskatnuss",
+      "Lochzange",
       5,
       [
-       "Nutmeg"
+       "Leather punch",
+       "Revolverlochzange"
       ]
      ],
      [
-      "Capicola",
+      "Crimpzange",
       5,
       [
-       "Capocollo",
-       "Coppa"
+       "Crimping tool",
+       "Crimper"
       ]
      ],
      [
-      "Himbeersirup",
+      "Blindnietzange",
       5,
       [
-       "Raspberry syrup",
-       "Himbeere",
-       "Raspberry"
+       "Rivet gun",
+       "Nietzange"
       ]
      ],
      [
-      "Pistaziensauce",
+      "Pipettierball",
       5,
       [
-       "Pistachio sauce",
-       "Pistazie",
-       "Pistachio"
+       "Peleusball",
+       "Pipette bulb",
+       "Pipette filler"
       ]
      ],
      [
-      "Lavendelpulver",
+      "Whoopee Cushion",
       5,
       [
-       "Lavender",
-       "Lavendel",
-       "Lavender powder"
+       "Furzkissen"
       ]
      ],
      [
-      "Ube",
+      "Nussmilchbeutel",
       5,
       [
-       "Ube coconut"
+       "Nut milk bag"
       ]
      ],
      [
-      "Brombeeren",
+      "Handdynamometer",
       5,
       [
-       "Blackberries",
-       "Blackberry",
-       "Brombeere"
-      ]
-     ],
-     [
-      "Himbeerperlen",
-      5,
-      [
-       "Raspberry pearls",
-       "Boba",
-       "Popping pearls"
-      ]
-     ],
-     [
-      "Zuckerrohr-Streusel",
-      5,
-      [
-       "Turbinado",
-       "Rohzucker"
-      ]
-     ],
-     [
-      "Proteinpulver",
-      5,
-      [
-       "Protein",
-       "Protein powder",
-       "Protein cold foam"
-      ]
-     ],
-     [
-      "Koriander-Limetten-Reis",
-      5,
-      [
-       "Cilantro lime rice",
-       "Cilantro-lime rice",
-       "Koriander",
-       "Cilantro"
-      ]
-     ],
-     [
-      "Apfel-Brown-Sugar-Sirup",
-      5,
-      [
-       "Apple brown sugar syrup",
-       "Apple syrup",
-       "Apfelsirup"
+       "Dynamometer",
+       "Hand dynamometer"
       ]
      ]
     ]
    },
    {
-    "en": "Name a country with exactly two A’s in its name",
-    "de": "Nenne ein Land, dessen englischer Name genau zwei A enthält (z. B. nicht „Canada“: das hat drei)",
+    "en": "Name a button on a calculator",
+    "de": "Nenne eine Taste auf einem Taschenrechner",
     "answers": [
      [
-      "Japan",
+      "Plus",
+      0,
+      [
+       "+",
+       "Plustaste",
+       "Addition",
+       "Add",
+       "Addieren"
+      ]
+     ],
+     [
+      "Minus",
+      0,
+      [
+       "-",
+       "Subtraktion",
+       "Subtract",
+       "Subtraction"
+      ]
+     ],
+     [
+      "Gleich",
+      0,
+      [
+       "=",
+       "Equals",
+       "Istgleich",
+       "Gleichheitszeichen",
+       "Equal sign",
+       "Enter"
+      ]
+     ],
+     [
+      "Mal",
+      0,
+      [
+       "×",
+       "Multiplikation",
+       "Multiply",
+       "Times",
+       "Multiplication",
+       "Malzeichen"
+      ]
+     ],
+     [
+      "Geteilt",
+      0,
+      [
+       "÷",
+       "Division",
+       "Divide",
+       "Divided by",
+       "Geteiltzeichen"
+      ]
+     ],
+     [
+      "Null",
+      0,
+      [
+       "0",
+       "Zero"
+      ]
+     ],
+     [
+      "Eins",
+      2,
+      [
+       "1",
+       "One"
+      ]
+     ],
+     [
+      "Zwei",
+      2,
+      [
+       "2",
+       "Two"
+      ]
+     ],
+     [
+      "Drei",
+      2,
+      [
+       "3",
+       "Three"
+      ]
+     ],
+     [
+      "Vier",
+      2,
+      [
+       "4",
+       "Four"
+      ]
+     ],
+     [
+      "Fünf",
+      2,
+      [
+       "5",
+       "Five"
+      ]
+     ],
+     [
+      "Sechs",
+      2,
+      [
+       "6",
+       "Six"
+      ]
+     ],
+     [
+      "Sieben",
+      2,
+      [
+       "7",
+       "Seven"
+      ]
+     ],
+     [
+      "Acht",
+      2,
+      [
+       "8",
+       "Eight"
+      ]
+     ],
+     [
+      "Neun",
+      2,
+      [
+       "9",
+       "Nine"
+      ]
+     ],
+     [
+      "C (Löschen)",
+      2,
+      [
+       "Clear",
+       "C",
+       "Löschen",
+       "Cancel"
+      ]
+     ],
+     [
+      "AC (Alles löschen)",
+      2,
+      [
+       "AC",
+       "All Clear",
+       "Alles löschen"
+      ]
+     ],
+     [
+      "Komma (Dezimalpunkt)",
+      2,
+      [
+       "Dezimalpunkt",
+       "Punkt",
+       "Decimal point",
+       "Decimal",
+       "Point",
+       "Dot",
+       "Dezimalkomma"
+      ]
+     ],
+     [
+      "Prozent",
+      2,
+      [
+       "%",
+       "Percent",
+       "Percentage",
+       "Prozentzeichen"
+      ]
+     ],
+     [
+      "Wurzel",
+      2,
+      [
+       "Quadratwurzel",
+       "Square root",
+       "Root",
+       "√",
+       "Sqrt"
+      ]
+     ],
+     [
+      "Sinus",
+      2,
+      [
+       "Sin",
+       "Sine"
+      ]
+     ],
+     [
+      "Kosinus",
+      2,
+      [
+       "Cos",
+       "Cosine",
+       "Cosinus"
+      ]
+     ],
+     [
+      "Tangens",
+      2,
+      [
+       "Tan",
+       "Tangent"
+      ]
+     ],
+     [
+      "Pi",
+      2,
+      [
+       "π"
+      ]
+     ],
+     [
+      "Ein/Aus",
+      2,
+      [
+       "On",
+       "Off",
+       "Power",
+       "An",
+       "Aus",
+       "Ein",
+       "On/Off",
+       "Einschalten",
+       "Ausschalten"
+      ]
+     ],
+     [
+      "Logarithmus (log)",
+      3,
+      [
+       "Log",
+       "Logarithm",
+       "Logarithmus"
+      ]
+     ],
+     [
+      "Natürlicher Logarithmus (ln)",
+      3,
+      [
+       "Ln",
+       "Natural log",
+       "Natürlicher Logarithmus"
+      ]
+     ],
+     [
+      "Klammer auf",
+      3,
+      [
+       "(",
+       "Klammer",
+       "Parentheses",
+       "Open parenthesis",
+       "Left parenthesis",
+       "Klammern",
+       "Brackets",
+       "Bracket"
+      ]
+     ],
+     [
+      "Klammer zu",
+      3,
+      [
+       ")",
+       "Close parenthesis",
+       "Right parenthesis"
+      ]
+     ],
+     [
+      "Quadrat (x²)",
+      3,
+      [
+       "x²",
+       "Square",
+       "Squared",
+       "Quadrieren",
+       "Hoch 2",
+       "x2"
+      ]
+     ],
+     [
+      "Exponent (Hoch)",
+      3,
+      [
+       "Exponent",
+       "Hoch",
+       "Potenz",
+       "Power of",
+       "x^y",
+       "y^x",
+       "Caret"
+      ]
+     ],
+     [
+      "Plusminus (Vorzeichenwechsel)",
+      3,
+      [
+       "+/-",
+       "±",
+       "Plus minus",
+       "Vorzeichen",
+       "Negative",
+       "Vorzeichenwechsel",
+       "Sign change"
+      ]
+     ],
+     [
+      "DEL (Zeichen löschen)",
+      3,
+      [
+       "Del",
+       "Delete",
+       "Entfernen",
+       "Backspace",
+       "Rücktaste"
+      ]
+     ],
+     [
+      "CE (Eingabe löschen)",
+      3,
+      [
+       "CE",
+       "Clear entry"
+      ]
+     ],
+     [
+      "M+ (Speicher plus)",
+      3,
+      [
+       "M+",
+       "Memory plus",
+       "Memory add"
+      ]
+     ],
+     [
+      "M- (Speicher minus)",
+      3,
+      [
+       "M-",
+       "Memory minus",
+       "Memory subtract"
+      ]
+     ],
+     [
+      "MR (Speicher abrufen)",
+      3,
+      [
+       "MR",
+       "Memory recall"
+      ]
+     ],
+     [
+      "MC (Speicher löschen)",
+      3,
+      [
+       "MC",
+       "Memory clear"
+      ]
+     ],
+     [
+      "Eulersche Zahl (e)",
+      3,
+      [
+       "e",
+       "e^x",
+       "Eulersche Zahl",
+       "Exponentialfunktion",
+       "Euler's number"
+      ]
+     ],
+     [
+      "Shift",
+      3,
+      [
+       "Umschalttaste",
+       "2nd",
+       "Second",
+       "2nd function"
+      ]
+     ],
+     [
+      "Fakultät (x!)",
+      3,
+      [
+       "Fakultät",
+       "Factorial",
+       "!",
+       "n!"
+      ]
+     ],
+     [
+      "ANS (letztes Ergebnis)",
+      3,
+      [
+       "Ans",
+       "Answer",
+       "Antwort"
+      ]
+     ],
+     [
+      "Grafik (GRAPH)",
+      3,
+      [
+       "Graph",
+       "Grafik"
+      ]
+     ],
+     [
+      "Bruch",
+      3,
+      [
+       "Fraction",
+       "Bruchtaste",
+       "a b/c"
+      ]
+     ],
+     [
+      "Kehrwert (1/x)",
+      3,
+      [
+       "1/x",
+       "Kehrwert",
+       "Reciprocal",
+       "x^-1",
+       "Inverse"
+      ]
+     ],
+     [
+      "Mode",
+      4,
+      [
+       "Modus",
+       "Mode-Taste",
+       "Menu",
+       "Menü",
+       "Setup"
+      ]
+     ],
+     [
+      "Alpha",
+      4,
+      [
+       "Alpha-Taste"
+      ]
+     ],
+     [
+      "Arkussinus (sin⁻¹)",
+      4,
+      [
+       "Arcsin",
+       "Arkussinus",
+       "Inverse sine",
+       "sin-1",
+       "Asin"
+      ]
+     ],
+     [
+      "Arkuskosinus (cos⁻¹)",
+      4,
+      [
+       "Arccos",
+       "Arkuskosinus",
+       "Inverse cosine",
+       "cos-1",
+       "Acos"
+      ]
+     ],
+     [
+      "Arkustangens (tan⁻¹)",
+      4,
+      [
+       "Arctan",
+       "Arkustangens",
+       "Inverse tangent",
+       "tan-1",
+       "Atan"
+      ]
+     ],
+     [
+      "Kubikwurzel",
+      4,
+      [
+       "Cube root",
+       "Dritte Wurzel",
+       "³√"
+      ]
+     ],
+     [
+      "Kubik (x³)",
+      4,
+      [
+       "Cube",
+       "Cubed",
+       "Hoch 3",
+       "x3"
+      ]
+     ],
+     [
+      "EXP (Zehnerpotenz)",
+      4,
+      [
+       "EXP",
+       "EE",
+       "10^x",
+       "Zehnerpotenz",
+       "Scientific notation"
+      ]
+     ],
+     [
+      "DRG (Grad/Bogenmaß)",
+      4,
+      [
+       "Deg",
+       "Rad",
+       "Grad",
+       "DRG",
+       "Degrees",
+       "Radians",
+       "Bogenmaß"
+      ]
+     ],
+     [
+      "STO (Speichern)",
+      4,
+      [
+       "Sto",
+       "Store",
+       "Speichern"
+      ]
+     ],
+     [
+      "RCL (Abrufen)",
+      4,
+      [
+       "Rcl",
+       "Recall",
+       "Abrufen"
+      ]
+     ],
+     [
+      "MS (Speicher sichern)",
+      4,
+      [
+       "MS",
+       "Memory store",
+       "Memory save"
+      ]
+     ],
+     [
+      "Zufallszahl (RAN#)",
+      4,
+      [
+       "Ran",
+       "Rand",
+       "Random",
+       "Zufallszahl",
+       "Random number"
+      ]
+     ],
+     [
+      "Integral",
+      4,
+      [
+       "∫",
+       "Integral symbol"
+      ]
+     ],
+     [
+      "nCr (Kombinationen)",
+      4,
+      [
+       "nCr",
+       "Combination",
+       "Combinations",
+       "Binomialkoeffizient"
+      ]
+     ],
+     [
+      "nPr (Permutationen)",
+      4,
+      [
+       "nPr",
+       "Permutation",
+       "Permutations"
+      ]
+     ],
+     [
+      "Pfeiltaste",
+      4,
+      [
+       "Arrow",
+       "Cursor",
+       "Pfeil",
+       "Arrow key",
+       "Pfeiltasten"
+      ]
+     ],
+     [
+      "Solve",
+      4,
+      [
+       "Lösen",
+       "Solver"
+      ]
+     ],
+     [
+      "Window",
+      4,
+      [
+       "Window (Grafikrechner)"
+      ]
+     ],
+     [
+      "Zoom",
+      4
+     ],
+     [
+      "Trace",
+      4
+     ],
+     [
+      "Table",
+      4,
+      [
+       "Tabelle"
+      ]
+     ],
+     [
+      "Absolutwert (Abs)",
+      4,
+      [
+       "Abs",
+       "Absolute value",
+       "Betrag"
+      ]
+     ],
+     [
+      "Doppelnull (00)",
+      4,
+      [
+       "00",
+       "Double zero",
+       "Doppelnull"
+      ]
+     ],
+     [
+      "S⇔D (Bruch/Dezimal)",
+      4,
+      [
+       "S-D",
+       "SD",
+       "S<=>D",
+       "FD"
+      ]
+     ],
+     [
+      "Sinus hyperbolicus (sinh)",
+      5,
+      [
+       "sinh",
+       "Hyperbolic sine"
+      ]
+     ],
+     [
+      "Kosinus hyperbolicus (cosh)",
+      5,
+      [
+       "cosh",
+       "Hyperbolic cosine"
+      ]
+     ],
+     [
+      "Tangens hyperbolicus (tanh)",
+      5,
+      [
+       "tanh",
+       "Hyperbolic tangent"
+      ]
+     ],
+     [
+      "HYP (Hyperbelfunktionen)",
+      5,
+      [
+       "Hyp",
+       "Hyperbolic"
+      ]
+     ],
+     [
+      "GT (Gesamtsumme)",
+      5,
+      [
+       "GT",
+       "Grand total"
+      ]
+     ],
+     [
+      "MU (Aufschlag)",
+      5,
+      [
+       "MU",
+       "Mark up",
+       "Markup"
+      ]
+     ],
+     [
+      "TAX+ (Steuer dazu)",
+      5,
+      [
+       "Tax",
+       "Tax+",
+       "Tax plus",
+       "Steuer"
+      ]
+     ],
+     [
+      "TAX- (Steuer weg)",
+      5,
+      [
+       "Tax-",
+       "Tax minus"
+      ]
+     ],
+     [
+      "Pol (Polarkoordinaten)",
+      5,
+      [
+       "Pol",
+       "Polar"
+      ]
+     ],
+     [
+      "Rec (kartesische Koordinaten)",
+      5,
+      [
+       "Rec",
+       "Rectangular"
+      ]
+     ],
+     [
+      "ENG (technische Notation)",
+      5,
+      [
+       "ENG",
+       "Engineering notation",
+       "Engineering"
+      ]
+     ],
+     [
+      "CALC",
+      5,
+      [
+       "Calc-Taste"
+      ]
+     ],
+     [
+      "Grad-Minuten-Sekunden (DMS)",
+      5,
+      [
+       "DMS",
+       "Degrees minutes seconds"
+      ]
+     ],
+     [
+      "PRGM (Programm)",
+      5,
+      [
+       "Prgm",
+       "Program",
+       "Programm"
+      ]
+     ],
+     [
+      "MRC (Speicher abrufen/löschen)",
+      5,
+      [
+       "MRC"
+      ]
+     ],
+     [
+      "STAT (Statistik)",
+      5,
+      [
+       "Stat",
+       "Statistics",
+       "Statistik"
+      ]
+     ],
+     [
+      "Matrix",
+      5
+     ]
+    ]
+   },
+   {
+    "en": "Name something that uses ink (excluding paper and printed materials)",
+    "de": "Nenne etwas, das Tinte (oder Druckfarbe) verwendet – Papier und Gedrucktes zählen nicht",
+    "answers": [
+     [
+      "Kugelschreiber",
+      0,
+      [
+       "Pen",
+       "Kuli",
+       "Ballpoint pen",
+       "Stift",
+       "Biro"
+      ]
+     ],
+     [
+      "Drucker",
+      0,
+      [
+       "Printer",
+       "Tintenstrahldrucker",
+       "Inkjet printer"
+      ]
+     ],
+     [
+      "Füller",
+      0,
+      [
+       "Fountain pen",
+       "Füllfederhalter",
+       "Füllhalter"
+      ]
+     ],
+     [
+      "Tattoo",
+      0,
+      [
+       "Tätowierung",
+       "Tattoos"
+      ]
+     ],
+     [
+      "Stempel",
+      0,
+      [
+       "Stamp",
+       "Rubber stamp"
+      ]
+     ],
+     [
+      "Filzstift",
+      0,
+      [
+       "Marker",
+       "Felt-tip pen",
+       "Markers",
+       "Faserschreiber"
+      ]
+     ],
+     [
+      "Tattoomaschine",
+      2,
+      [
+       "Tattoo gun",
+       "Tattoo machine",
+       "Tätowiermaschine"
+      ]
+     ],
+     [
+      "Tintenfisch",
+      2,
+      [
+       "Squid",
+       "Kalmar"
+      ]
+     ],
+     [
+      "Krake",
+      2,
+      [
+       "Octopus",
+       "Oktopus"
+      ]
+     ],
+     [
+      "Stempelkissen",
+      2,
+      [
+       "Ink pad",
+       "Inkpad",
+       "Stamp pad"
+      ]
+     ],
+     [
+      "Textmarker",
+      2,
+      [
+       "Highlighter",
+       "Leuchtstift"
+      ]
+     ],
+     [
+      "Schreibmaschine",
+      2,
+      [
+       "Typewriter"
+      ]
+     ],
+     [
+      "Permanentmarker",
+      2,
+      [
+       "Sharpie",
+       "Edding",
+       "Permanent marker"
+      ]
+     ],
+     [
+      "Federkiel",
+      2,
+      [
+       "Quill",
+       "Schreibfeder",
+       "Feather pen",
+       "Feder",
+       "Quill pen"
+      ]
+     ],
+     [
+      "Gelstift",
+      2,
+      [
+       "Gel pen",
+       "Gelschreiber"
+      ]
+     ],
+     [
+      "Kopierer",
+      2,
+      [
+       "Copier",
+       "Photocopier",
+       "Copy machine",
+       "Xerox machine"
+      ]
+     ],
+     [
+      "Druckerpresse",
+      2,
+      [
+       "Printing press",
+       "Druckmaschine"
+      ]
+     ],
+     [
+      "Tintenpatrone",
+      2,
+      [
+       "Druckerpatrone",
+       "Ink cartridge",
+       "Cartridge",
+       "Patrone"
+      ]
+     ],
+     [
+      "Kalligrafie",
+      2,
+      [
+       "Calligraphy",
+       "Kalligraphie"
+      ]
+     ],
+     [
+      "Tätowierer",
+      2,
+      [
+       "Tattoo artist",
+       "Tattoo parlor",
+       "Tattoostudio"
+      ]
+     ],
+     [
+      "Sepia (Tintenfischart)",
+      3,
+      [
+       "Cuttlefish",
+       "Sepie",
+       "Sepia"
+      ]
+     ],
+     [
+      "Whiteboardmarker",
+      3,
+      [
+       "Whiteboard marker",
+       "Dry erase marker",
+       "Expo marker"
+      ]
+     ],
+     [
+      "Faxgerät",
+      3,
+      [
+       "Fax machine",
+       "Fax"
+      ]
+     ],
+     [
+      "Tintenroller",
+      3,
+      [
+       "Rollerball pen",
+       "Rollerball"
+      ]
+     ],
+     [
+      "Fineliner",
+      3,
+      [
+       "Fine liner"
+      ]
+     ],
+     [
+      "Fingerabdruck",
+      3,
+      [
+       "Fingerprinting",
+       "Fingerprint",
+       "Fingerabdrücke",
+       "Fingerprint card"
+      ]
+     ],
+     [
+      "Siebdruck",
+      3,
+      [
+       "Screen printing",
+       "Screen printer",
+       "Silk screen"
+      ]
+     ],
+     [
+      "Farbband",
+      3,
+      [
+       "Typewriter ribbon",
+       "Ink ribbon",
+       "Ribbon"
+      ]
+     ],
+     [
+      "Pinselstift",
+      3,
+      [
+       "Brush pen"
+      ]
+     ],
+     [
+      "Comiczeichnen",
+      3,
+      [
+       "Comic inking",
+       "Inking",
+       "Tuschezeichnung",
+       "Ink drawing",
+       "Comiczeichner"
+      ]
+     ],
+     [
+      "Rorschachtest",
+      3,
+      [
+       "Rorschach test",
+       "Inkblot test",
+       "Inkblot",
+       "Tintenklecks"
+      ]
+     ],
+     [
+      "Tintenfass",
+      3,
+      [
+       "Inkwell",
+       "Ink bottle"
+      ]
+     ],
+     [
+      "Federhalter",
+      3,
+      [
+       "Dip pen",
+       "Nib pen",
+       "Zeichenfeder"
+      ]
+     ],
+     [
+      "Tuschmalerei",
+      3,
+      [
+       "Ink wash painting",
+       "Sumi-e",
+       "Ink painting",
+       "Tuschemalerei"
+      ]
+     ],
+     [
+      "Squid-Ink-Pasta",
+      3,
+      [
+       "Squid ink pasta",
+       "Schwarze Pasta",
+       "Spaghetti al nero di seppia"
+      ]
+     ],
+     [
+      "Kassendrucker",
+      3,
+      [
+       "Receipt printer",
+       "Cash register",
+       "Kasse"
+      ]
+     ],
+     [
+      "Geheimtinte",
+      3,
+      [
+       "Invisible ink pen",
+       "Geheimtintenstift",
+       "Invisible ink"
+      ]
+     ],
+     [
+      "Diebstahlsicherung mit Farbe",
+      3,
+      [
+       "Security tag",
+       "Ink tag",
+       "Farbetikett"
+      ]
+     ],
+     [
+      "Datumsstempel",
+      3,
+      [
+       "Date stamp",
+       "Date stamper"
+      ]
+     ],
+     [
+      "Linolschnitt",
+      4,
+      [
+       "Linocut",
+       "Linoleum print",
+       "Linoldruck"
+      ]
+     ],
+     [
+      "Holzschnitt",
+      4,
+      [
+       "Woodcut",
+       "Woodblock print",
+       "Woodblock",
+       "Holzdruck"
+      ]
+     ],
+     [
+      "Lithografie",
+      4,
+      [
+       "Lithography",
+       "Lithographie",
+       "Steindruck"
+      ]
+     ],
+     [
+      "Offsetdruck",
+      4,
+      [
+       "Offset printing",
+       "Offset press"
+      ]
+     ],
+     [
+      "Radierung",
+      4,
+      [
+       "Etching",
+       "Kupferstich",
+       "Engraving"
+      ]
+     ],
+     [
+      "Plotter",
+      4,
+      [
+       "Pen plotter"
+      ]
+     ],
+     [
+      "Nummernstempel",
+      4,
+      [
+       "Numbering machine",
+       "Paginierstempel"
+      ]
+     ],
+     [
+      "Airbrush",
+      4,
+      [
+       "Airbrush gun"
+      ]
+     ],
+     [
+      "Splatoon",
+      4,
+      [
+       "Inkling (Splatoon)",
+       "Inkling"
+      ]
+     ],
+     [
+      "Notarstempel",
+      4,
+      [
+       "Notary stamp",
+       "Notary seal"
+      ]
+     ],
+     [
+      "Seismograf",
+      4,
+      [
+       "Seismograph",
+       "Seismometer"
+      ]
+     ],
+     [
+      "EKG-Schreiber",
+      4,
+      [
+       "EKG",
+       "ECG",
+       "EKG machine"
+      ]
+     ],
+     [
+      "Lügendetektor",
+      4,
+      [
+       "Polygraph",
+       "Lie detector"
+      ]
+     ],
+     [
+      "Wahltinte am Finger",
+      4,
+      [
+       "Election ink",
+       "Electoral ink",
+       "Wahltinte"
+      ]
+     ],
+     [
+      "Nadeldrucker",
+      4,
+      [
+       "Dot matrix printer",
+       "Matrixdrucker"
+      ]
+     ],
+     [
+      "Rotring-Tuschefüller",
+      4,
+      [
+       "Technical pen",
+       "Rapidograph",
+       "Tuschefüller",
+       "Rotring"
+      ]
+     ],
+     [
+      "Permanent Make-up",
+      4,
+      [
+       "Microblading",
+       "Permanent makeup"
+      ]
+     ],
+     [
+      "Etikettiermaschine",
+      4,
+      [
+       "Price gun",
+       "Preisauszeichner",
+       "Label maker"
+      ]
+     ],
+     [
+      "Squid-Ink-Risotto",
+      4,
+      [
+       "Risotto al nero",
+       "Schwarzes Risotto",
+       "Arroz negro",
+       "Squid ink risotto"
+      ]
+     ],
+     [
+      "Vierfarbkugelschreiber",
+      4,
+      [
+       "Four color pen",
+       "Multi-color pen",
+       "4-Farben-Kuli"
+      ]
+     ],
+     [
+      "Farbpatrone (Sicherung im Geldkoffer)",
+      4,
+      [
+       "Dye pack"
+      ]
+     ],
+     [
+      "Space Pen",
+      4,
+      [
+       "Fisher Space Pen",
+       "Astronautenstift"
+      ]
+     ],
+     [
+      "Glasfeder",
+      4,
+      [
+       "Glass pen",
+       "Glass dip pen"
+      ]
+     ],
+     [
+      "Mimeograf",
+      5,
+      [
+       "Mimeograph",
+       "Mimeographe",
+       "Hektograf"
+      ]
+     ],
+     [
+      "Risograf",
+      5,
+      [
+       "Risograph",
+       "Riso"
+      ]
+     ],
+     [
+      "Papiernautilus",
+      5,
+      [
+       "Argonaut",
+       "Argonaut (Krake)",
+       "Paper nautilus"
+      ]
+     ],
+     [
+      "Seehase (Meeresschnecke)",
+      5,
+      [
+       "Sea hare",
+       "Seehase",
+       "Aplysia"
+      ]
+     ],
+     [
+      "Barograf",
+      5,
+      [
+       "Barograph"
+      ]
+     ],
+     [
+      "Monotypie",
+      5,
+      [
+       "Monotype",
+       "Monoprint"
+      ]
+     ],
+     [
+      "Gyotaku",
+      5,
+      [
+       "Fischdruck",
+       "Fish printing"
+      ]
+     ],
+     [
+      "Suminagashi",
+      5,
+      [
+       "Marmorieren",
+       "Paper marbling"
+      ]
+     ],
+     [
+      "Frankiermaschine",
+      5,
+      [
+       "Postage meter",
+       "Franking machine"
+      ]
+     ],
+     [
+      "Tampondruck",
+      5,
+      [
+       "Pad printing",
+       "Pad printer"
+      ]
+     ],
+     [
+      "Thermohygrograf",
+      5,
+      [
+       "Thermograph",
+       "Temperaturschreiber"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a type of salt or sugar used in food",
+    "de": "Nenne eine Salz- oder Zuckersorte, die in Lebensmitteln verwendet wird",
+    "answers": [
+     [
+      "Meersalz",
+      0,
+      [
+       "Sea salt"
+      ]
+     ],
+     [
+      "Brauner Zucker",
+      0,
+      [
+       "Brown sugar"
+      ]
+     ],
+     [
+      "Puderzucker",
+      0,
+      [
+       "Powdered sugar",
+       "Icing sugar",
+       "Confectioners sugar",
+       "Staubzucker"
+      ]
+     ],
+     [
+      "Tafelsalz",
+      0,
+      [
+       "Table salt",
+       "Speisesalz",
+       "Kochsalz",
+       "Salt",
+       "Salz"
+      ]
+     ],
+     [
+      "Himalayasalz",
+      0,
+      [
+       "Himalayan salt",
+       "Pink salt",
+       "Himalayan pink salt",
+       "Rosa Salz"
+      ]
+     ],
+     [
+      "Rohrzucker",
+      0,
+      [
+       "Cane sugar",
+       "Sugar cane"
+      ]
+     ],
+     [
+      "Koscheres Salz",
+      0,
+      [
+       "Kosher salt"
+      ]
+     ],
+     [
+      "Weißer Zucker",
+      2,
+      [
+       "White sugar",
+       "Haushaltszucker",
+       "Sugar",
+       "Zucker",
+       "Table sugar",
+       "Raffinadezucker",
+       "Refined sugar"
+      ]
+     ],
+     [
+      "Kristallzucker",
+      2,
+      [
+       "Granulated sugar"
+      ]
+     ],
+     [
+      "Kokosblütenzucker",
+      2,
+      [
+       "Coconut sugar",
+       "Kokoszucker",
+       "Coconut palm sugar"
+      ]
+     ],
+     [
+      "Jodsalz",
+      2,
+      [
+       "Iodized salt",
+       "Iodised salt"
+      ]
+     ],
+     [
+      "Rohzucker",
+      2,
+      [
+       "Raw sugar"
+      ]
+     ],
+     [
+      "Knoblauchsalz",
+      2,
+      [
+       "Garlic salt"
+      ]
+     ],
+     [
+      "Selleriesalz",
+      2,
+      [
+       "Celery salt"
+      ]
+     ],
+     [
+      "Fructose",
+      2,
+      [
+       "Fruchtzucker",
+       "Fruit sugar"
+      ]
+     ],
+     [
+      "Glucose",
+      2,
+      [
+       "Traubenzucker",
+       "Glukose",
+       "Dextrose"
+      ]
+     ],
+     [
+      "Steinsalz",
+      2,
+      [
+       "Rock salt"
+      ]
+     ],
+     [
+      "Vanillezucker",
+      2,
+      [
+       "Vanilla sugar"
+      ]
+     ],
+     [
+      "Turbinado-Zucker",
+      2,
+      [
+       "Turbinado",
+       "Turbinado sugar",
+       "Sugar in the raw"
+      ]
+     ],
+     [
+      "Feiner Backzucker",
+      2,
+      [
+       "Caster sugar",
+       "Castor sugar",
+       "Superfine sugar",
+       "Feinster Zucker"
+      ]
+     ],
+     [
+      "Würfelzucker",
+      2,
+      [
+       "Sugar cubes",
+       "Sugar cube"
+      ]
+     ],
+     [
+      "Demerara-Zucker",
+      2,
+      [
+       "Demerara",
+       "Demerara sugar"
+      ]
+     ],
+     [
+      "Lactose",
+      2,
+      [
+       "Milchzucker",
+       "Laktose",
+       "Milk sugar"
+      ]
+     ],
+     [
+      "Saccharose",
+      2,
+      [
+       "Sucrose"
+      ]
+     ],
+     [
+      "Ahornzucker",
+      2,
+      [
+       "Maple sugar"
+      ]
+     ],
+     [
+      "Fleur de Sel",
+      3,
+      [
+       "Flower of salt"
+      ]
+     ],
+     [
+      "Muscovado",
+      3,
+      [
+       "Muscovado sugar",
+       "Muscovadozucker",
+       "Mascobado"
+      ]
+     ],
+     [
+      "Maltose",
+      3,
+      [
+       "Malzzucker",
+       "Malt sugar"
+      ]
+     ],
+     [
+      "Rübenzucker",
+      3,
+      [
+       "Beet sugar",
+       "Sugar beet"
+      ]
+     ],
+     [
+      "Palmzucker",
+      3,
+      [
+       "Palm sugar"
+      ]
+     ],
+     [
+      "Kandiszucker",
+      3,
+      [
+       "Rock sugar",
+       "Rock candy",
+       "Kandis"
+      ]
+     ],
+     [
+      "Geräuchertes Salz",
+      3,
+      [
+       "Smoked salt",
+       "Rauchsalz",
+       "Räuchersalz"
+      ]
+     ],
+     [
+      "Schwarzes Salz",
+      3,
+      [
+       "Black salt",
+       "Kala Namak"
+      ]
+     ],
+     [
+      "Maldon-Salz",
+      3,
+      [
+       "Maldon",
+       "Maldon salt",
+       "Flaky salt",
+       "Flake salt",
+       "Salzflocken",
+       "Finishing salt"
+      ]
+     ],
+     [
+      "Zwiebelsalz",
+      3,
+      [
+       "Onion salt"
+      ]
+     ],
+     [
+      "Kräutersalz",
+      3,
+      [
+       "Herb salt",
+       "Herbal salt"
+      ]
+     ],
+     [
+      "Gewürzsalz",
+      3,
+      [
+       "Seasoned salt",
+       "Seasoning salt",
+       "Lawry's"
+      ]
+     ],
+     [
+      "Pökelsalz",
+      3,
+      [
+       "Curing salt",
+       "Pink curing salt",
+       "Nitritpökelsalz",
+       "Prague powder"
+      ]
+     ],
+     [
+      "Gelierzucker",
+      3,
+      [
+       "Jam sugar",
+       "Gelling sugar",
+       "Preserving sugar"
+      ]
+     ],
+     [
+      "Zimtzucker",
+      3,
+      [
+       "Cinnamon sugar",
+       "Zimt und Zucker"
+      ]
+     ],
+     [
+      "Hagelzucker",
+      3,
+      [
+       "Pearl sugar",
+       "Nib sugar"
+      ]
+     ],
+     [
+      "Dekorzucker",
+      3,
+      [
+       "Sanding sugar",
+       "Decorating sugar"
+      ]
+     ],
+     [
+      "Keltisches Meersalz",
+      3,
+      [
+       "Celtic salt",
+       "Celtic sea salt",
+       "Sel gris",
+       "Graues Salz",
+       "Grey salt",
+       "Gray salt"
+      ]
+     ],
+     [
+      "Einmachsalz",
+      3,
+      [
+       "Pickling salt",
+       "Canning salt"
+      ]
+     ],
+     [
+      "Natriumchlorid",
+      3,
+      [
+       "Sodium chloride",
+       "NaCl"
+      ]
+     ],
+     [
+      "Trüffelsalz",
+      3,
+      [
+       "Truffle salt"
+      ]
+     ],
+     [
+      "Mononatriumglutamat",
+      3,
+      [
+       "MSG",
+       "Glutamat",
+       "Monosodium glutamate"
+      ]
+     ],
+     [
+      "Invertzucker",
+      3,
+      [
+       "Invert sugar",
+       "Invert syrup"
+      ]
+     ],
+     [
+      "Dunkelbrauner Zucker",
+      3,
+      [
+       "Dark brown sugar"
+      ]
+     ],
+     [
+      "Hellbrauner Zucker",
+      3,
+      [
+       "Light brown sugar"
+      ]
+     ],
+     [
+      "Popcornsalz",
+      3,
+      [
+       "Popcorn salt"
+      ]
+     ],
+     [
+      "Dattelzucker",
+      3,
+      [
+       "Date sugar"
+      ]
+     ],
+     [
+      "Jaggery",
+      4,
+      [
+       "Jaggary",
+       "Gur"
+      ]
+     ],
+     [
+      "Panela",
+      4,
+      [
+       "Rapadura"
+      ]
+     ],
+     [
+      "Piloncillo",
+      4
+     ],
+     [
+      "Galactose",
+      4,
+      [
+       "Galaktose",
+       "Schleimzucker"
+      ]
+     ],
+     [
+      "Kaliumchlorid",
+      4,
+      [
+       "Potassium chloride",
+       "Salzersatz",
+       "Salt substitute",
+       "Lite salt"
+      ]
+     ],
+     [
+      "Hawaiisalz",
+      4,
+      [
+       "Alaea",
+       "Alaea salt",
+       "Hawaiian salt",
+       "Red salt",
+       "Rotes Hawaiisalz"
+      ]
+     ],
+     [
+      "Persisches Blausalz",
+      4,
+      [
+       "Blue salt",
+       "Persian blue salt",
+       "Blaues Salz"
+      ]
+     ],
+     [
+      "Murray-River-Salz",
+      4,
+      [
+       "Murray River salt"
+      ]
+     ],
+     [
+      "Zitronensalz",
+      4,
+      [
+       "Lemon salt"
+      ]
+     ],
+     [
+      "Chilisalz",
+      4,
+      [
+       "Chili salt",
+       "Chilli salt",
+       "Tajín"
+      ]
+     ],
+     [
+      "Trehalose",
+      4
+     ],
+     [
+      "Allulose",
+      4,
+      [
+       "Psicose"
+      ]
+     ],
+     [
+      "Kokuto",
+      4,
+      [
+       "Okinawa-Zucker",
+       "Black sugar",
+       "Okinawa black sugar",
+       "Schwarzer Zucker"
+      ]
+     ],
+     [
+      "Vollrohrzucker",
+      4,
+      [
+       "Sucanat",
+       "Whole cane sugar"
+      ]
+     ],
+     [
+      "Isomaltulose",
+      4,
+      [
+       "Palatinose"
+      ]
+     ],
+     [
+      "Maltodextrin",
+      4
+     ],
+     [
+      "Xylose",
+      4,
+      [
+       "Holzzucker",
+       "Wood sugar"
+      ]
+     ],
+     [
+      "Salzburger Bergsalz",
+      4,
+      [
+       "Bergsalz",
+       "Alpensalz",
+       "Alpine salt"
+      ]
+     ],
+     [
+      "Natriumcitrat",
+      4,
+      [
+       "Sodium citrate"
+      ]
+     ],
+     [
+      "Bambussalz",
+      5,
+      [
+       "Bamboo salt",
+       "Jukyeom"
+      ]
+     ],
+     [
+      "Wasanbon",
+      5
+     ],
+     [
+      "Ribose",
+      5
+     ],
+     [
+      "Mannose",
+      5
+     ],
+     [
+      "Cyprus-Pyramidensalz",
+      5,
+      [
+       "Cyprus salt",
+       "Pyramidensalz",
+       "Cyprus flake salt"
+      ]
+     ],
+     [
+      "Moshio",
+      5,
+      [
+       "Seetangsalz",
+       "Moshio salt"
+      ]
+     ],
+     [
+      "Kalziumchlorid",
+      5,
+      [
+       "Calcium chloride",
+       "Calciumchlorid"
+      ]
+     ],
+     [
+      "Nigari",
+      5,
+      [
+       "Magnesiumchlorid",
+       "Magnesium chloride"
+      ]
+     ],
+     [
+      "Birkenzucker (Xylit)",
+      5,
+      [
+       "Birkenzucker",
+       "Xylitol",
+       "Xylit"
+      ]
+     ],
+     [
+      "Raffinose",
+      5
+     ],
+     [
+      "Gula Melaka",
+      5,
+      [
+       "Gula Jawa"
+      ]
+     ],
+     [
+      "Salish",
+      5,
+      [
+       "Alderwood smoked salt"
+      ]
+     ],
+     [
+      "Halen Môn",
+      5,
+      [
+       "Halen Mon"
+      ]
+     ],
+     [
+      "Sal de Gusano",
+      5,
+      [
+       "Wurmsalz",
+       "Worm salt"
+      ]
+     ],
+     [
+      "Tagatose",
+      5
+     ]
+    ]
+   },
+   {
+    "en": "Name a country with under 20 million people that isn’t an island nation",
+    "de": "Nenne ein Land mit weniger als 20 Millionen Einwohnern, das kein Inselstaat ist",
+    "answers": [
+     [
+      "Schweiz",
+      0,
+      [
+       "Switzerland"
+      ]
+     ],
+     [
+      "Belgien",
+      0,
+      [
+       "Belgium"
+      ]
+     ],
+     [
+      "Schweden",
+      0,
+      [
+       "Sweden"
+      ]
+     ],
+     [
+      "Norwegen",
+      0,
+      [
+       "Norway"
+      ]
+     ],
+     [
+      "Portugal",
       0
      ],
      [
-      "Österreich (Austria)",
+      "Österreich",
       0,
       [
        "Austria"
       ]
      ],
      [
-      "Argentinien (Argentina)",
+      "Luxemburg",
       0,
       [
-       "Argentina"
+       "Luxembourg"
       ]
      ],
      [
-      "Südafrika (South Africa)",
+      "Dänemark",
       0,
       [
-       "South Africa"
+       "Denmark"
       ]
      ],
      [
-      "Pakistan",
-      0
-     ],
-     [
-      "Thailand",
-      0
-     ],
-     [
-      "Neuseeland (New Zealand)",
-      0,
-      [
-       "New Zealand",
-       "NZ"
-      ]
-     ],
-     [
-      "Algerien (Algeria)",
+      "Niederlande",
       2,
       [
-       "Algeria"
+       "Netherlands",
+       "Holland",
+       "The Netherlands"
       ]
      ],
      [
-      "Kroatien (Croatia)",
+      "Finnland",
+      2,
+      [
+       "Finland"
+      ]
+     ],
+     [
+      "Griechenland",
+      2,
+      [
+       "Greece"
+      ]
+     ],
+     [
+      "Kroatien",
       2,
       [
        "Croatia"
       ]
      ],
      [
-      "Rumänien (Romania)",
+      "Ungarn",
       2,
       [
-       "Romania"
+       "Hungary"
       ]
      ],
      [
-      "Bulgarien (Bulgaria)",
+      "Tschechien",
       2,
       [
-       "Bulgaria"
+       "Czech Republic",
+       "Czechia"
       ]
-     ],
-     [
-      "Ghana",
-      2
-     ],
-     [
-      "Katar (Qatar)",
-      2,
-      [
-       "Qatar"
-      ]
-     ],
-     [
-      "Malta",
-      2
      ],
      [
       "Costa Rica",
       2
      ],
      [
-      "Bangladesch (Bangladesh)",
+      "Panama",
+      2
+     ],
+     [
+      "Uruguay",
+      2
+     ],
+     [
+      "Paraguay",
+      2
+     ],
+     [
+      "Bolivien",
       2,
       [
-       "Bangladesh"
+       "Bolivia"
       ]
      ],
      [
-      "Kambodscha (Cambodia)",
+      "Ecuador",
+      2
+     ],
+     [
+      "Chile",
+      2
+     ],
+     [
+      "Israel",
+      2
+     ],
+     [
+      "Monaco",
+      2
+     ],
+     [
+      "Vatikanstadt",
       2,
       [
-       "Cambodia"
+       "Vatikan",
+       "Vatican",
+       "Vatican City"
       ]
      ],
      [
-      "Sri Lanka",
-      2
-     ],
-     [
-      "Uganda",
-      2
-     ],
-     [
-      "Angola",
-      2
-     ],
-     [
-      "Slowakei (Slovakia)",
+      "Estland",
       2,
       [
-       "Slovakia"
+       "Estonia"
       ]
      ],
      [
-      "Somalia",
-      2
-     ],
-     [
-      "Lettland (Latvia)",
+      "Lettland",
       2,
       [
        "Latvia"
       ]
      ],
      [
-      "Litauen (Lithuania)",
+      "Litauen",
       2,
       [
        "Lithuania"
       ]
      ],
      [
-      "Armenien (Armenia)",
+      "Serbien",
       2,
+      [
+       "Serbia"
+      ]
+     ],
+     [
+      "Bulgarien",
+      2,
+      [
+       "Bulgaria"
+      ]
+     ],
+     [
+      "Mongolei",
+      2,
+      [
+       "Mongolia"
+      ]
+     ],
+     [
+      "Katar",
+      2,
+      [
+       "Qatar"
+      ]
+     ],
+     [
+      "Vereinigte Arabische Emirate",
+      2,
+      [
+       "VAE",
+       "United Arab Emirates",
+       "UAE",
+       "Emirate"
+      ]
+     ],
+     [
+      "Guatemala",
+      2
+     ],
+     [
+      "Honduras",
+      2
+     ],
+     [
+      "El Salvador",
+      2
+     ],
+     [
+      "Slowakei",
+      2,
+      [
+       "Slovakia"
+      ]
+     ],
+     [
+      "Slowenien",
+      2,
+      [
+       "Slovenia"
+      ]
+     ],
+     [
+      "Albanien",
+      2,
+      [
+       "Albania"
+      ]
+     ],
+     [
+      "Rumänien",
+      2,
+      [
+       "Romania"
+      ]
+     ],
+     [
+      "Belize",
+      2
+     ],
+     [
+      "Nicaragua",
+      2
+     ],
+     [
+      "Kuwait",
+      2
+     ],
+     [
+      "Jordanien",
+      2,
+      [
+       "Jordan"
+      ]
+     ],
+     [
+      "Libanon",
+      2,
+      [
+       "Lebanon"
+      ]
+     ],
+     [
+      "Belarus",
+      3,
+      [
+       "Weißrussland"
+      ]
+     ],
+     [
+      "Moldau",
+      3,
+      [
+       "Moldova",
+       "Moldawien",
+       "Republik Moldau"
+      ]
+     ],
+     [
+      "Georgien",
+      3,
+      [
+       "Georgia"
+      ]
+     ],
+     [
+      "Armenien",
+      3,
       [
        "Armenia"
       ]
      ],
      [
-      "Namibia",
-      2
+      "Aserbaidschan",
+      3,
+      [
+       "Azerbaijan"
+      ]
+     ],
+     [
+      "Bosnien und Herzegowina",
+      3,
+      [
+       "Bosnien",
+       "Bosnia",
+       "Bosnia and Herzegovina"
+      ]
+     ],
+     [
+      "Montenegro",
+      3
+     ],
+     [
+      "Nordmazedonien",
+      3,
+      [
+       "North Macedonia",
+       "Macedonia",
+       "Mazedonien"
+      ]
+     ],
+     [
+      "Kosovo",
+      3
      ],
      [
       "Andorra",
       3
      ],
      [
-      "Bahrain",
+      "Liechtenstein",
       3
      ],
      [
-      "Barbados",
+      "San Marino",
       3
+     ],
+     [
+      "Tunesien",
+      3,
+      [
+       "Tunisia"
+      ]
+     ],
+     [
+      "Libyen",
+      3,
+      [
+       "Libya"
+      ]
+     ],
+     [
+      "Oman",
+      3
+     ],
+     [
+      "Laos",
+      3
+     ],
+     [
+      "Kambodscha",
+      3,
+      [
+       "Cambodia"
+      ]
+     ],
+     [
+      "Bhutan",
+      3
+     ],
+     [
+      "Simbabwe",
+      3,
+      [
+       "Zimbabwe"
+      ]
      ],
      [
       "Botswana",
@@ -2765,72 +3276,18 @@
       ]
      ],
      [
-      "Gambia",
-      3,
-      [
-       "The Gambia"
-      ]
+      "Namibia",
+      3
      ],
      [
-      "Ruanda (Rwanda)",
+      "Ruanda",
       3,
       [
        "Rwanda"
       ]
      ],
      [
-      "Sambia (Zambia)",
-      3,
-      [
-       "Zambia"
-      ]
-     ],
-     [
-      "Malawi",
-      3
-     ],
-     [
-      "Myanmar",
-      3,
-      [
-       "Birma",
-       "Burma"
-      ]
-     ],
-     [
-      "El Salvador",
-      3
-     ],
-     [
-      "Nordmazedonien (North Macedonia)",
-      3,
-      [
-       "North Macedonia",
-       "Mazedonien"
-      ]
-     ],
-     [
-      "San Marino",
-      3
-     ],
-     [
-      "Vatikanstadt (Vatican City)",
-      3,
-      [
-       "Vatican City",
-       "Vatikan"
-      ]
-     ],
-     [
-      "Taiwan",
-      3
-     ],
-     [
-      "Samoa",
-      3
-     ],
-     [
-      "Grenada",
+      "Senegal",
       3
      ],
      [
@@ -2838,1922 +3295,1566 @@
       3
      ],
      [
-      "Burkina Faso",
+      "Suriname",
+      3,
+      [
+       "Surinam"
+      ]
+     ],
+     [
+      "Sierra Leone",
+      3
+     ],
+     [
+      "Liberia",
+      3
+     ],
+     [
+      "Gambia",
+      3,
+      [
+       "The Gambia"
+      ]
+     ],
+     [
+      "Togo",
+      3
+     ],
+     [
+      "Südsudan",
+      3,
+      [
+       "South Sudan"
+      ]
+     ],
+     [
+      "Palästina",
+      3,
+      [
+       "Palestine",
+       "State of Palestine"
+      ]
+     ],
+     [
+      "Benin",
       4
      ],
      [
-      "Tadschikistan (Tajikistan)",
+      "Guinea",
+      4
+     ],
+     [
+      "Guinea-Bissau",
+      5
+     ],
+     [
+      "Äquatorialguinea",
+      5,
+      [
+       "Equatorial Guinea"
+      ]
+     ],
+     [
+      "Gabun",
+      4,
+      [
+       "Gabon"
+      ]
+     ],
+     [
+      "Republik Kongo",
+      4,
+      [
+       "Republic of the Congo",
+       "Kongo-Brazzaville",
+       "Congo-Brazzaville"
+      ]
+     ],
+     [
+      "Zentralafrikanische Republik",
+      4,
+      [
+       "Central African Republic",
+       "CAR",
+       "ZAR"
+      ]
+     ],
+     [
+      "Burundi",
+      4
+     ],
+     [
+      "Eritrea",
+      4
+     ],
+     [
+      "Dschibuti",
+      5,
+      [
+       "Djibouti"
+      ]
+     ],
+     [
+      "Lesotho",
+      4
+     ],
+     [
+      "Eswatini",
+      5,
+      [
+       "Swasiland",
+       "Swaziland"
+      ]
+     ],
+     [
+      "Mauretanien",
+      4,
+      [
+       "Mauritania"
+      ]
+     ],
+     [
+      "Kirgisistan",
+      4,
+      [
+       "Kyrgyzstan",
+       "Kirgistan"
+      ]
+     ],
+     [
+      "Tadschikistan",
       4,
       [
        "Tajikistan"
       ]
      ],
      [
-      "Palau",
+      "Turkmenistan",
       4
-     ],
-     [
-      "Vanuatu",
-      4
-     ],
-     [
-      "St. Lucia (Saint Lucia)",
-      4,
-      [
-       "Saint Lucia",
-       "Sankt Lucia"
-      ]
-     ],
-     [
-      "Guinea-Bissau",
-      4
-     ],
-     [
-      "São Tomé und Príncipe (Sao Tome and Principe)",
-      5,
-      [
-       "Sao Tome and Principe",
-       "Sao Tome"
-      ]
      ]
     ]
    },
    {
-    "en": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
-    "de": "Nenne eine Handtaschen- oder Schmuckmarke (Uhren zählen nicht als Schmuck)",
+    "en": "Name an animal with a two-syllable name",
+    "de": "Nenne ein Tier, dessen englischer oder deutscher Name zwei Silben hat (z. B. zählt „Elefant“ nicht: drei Silben)",
     "answers": [
      [
-      "Gucci",
+      "Tiger",
       0
      ],
      [
-      "Louis Vuitton",
+      "Löwe",
       0,
       [
-       "LV",
-       "Vuitton"
+       "Lion"
       ]
      ],
      [
-      "Chanel",
+      "Affe",
       0,
       [
-       "Coco Chanel"
+       "Monkey"
       ]
      ],
      [
-      "Prada",
+      "Zebra",
       0
      ],
      [
-      "Hermès",
-      0,
-      [
-       "Hermes",
-       "Birkin"
-      ]
-     ],
-     [
-      "Tiffany & Co.",
-      0,
-      [
-       "Tiffany",
-       "Tiffany and Co"
-      ]
-     ],
-     [
-      "Pandora",
+      "Katze",
       0
      ],
      [
-      "Cartier",
+      "Kaninchen (Rabbit)",
+      0,
+      [
+       "Rabbit",
+       "Bunny"
+      ]
+     ],
+     [
+      "Panda",
+      0,
+      [
+       "Pandabär"
+      ]
+     ],
+     [
+      "Hase",
       0
      ],
      [
-      "Michael Kors",
-      2,
-      [
-       "MK"
-      ]
-     ],
-     [
-      "Coach",
+      "Giraffe",
       2
      ],
      [
-      "Dior",
+      "Schildkröte (Turtle)",
       2,
       [
-       "Christian Dior"
+       "Turtle"
       ]
      ],
      [
-      "Swarovski",
+      "Esel",
+      2,
+      [
+       "Donkey"
+      ]
+     ],
+     [
+      "Huhn (Chicken)",
+      2,
+      [
+       "Chicken"
+      ]
+     ],
+     [
+      "Hamster",
       2
      ],
      [
-      "Kate Spade",
+      "Adler",
       2,
       [
-       "Kate Spade New York"
+       "Eagle"
       ]
      ],
      [
-      "Fendi",
+      "Pinguin (Penguin)",
+      2,
+      [
+       "Penguin"
+      ]
+     ],
+     [
+      "Delfin",
+      2,
+      [
+       "Dolphin",
+       "Delphin"
+      ]
+     ],
+     [
+      "Ziege",
       2
      ],
      [
-      "Yves Saint Laurent",
-      2,
-      [
-       "YSL",
-       "Saint Laurent"
-      ]
-     ],
-     [
-      "Versace",
+      "Otter",
       2
      ],
      [
-      "Burberry",
+      "Spinne",
+      2,
+      [
+       "Spider"
+      ]
+     ],
+     [
+      "Ente",
       2
      ],
      [
-      "Balenciaga",
+      "Schlange",
       2
      ],
      [
-      "Bulgari",
+      "Biber",
       2,
       [
-       "Bvlgari"
+       "Beaver"
       ]
      ],
      [
-      "Longchamp",
+      "Igel",
+      2,
+      [
+       "Hedgehog"
+      ]
+     ],
+     [
+      "Papagei (Parrot)",
+      2,
+      [
+       "Parrot"
+      ]
+     ],
+     [
+      "Eidechse (Lizard)",
+      2,
+      [
+       "Lizard"
+      ]
+     ],
+     [
+      "Kamel",
+      2,
+      [
+       "Camel"
+      ]
+     ],
+     [
+      "Robbe",
       2
      ],
      [
-      "Givenchy",
+      "Biene",
       2
      ],
      [
-      "Guess",
+      "Pony",
       2
      ],
      [
-      "Furla",
+      "Truthahn",
+      2,
+      [
+       "Turkey",
+       "Pute"
+      ]
+     ],
+     [
+      "Maulwurf",
       2
      ],
      [
-      "Bottega Veneta",
-      2,
-      [
-       "Bottega"
-      ]
-     ],
-     [
-      "Valentino",
-      2,
-      [
-       "Valentino Garavani"
-      ]
-     ],
-     [
-      "Dolce & Gabbana",
-      2,
-      [
-       "D&G",
-       "Dolce and Gabbana"
-      ]
-     ],
-     [
-      "Tory Burch",
+      "Ratte",
       2
      ],
      [
-      "Christ",
+      "Taube",
       2,
       [
-       "Juwelier Christ"
+       "Pigeon"
       ]
      ],
      [
-      "Thomas Sabo",
+      "Möwe",
+      2,
+      [
+       "Seagull"
+      ]
+     ],
+     [
+      "Rabe",
+      2,
+      [
+       "Raven"
+      ]
+     ],
+     [
+      "Hummer",
+      2,
+      [
+       "Lobster"
+      ]
+     ],
+     [
+      "Gepard",
+      2,
+      [
+       "Cheetah"
+      ]
+     ],
+     [
+      "Eule",
       2
      ],
      [
-      "Van Cleef & Arpels",
-      2,
-      [
-       "Van Cleef"
-      ]
-     ],
-     [
-      "Tommy Hilfiger",
+      "Jaguar",
       2
      ],
      [
-      "Ralph Lauren",
-      2,
-      [
-       "Polo Ralph Lauren"
-      ]
-     ],
-     [
-      "Marc Jacobs",
+      "Leopard",
       2
      ],
      [
-      "Celine",
-      3,
-      [
-       "Céline"
-      ]
-     ],
-     [
-      "Chloé",
-      3,
-      [
-       "Chloe"
-      ]
-     ],
-     [
-      "Loewe",
-      3
-     ],
-     [
-      "Miu Miu",
-      3
-     ],
-     [
-      "Fossil",
-      3
-     ],
-     [
-      "Telfar",
-      3
-     ],
-     [
-      "Harry Winston",
-      3
-     ],
-     [
-      "Chopard",
-      3
-     ],
-     [
-      "Graff",
-      3
-     ],
-     [
-      "De Beers",
-      3
-     ],
-     [
-      "Bucherer",
-      3
-     ],
-     [
-      "Wempe",
-      3
-     ],
-     [
-      "MCM",
-      3
-     ],
-     [
-      "Aigner",
-      3,
-      [
-       "Etienne Aigner"
-      ]
-     ],
-     [
-      "Liebeskind Berlin",
-      3,
-      [
-       "Liebeskind"
-      ]
-     ],
-     [
-      "Vera Bradley",
-      3
-     ],
-     [
-      "Dooney & Bourke",
-      3,
-      [
-       "Dooney and Bourke"
-      ]
-     ],
-     [
-      "Mulberry",
-      3
-     ],
-     [
-      "Steve Madden",
-      3
-     ],
-     [
-      "Aldo",
-      3
-     ],
-     [
-      "Jimmy Choo",
-      3
-     ],
-     [
-      "Alexander McQueen",
-      3,
-      [
-       "McQueen"
-      ]
-     ],
-     [
-      "Goyard",
-      3
-     ],
-     [
-      "Kendra Scott",
-      3
-     ],
-     [
-      "Alex and Ani",
-      3,
-      [
-       "Alex & Ani"
-      ]
-     ],
-     [
-      "Kay Jewelers",
-      3,
-      [
-       "Kay"
-      ]
-     ],
-     [
-      "Boucheron",
-      3
-     ],
-     [
-      "Mikimoto",
-      3
-     ],
-     [
-      "David Yurman",
-      3
-     ],
-     [
-      "Vivienne Westwood",
-      3
-     ],
-     [
-      "Jacquemus",
-      3
-     ],
-     [
-      "Mejuri",
-      3
-     ],
-     [
-      "Claire's",
-      3,
-      [
-       "Claires"
-      ]
-     ],
-     [
-      "Bijou Brigitte",
-      3
-     ],
-     [
-      "Hugo Boss",
-      3,
-      [
-       "Boss"
-      ]
-     ],
-     [
-      "Armani",
-      3,
-      [
-       "Giorgio Armani",
-       "Emporio Armani"
-      ]
-     ],
-     [
-      "Joop!",
-      3,
-      [
-       "Joop"
-      ]
-     ],
-     [
-      "Bree",
-      3
-     ],
-     [
-      "Karl Lagerfeld",
-      3,
-      [
-       "Lagerfeld"
-      ]
-     ],
-     [
-      "Stella McCartney",
-      3
-     ],
-     [
-      "Piaget",
-      4
-     ],
-     [
-      "Chaumet",
-      4
-     ],
-     [
-      "Buccellati",
-      4
-     ],
-     [
-      "Pomellato",
-      4
-     ],
-     [
-      "Damiani",
-      4
-     ],
-     [
-      "Niessing",
-      4
-     ],
-     [
-      "Wellendorff",
-      4
-     ],
-     [
-      "Georg Jensen",
-      4
-     ],
-     [
-      "Monica Vinader",
-      4
-     ],
-     [
-      "Missoma",
-      4
-     ],
-     [
-      "Brahmin",
-      4
-     ],
-     [
-      "Rebecca Minkoff",
-      4
-     ],
-     [
-      "Polène",
-      4,
-      [
-       "Polene"
-      ]
-     ],
-     [
-      "Mansur Gavriel",
-      4
-     ],
-     [
-      "Moynat",
-      4
-     ],
-     [
-      "Delvaux",
-      4
-     ],
-     [
-      "Proenza Schouler",
-      4
-     ],
-     [
-      "The Row",
-      4
-     ],
-     [
-      "Off-White",
-      4
-     ],
-     [
-      "Tous",
-      4
-     ],
-     [
-      "Parfois",
-      4
-     ],
-     [
-      "Accessorize",
-      4
-     ],
-     [
-      "Messika",
-      4
-     ],
-     [
-      "Judith Leiber",
-      4
-     ],
-     [
-      "Lulu Guinness",
-      4
-     ],
-     [
-      "Coccinelle",
-      4
-     ],
-     [
-      "Mandarina Duck",
-      4
-     ],
-     [
-      "Kipling",
-      4
-     ],
-     [
-      "Lancel",
-      4
-     ],
-     [
-      "Balmain",
-      4
-     ],
-     [
-      "Moschino",
-      4
-     ],
-     [
-      "Aspinal of London",
-      4,
-      [
-       "Aspinal"
-      ]
-     ],
-     [
-      "Verdura",
-      5
-     ],
-     [
-      "JAR",
-      5
-     ],
-     [
-      "Hemmerle",
-      5
-     ],
-     [
-      "Belperron",
-      5,
-      [
-       "Suzanne Belperron"
-      ]
-     ],
-     [
-      "Seaman Schepps",
-      5
-     ],
-     [
-      "Ole Lynggaard",
-      5,
-      [
-       "Ole Lynggaard Copenhagen"
-      ]
-     ],
-     [
-      "Shaun Leane",
-      5
-     ],
-     [
-      "Anya Hindmarch",
-      5
-     ],
-     [
-      "Mark Cross",
-      5
-     ],
-     [
-      "Valextra",
-      5
-     ],
-     [
-      "Trollbeads",
-      5
-     ],
-     [
-      "Garrard",
-      5
-     ],
-     [
-      "Asprey",
-      5
-     ],
-     [
-      "Fred",
-      5,
-      [
-       "Fred Paris"
-      ]
-     ],
-     [
-      "Marco Bicego",
-      5
-     ]
-    ]
-   },
-   {
-    "en": "Name a TV show based on a book or comic (no manga)",
-    "de": "Nenne eine Serie, die auf einem Buch oder Comic basiert (keine Mangas)",
-    "answers": [
-     [
-      "Game of Thrones",
-      0,
-      [
-       "GoT"
-      ]
-     ],
-     [
-      "The Walking Dead",
-      0,
-      [
-       "TWD",
-       "Walking Dead"
-      ]
-     ],
-     [
-      "Bridgerton",
-      0
-     ],
-     [
-      "Sherlock",
-      0,
-      [
-       "Sherlock Holmes"
-      ]
-     ],
-     [
-      "The Boys",
-      0
-     ],
-     [
-      "Die Schlümpfe",
-      0,
-      [
-       "The Smurfs",
-       "Smurfs"
-      ]
-     ],
-     [
-      "Outlander",
-      0
-     ],
-     [
-      "The Witcher",
-      0,
-      [
-       "Witcher"
-      ]
-     ],
-     [
-      "The Handmaid's Tale",
+      "Hündchen (Puppy)",
       2,
       [
-       "Handmaids Tale",
-       "Der Report der Magd"
+       "Puppy"
       ]
      ],
      [
-      "House of the Dragon",
+      "Kätzchen (Kitten)",
       2,
       [
-       "HotD"
+       "Kitten"
       ]
      ],
      [
-      "Tote Mädchen lügen nicht",
+      "Nashorn",
       2,
       [
-       "13 Reasons Why",
-       "Thirteen Reasons Why"
+       "Rhino"
       ]
      ],
      [
-      "Gossip Girl",
+      "Nilpferd",
+      2,
+      [
+       "Hippo"
+      ]
+     ],
+     [
+      "Waschbär",
+      2,
+      [
+       "Raccoon"
+      ]
+     ],
+     [
+      "Eisbär",
       2
      ],
      [
-      "Pretty Little Liars",
-      2,
-      [
-       "PLL"
-      ]
-     ],
-     [
-      "Vampire Diaries",
-      2,
-      [
-       "The Vampire Diaries"
-      ]
-     ],
-     [
-      "True Blood",
-      2
-     ],
-     [
-      "Dexter",
-      2
-     ],
-     [
-      "Arrow",
-      2
-     ],
-     [
-      "The Flash",
-      2,
-      [
-       "Flash"
-      ]
-     ],
-     [
-      "Riverdale",
-      2
-     ],
-     [
-      "Smallville",
-      2
-     ],
-     [
-      "Daredevil",
-      2
-     ],
-     [
-      "Jessica Jones",
-      2
-     ],
-     [
-      "Reacher",
-      2,
-      [
-       "Jack Reacher"
-      ]
-     ],
-     [
-      "Das Damengambit",
-      2,
-      [
-       "The Queen's Gambit",
-       "Queens Gambit"
-      ]
-     ],
-     [
-      "Big Little Lies",
-      2
-     ],
-     [
-      "Orange Is the New Black",
-      2,
-      [
-       "OITNB"
-      ]
-     ],
-     [
-      "Invincible",
-      2
-     ],
-     [
-      "The Umbrella Academy",
-      2,
-      [
-       "Umbrella Academy"
-      ]
-     ],
-     [
-      "Sandman",
-      2,
-      [
-       "The Sandman"
-      ]
-     ],
-     [
-      "Lucifer",
-      2
-     ],
-     [
-      "Wednesday",
-      2
-     ],
-     [
-      "Die Addams Family",
-      2,
-      [
-       "The Addams Family",
-       "Addams Family"
-      ]
-     ],
-     [
-      "Percy Jackson",
-      2,
-      [
-       "Percy Jackson and the Olympians",
-       "Percy Jackson – Die Serie"
-      ]
-     ],
-     [
-      "Die Ringe der Macht",
-      2,
-      [
-       "The Rings of Power",
-       "Rings of Power"
-      ]
-     ],
-     [
-      "Batman",
-      2,
-      [
-       "Batman (1966)"
-      ]
-     ],
-     [
-      "WandaVision",
-      2
-     ],
-     [
-      "Loki",
-      2
-     ],
-     [
-      "Heartstopper",
-      2
-     ],
-     [
-      "Shadowhunters",
-      2,
-      [
-       "Shadowhunters – Chroniken der Unterwelt"
-      ]
-     ],
-     [
-      "House of Cards",
-      2
-     ],
-     [
-      "Sex and the City",
-      2,
-      [
-       "SATC"
-      ]
-     ],
-     [
-      "Pippi Langstrumpf",
-      2,
-      [
-       "Pippi Longstocking"
-      ]
-     ],
-     [
-      "Unsere kleine Farm",
-      2,
-      [
-       "Little House on the Prairie"
-      ]
-     ],
-     [
-      "The 100",
-      2
-     ],
-     [
-      "Der Sommer, als ich schön wurde",
-      2,
-      [
-       "The Summer I Turned Pretty",
-       "TSITP"
-      ]
-     ],
-     [
-      "You – Du wirst mich lieben",
-      2,
-      [
-       "You"
-      ]
-     ],
-     [
-      "Das Rad der Zeit",
-      2,
-      [
-       "The Wheel of Time",
-       "Wheel of Time"
-      ]
-     ],
-     [
-      "Watchmen",
-      2
-     ],
-     [
-      "Michel aus Lönneberga",
-      2,
-      [
-       "Emil of Lönneberga",
-       "Michel"
-      ]
-     ],
-     [
-      "The Expanse",
+      "Falke",
       3,
       [
-       "Expanse"
+       "Falcon"
       ]
      ],
      [
-      "Shōgun",
-      3,
-      [
-       "Shogun"
-      ]
-     ],
-     [
-      "Good Omens",
+      "Bison",
       3
      ],
      [
-      "American Gods",
+      "Wombat",
       3
      ],
      [
-      "His Dark Materials",
+      "Lemur",
       3
      ],
      [
-      "Eine Reihe betrüblicher Ereignisse",
+      "Pudel",
       3,
       [
-       "A Series of Unfortunate Events",
-       "Series of Unfortunate Events"
+       "Poodle"
       ]
      ],
      [
-      "Slow Horses",
+      "Puma",
+      3,
+      [
+       "Cougar"
+      ]
+     ],
+     [
+      "Panther",
       3
      ],
      [
-      "Silo",
+      "Geier",
+      3,
+      [
+       "Vulture"
+      ]
+     ],
+     [
+      "Kuckuck",
+      3,
+      [
+       "Cuckoo"
+      ]
+     ],
+     [
+      "Dachs (Badger)",
+      3,
+      [
+       "Badger"
+      ]
+     ],
+     [
+      "Wiesel",
+      3,
+      [
+       "Weasel"
+      ]
+     ],
+     [
+      "Frettchen",
+      3,
+      [
+       "Ferret"
+      ]
+     ],
+     [
+      "Lama",
+      3,
+      [
+       "Llama"
+      ]
+     ],
+     [
+      "Python",
       3
      ],
      [
-      "Foundation",
+      "Kobra",
       3,
       [
-       "Foundation (Serie)"
+       "Cobra"
       ]
      ],
      [
-      "Bosch",
+      "Gecko",
       3
      ],
      [
-      "The Punisher",
+      "Qualle",
       3,
       [
-       "Punisher"
+       "Jellyfish"
       ]
      ],
      [
-      "Gotham",
+      "Seestern",
+      3,
+      [
+       "Starfish"
+      ]
+     ],
+     [
+      "Muschel",
+      3,
+      [
+       "Mussel"
+      ]
+     ],
+     [
+      "Auster",
+      3,
+      [
+       "Oyster"
+      ]
+     ],
+     [
+      "Schnecke",
       3
      ],
      [
-      "Supergirl",
+      "Wespe",
       3
      ],
      [
-      "Preacher",
+      "Hornisse (Hornet)",
+      3,
+      [
+       "Hornet"
+      ]
+     ],
+     [
+      "Käfer",
+      3,
+      [
+       "Beetle"
+      ]
+     ],
+     [
+      "Motte",
       3
      ],
      [
-      "Sweet Tooth",
+      "Mücke",
       3
      ],
      [
-      "Locke & Key",
+      "Grille",
       3,
       [
-       "Locke and Key"
+       "Cricket"
       ]
      ],
      [
-      "Chilling Adventures of Sabrina",
+      "Schwalbe",
       3,
       [
-       "Sabrina",
-       "Sabrina – Total verhext"
+       "Swallow"
       ]
      ],
      [
-      "Moon Knight",
+      "Amsel",
+      3,
+      [
+       "Blackbird"
+      ]
+     ],
+     [
+      "Meise",
       3
      ],
      [
-      "Der unglaubliche Hulk",
-      3,
-      [
-       "The Incredible Hulk",
-       "Hulk"
-      ]
-     ],
-     [
-      "Mindhunter",
+      "Kröte",
       3
      ],
      [
-      "Bones",
-      3,
-      [
-       "Bones – Die Knochenjägerin"
-      ]
-     ],
-     [
-      "Inspector Barnaby",
-      3,
-      [
-       "Midsomer Murders"
-      ]
-     ],
-     [
-      "Poirot",
-      3,
-      [
-       "Agatha Christie's Poirot",
-       "Hercule Poirot"
-      ]
-     ],
-     [
-      "Das Boot",
+      "Forelle",
       3
      ],
      [
-      "Babylon Berlin",
+      "Karpfen",
       3
      ],
      [
-      "Band of Brothers",
+      "Hering",
       3,
       [
-       "Band of Brothers – Wir waren wie Brüder"
+       "Herring"
       ]
      ],
      [
-      "Sharp Objects",
+      "Walross",
+      3,
+      [
+       "Walrus"
+      ]
+     ],
+     [
+      "Krähe",
       3
      ],
      [
-      "The Haunting of Hill House",
+      "Lachs (Salmon)",
       3,
       [
-       "Spuk in Hill House",
-       "Haunting of Hill House"
+       "Salmon"
       ]
      ],
      [
-      "11.22.63",
+      "Strauß (Ostrich)",
       3,
       [
-       "11/22/63",
-       "Der Anschlag"
+       "Ostrich"
       ]
      ],
      [
-      "The Man in the High Castle",
+      "Pfau (Peacock)",
       3,
       [
-       "Man in the High Castle"
+       "Peacock"
       ]
      ],
      [
-      "Killing Eve",
+      "Bulldogge (Bulldog)",
+      3,
+      [
+       "Bulldog"
+      ]
+     ],
+     [
+      "Beagle",
       3
      ],
      [
-      "Call the Midwife",
-      3
-     ],
-     [
-      "M*A*S*H",
+      "Spatz (Sparrow)",
       3,
       [
-       "MASH"
+       "Sparrow"
       ]
      ],
      [
-      "Peanuts",
+      "Thunfisch",
       3,
-      [
-       "Die Peanuts",
-       "Charlie Brown",
-       "The Charlie Brown Show"
-      ]
-     ],
-     [
-      "Teen Titans",
-      3,
-      [
-       "Teen Titans Go!"
-      ]
-     ],
-     [
-      "X-Men",
-      3,
-      [
-       "X-Men: The Animated Series",
-       "X-Men '97"
-      ]
-     ],
-     [
-      "Spider-Man",
-      3,
-      [
-       "Spider-Man (Zeichentrickserie)",
-       "Spider-Man: The Animated Series"
-      ]
-     ],
-     [
-      "Tim und Struppi",
-      3,
-      [
-       "The Adventures of Tintin",
-       "Tintin"
-      ]
-     ],
-     [
-      "Father Brown",
-      3,
-      [
-       "Pater Brown"
-      ]
-     ],
-     [
-      "The Penguin",
-      3,
-      [
-       "Penguin",
-       "Der Pinguin"
-      ]
-     ],
-     [
-      "One Day",
-      3,
-      [
-       "Zwei an einem Tag"
-      ]
-     ],
-     [
-      "Maxton Hall",
-      3,
-      [
-       "Maxton Hall – Die Welt zwischen uns"
-      ]
-     ],
-     [
-      "3 Body Problem",
-      3,
-      [
-       "Three-Body Problem",
-       "Die drei Sonnen"
-      ]
-     ],
-     [
-      "The Last Kingdom",
-      3,
-      [
-       "Last Kingdom"
-      ]
-     ],
-     [
-      "Wolf Hall",
-      4,
-      [
-       "Wölfe"
-      ]
-     ],
-     [
-      "I, Claudius",
-      4,
-      [
-       "I Claudius",
-       "Ich, Claudius, Kaiser und Gott"
-      ]
-     ],
-     [
-      "The Night Manager",
-      4,
-      [
-       "Night Manager"
-      ]
-     ],
-     [
-      "Dame, König, As, Spion",
-      4,
-      [
-       "Tinker Tailor Soldier Spy"
-      ]
-     ],
-     [
-      "Station Eleven",
-      4
-     ],
-     [
-      "Roots",
-      4
-     ],
-     [
-      "Die Dornenvögel",
-      4,
-      [
-       "The Thorn Birds",
-       "Thorn Birds"
-      ]
-     ],
-     [
-      "Der Doktor und das liebe Vieh",
-      4,
-      [
-       "All Creatures Great and Small"
-      ]
-     ],
-     [
-      "Justified",
-      4
-     ],
-     [
-      "Resident Alien",
-      4
-     ],
-     [
-      "Snowpiercer",
-      4
-     ],
-     [
-      "The Tick",
-      4,
-      [
-       "Tick"
-      ]
-     ],
-     [
-      "Interview with the Vampire",
-      4,
-      [
-       "Interview mit einem Vampir"
-      ]
-     ],
-     [
-      "Tales from the Crypt",
-      4,
-      [
-       "Geschichten aus der Gruft"
-      ]
-     ],
-     [
-      "iZombie",
-      4
-     ],
-     [
-      "The Pillars of the Earth",
-      4,
-      [
-       "Die Säulen der Erde"
-      ]
-     ],
-     [
-      "Berlin Alexanderplatz",
-      5
-     ],
-     [
-      "Jonathan Strange & Mr Norrell",
-      5,
-      [
-       "Jonathan Strange and Mr Norrell"
-      ]
-     ],
-     [
-      "The Middleman",
-      5
-     ],
-     [
-      "Brideshead Revisited",
-      5,
-      [
-       "Wiedersehen mit Brideshead"
-      ]
-     ],
-     [
-      "The Jewel in the Crown",
-      5,
-      [
-       "Das Juwel der Krone"
-      ]
-     ],
-     [
-      "Ein Mann will nach oben",
-      5
-     ],
-     [
-      "Lonesome Dove",
-      5,
-      [
-       "Weg in die Wildnis"
-      ]
-     ],
-     [
-      "Tales of the City",
-      5,
-      [
-       "Stadtgeschichten"
-      ]
-     ],
-     [
-      "The Baby-Sitters Club",
-      5,
-      [
-       "Babysitters Club",
-       "Baby-Sitters Club"
-      ]
-     ],
-     [
-      "The End of the F***ing World",
-      5,
-      [
-       "The End of the Fucking World",
-       "TEOTFW"
-      ]
-     ],
-     [
-      "Die Buddenbrooks",
-      5,
-      [
-       "Buddenbrooks"
-      ]
-     ]
-    ]
-   },
-   {
-    "en": "Name a fruit with a four- or five-letter name",
-    "de": "Nenne eine Frucht, deren englischer oder deutscher Name vier oder fünf Buchstaben hat",
-    "answers": [
-     [
-      "Apfel",
-      0,
-      [
-       "Apple"
-      ]
-     ],
-     [
-      "Mango",
-      0
-     ],
-     [
-      "Birne",
-      0,
-      [
-       "Pear"
-      ]
-     ],
-     [
-      "Kiwi",
-      0
-     ],
-     [
-      "Pfirsich (Peach)",
-      0,
-      [
-       "Peach"
-      ]
-     ],
-     [
-      "Pflaume (Plum)",
-      0,
-      [
-       "Plum"
-      ]
-     ],
-     [
-      "Zitrone (Lemon)",
-      0,
-      [
-       "Lemon"
-      ]
-     ],
-     [
-      "Traube (Grape)",
-      0,
-      [
-       "Grape",
-       "Weintraube"
-      ]
-     ],
-     [
-      "Limette (Lime)",
-      2,
-      [
-       "Lime"
-      ]
-     ],
-     [
-      "Melone (Melon)",
-      2,
-      [
-       "Melon"
-      ]
-     ],
-     [
-      "Olive",
-      2
-     ],
-     [
-      "Guave",
-      2,
-      [
-       "Guava"
-      ]
-     ],
-     [
-      "Feige",
-      2,
-      [
-       "Fig"
-      ]
-     ],
-     [
-      "Dattel (Date)",
-      2,
-      [
-       "Date"
-      ]
-     ],
-     [
-      "Beere",
-      2,
-      [
-       "Berry"
-      ]
-     ],
-     [
-      "Açaí",
-      3,
-      [
-       "Acai",
-       "Acai-Beere"
-      ]
-     ],
-     [
-      "Goji",
-      3,
-      [
-       "Goji-Beere",
-       "Goji berry"
-      ]
-     ],
-     [
-      "Yuzu",
-      3
-     ],
-     [
-      "Kaki",
-      3,
-      [
-       "Persimmon"
-      ]
-     ],
-     [
-      "Nashi",
-      3,
-      [
-       "Nashi-Birne",
-       "Asian pear"
-      ]
-     ],
-     [
-      "Backpflaume (Prune)",
-      3,
-      [
-       "Prune"
-      ]
-     ],
-     [
-      "Kakao",
-      3,
-      [
-       "Cacao",
-       "Cocoa",
-       "Kakaofrucht"
-      ]
-     ],
-     [
-      "Ugli",
-      3,
-      [
-       "Ugli-Frucht",
-       "Ugli fruit"
-      ]
-     ],
-     [
-      "Chili",
-      3,
-      [
-       "Chilli"
-      ]
-     ],
-     [
-      "Kürbis (Gourd)",
-      3,
-      [
-       "Gourd"
-      ]
-     ],
-     [
-      "Schlehe (Sloe)",
-      4,
-      [
-       "Sloe"
-      ]
-     ],
-     [
-      "Ackee",
-      4,
-      [
-       "Akee",
-       "Akipflaume"
-      ]
-     ],
-     [
-      "Salak",
-      4,
-      [
-       "Schlangenfrucht",
-       "Snake fruit"
-      ]
-     ],
-     [
-      "Noni",
-      4,
-      [
-       "Noni-Frucht"
-      ]
-     ],
-     [
-      "Papau",
-      4,
-      [
-       "Papaw",
-       "Indianerbanane"
-      ]
-     ],
-     [
-      "Johannisbrot (Carob)",
-      4,
-      [
-       "Carob"
-      ]
-     ],
-     [
-      "Lulo",
-      4,
-      [
-       "Naranjilla"
-      ]
-     ],
-     [
-      "Mamey",
-      4,
-      [
-       "Mamey-Sapote",
-       "Mammee"
-      ]
-     ],
-     [
-      "Pluot",
-      4
-     ],
-     [
-      "Amla",
-      4,
-      [
-       "Indische Stachelbeere",
-       "Indian gooseberry"
-      ]
-     ],
-     [
-      "Jamun",
-      4,
-      [
-       "Jambolan",
-       "Java-Pflaume"
-      ]
-     ],
-     [
-      "Reneklode (Gage)",
-      4,
-      [
-       "Gage",
-       "Greengage"
-      ]
-     ],
-     [
-      "Camu",
-      4,
-      [
-       "Camu-Camu"
-      ]
-     ],
-     [
-      "Vogelbeere (Rowan)",
-      4,
-      [
-       "Rowan"
-      ]
-     ],
-     [
-      "Okra",
-      4
-     ],
-     [
-      "Cocos-Pflaume (Icaco)",
-      4,
-      [
-       "Icaco",
-       "Icaco-Pflaume"
-      ]
-     ],
-     [
-      "Kaktusfeige (Tuna)",
-      4,
       [
        "Tuna"
       ]
      ],
      [
-      "Andenbrombeere (Mora)",
-      4,
+      "Seepferdchen (Seahorse)",
+      3,
       [
-       "Mora"
+       "Seahorse",
+       "Seepferd"
       ]
      ],
      [
-      "Honigbeere (Genip)",
-      4,
-      [
-       "Genip",
-       "Mamoncillo"
-      ]
-     ],
-     [
-      "Cajá",
-      4,
-      [
-       "Caja",
-       "Gelbe Mombinpflaume"
-      ]
-     ],
-     [
-      "Umbu",
-      4,
-      [
-       "Imbu",
-       "Umbu-Frucht"
-      ]
-     ],
-     [
-      "Akebi",
-      4,
-      [
-       "Akebie"
-      ]
-     ],
-     [
-      "Nance",
-      4,
-      [
-       "Nanche"
-      ]
-     ],
-     [
-      "Arganfrucht (Argan)",
-      4,
-      [
-       "Argan"
-      ]
-     ],
-     [
-      "Anone",
-      4,
-      [
-       "Anona",
-       "Annona"
-      ]
-     ],
-     [
-      "Salal",
-      4,
-      [
-       "Salalbeere",
-       "Shallon"
-      ]
-     ],
-     [
-      "Chico",
-      4,
-      [
-       "Chiku",
-       "Sapodilla",
-       "Breiapfel"
-      ]
-     ],
-     [
-      "Buni",
-      4,
-      [
-       "Bignay"
-      ]
-     ],
-     [
-      "Wampi",
-      4,
-      [
-       "Wampee"
-      ]
-     ],
-     [
-      "Kokum",
+      "Tapir",
       4
      ],
      [
-      "Abiu",
+      "Dingo",
       4
      ],
      [
-      "Pequi",
+      "Kudu",
       4
      ],
      [
-      "Maqui",
+      "Gibbon",
+      4
+     ],
+     [
+      "Serval",
+      4
+     ],
+     [
+      "Marder",
       4,
       [
-       "Maqui-Beere",
-       "Maquibeere"
+       "Marten"
       ]
      ],
      [
-      "Lucma",
+      "Iltis",
       4,
       [
-       "Lucuma"
+       "Polecat"
       ]
      ],
      [
-      "Navel",
+      "Schakal",
       4,
       [
-       "Navelorange",
-       "Navel orange"
+       "Jackal"
       ]
      ],
      [
-      "Goumi",
+      "Nandu",
+      4
+     ],
+     [
+      "Kaiman",
       4,
       [
-       "Gumi",
-       "Reichblütige Ölweide"
+       "Caiman"
       ]
      ],
      [
-      "Bael",
-      5,
+      "Bongo",
+      4,
       [
-       "Belbaum",
-       "Bengalische Quitte"
+       "Bongo (Antilope)"
       ]
      ],
      [
-      "Duku",
-      5,
+      "Papageientaucher (Puffin)",
+      4,
       [
-       "Langsat"
+       "Puffin"
       ]
      ],
      [
-      "Araza",
-      5,
+      "Tukan",
+      4,
       [
-       "Arazá"
+       "Toucan"
       ]
      ],
      [
-      "Ilama",
+      "Narwal",
+      4,
+      [
+       "Narwhal"
+      ]
+     ],
+     [
+      "Murmeltier (Marmot)",
+      4,
+      [
+       "Marmot"
+      ]
+     ],
+     [
+      "Luchs (Bobcat)",
+      4,
+      [
+       "Bobcat"
+      ]
+     ],
+     [
+      "Sittich",
+      4
+     ],
+     [
+      "Elster",
+      4,
+      [
+       "Magpie"
+      ]
+     ],
+     [
+      "Krake",
+      4
+     ],
+     [
+      "Numbat",
       5
      ],
      [
-      "Kepel",
-      5,
-      [
-       "Kepel-Apfel"
-      ]
-     ],
-     [
-      "Nara",
-      5,
-      [
-       "Naras",
-       "Nara-Melone"
-      ]
-     ],
-     [
-      "Safou",
-      5,
-      [
-       "Safou-Pflaume",
-       "Afrikanische Pflaume"
-      ]
-     ],
-     [
-      "Dabai",
-      5,
-      [
-       "Dabai-Olive"
-      ]
-     ],
-     [
-      "Imbe",
-      5,
-      [
-       "Afrikanische Mangostane"
-      ]
-     ],
-     [
-      "Speierling (Sorb)",
-      5,
-      [
-       "Sorb",
-       "Sorb apple"
-      ]
-     ],
-     [
-      "Cubiu",
-      5,
-      [
-       "Cocona"
-      ]
-     ],
-     [
-      "Rukam",
+      "Dugong",
       5
      ],
      [
-      "Jambu",
-      5,
-      [
-       "Wasserapfel",
-       "Java-Apfel"
-      ]
-     ],
-     [
-      "Tarap",
-      5,
-      [
-       "Marang"
-      ]
-     ],
-     [
-      "Uvaia",
+      "Quokka",
       5
      ],
      [
-      "Ugni",
+      "Takin",
+      5
+     ],
+     [
+      "Indri",
+      5
+     ],
+     [
+      "Aye-Aye",
       5,
       [
-       "Chilenische Guave",
-       "Chilean guava"
+       "Aye aye"
       ]
      ],
      [
-      "Areca",
+      "Gerbil",
       5,
       [
-       "Arekafrucht",
-       "Areca nut"
+       "Rennmaus"
       ]
      ],
      [
-      "Inga",
+      "Pudu",
+      5
+     ],
+     [
+      "Quetzal",
+      5
+     ],
+     [
+      "Termite",
+      3
+     ],
+     [
+      "Fossa",
       5,
       [
-       "Eiscremebohne",
-       "Ice-cream bean"
+       "Frettkatze"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone",
+    "de": "Nenne einen Film mit Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie oder Emma Stone",
+    "answers": [
+     [
+      "Titanic",
+      0
+     ],
+     [
+      "Forrest Gump",
+      0
+     ],
+     [
+      "Inception",
+      0
+     ],
+     [
+      "Fight Club",
+      0
+     ],
+     [
+      "Der Teufel trägt Prada",
+      0,
+      [
+       "The Devil Wears Prada"
+      ]
+     ],
+     [
+      "La La Land",
+      0
+     ],
+     [
+      "Toy Story",
+      0,
+      [
+       "Toy Story 2",
+       "Toy Story 3",
+       "Toy Story 4",
+       "Toy Story 5"
+      ]
+     ],
+     [
+      "The Wolf of Wall Street",
+      0,
+      [
+       "Wolf of Wall Street"
+      ]
+     ],
+     [
+      "Cast Away – Verschollen",
+      0,
+      [
+       "Cast Away",
+       "Castaway"
+      ]
+     ],
+     [
+      "Catch Me If You Can",
+      2
+     ],
+     [
+      "Maleficent",
+      2,
+      [
+       "Maleficent – Die dunkle Fee"
+      ]
+     ],
+     [
+      "Plötzlich Prinzessin",
+      2,
+      [
+       "The Princess Diaries",
+       "Princess Diaries",
+       "Plötzlich Prinzessin 2",
+       "The Princess Diaries 2"
+      ]
+     ],
+     [
+      "Lara Croft: Tomb Raider",
+      2,
+      [
+       "Tomb Raider",
+       "Tomb Raider 2"
+      ]
+     ],
+     [
+      "The Revenant",
+      2,
+      [
+       "Der Rückkehrer"
+      ]
+     ],
+     [
+      "Shutter Island",
+      2
+     ],
+     [
+      "Der große Gatsby",
+      2,
+      [
+       "The Great Gatsby",
+       "Great Gatsby"
+      ]
+     ],
+     [
+      "Django Unchained",
+      2,
+      [
+       "Django"
+      ]
+     ],
+     [
+      "The Departed",
+      2,
+      [
+       "Departed – Unter Feinden",
+       "Departed"
+      ]
+     ],
+     [
+      "Once Upon a Time in Hollywood",
+      2
+     ],
+     [
+      "William Shakespeares Romeo + Julia",
+      2,
+      [
+       "Romeo + Juliet",
+       "Romeo and Juliet",
+       "Romeo und Julia"
+      ]
+     ],
+     [
+      "Don't Look Up",
+      2
+     ],
+     [
+      "One Battle After Another",
+      2
+     ],
+     [
+      "Killers of the Flower Moon",
+      2
+     ],
+     [
+      "Sieben (Se7en)",
+      2,
+      [
+       "Se7en",
+       "Seven"
+      ]
+     ],
+     [
+      "Ocean's Eleven",
+      2,
+      [
+       "Oceans 11"
+      ]
+     ],
+     [
+      "Mr. & Mrs. Smith",
+      2,
+      [
+       "Mr and Mrs Smith"
+      ]
+     ],
+     [
+      "Troja",
+      2,
+      [
+       "Troy"
+      ]
+     ],
+     [
+      "F1",
+      2,
+      [
+       "F1 – Der Film",
+       "F1 The Movie"
+      ]
+     ],
+     [
+      "World War Z",
+      2
+     ],
+     [
+      "Inglourious Basterds",
+      2,
+      [
+       "Inglorious Bastards"
+      ]
+     ],
+     [
+      "Der seltsame Fall des Benjamin Button",
+      2,
+      [
+       "The Curious Case of Benjamin Button",
+       "Benjamin Button"
+      ]
+     ],
+     [
+      "Der Soldat James Ryan",
+      2,
+      [
+       "Saving Private Ryan"
+      ]
+     ],
+     [
+      "Apollo 13",
+      2
+     ],
+     [
+      "The Green Mile",
+      2,
+      [
+       "Green Mile"
+      ]
+     ],
+     [
+      "The Da Vinci Code – Sakrileg",
+      2,
+      [
+       "The Da Vinci Code",
+       "Da Vinci Code",
+       "Sakrileg"
+      ]
+     ],
+     [
+      "Big",
+      2
+     ],
+     [
+      "Der Polarexpress",
+      2,
+      [
+       "The Polar Express",
+       "Polar Express"
+      ]
+     ],
+     [
+      "Interstellar",
+      2
+     ],
+     [
+      "Les Misérables",
+      2
+     ],
+     [
+      "The Dark Knight Rises",
+      2,
+      [
+       "Dark Knight Rises"
+      ]
+     ],
+     [
+      "Kung Fu Panda",
+      2,
+      [
+       "Kung Fu Panda 2",
+       "Kung Fu Panda 3"
+      ]
+     ],
+     [
+      "Einfach zu haben",
+      2,
+      [
+       "Easy A"
+      ]
+     ],
+     [
+      "The Help",
+      2
+     ],
+     [
+      "Poor Things",
+      2
+     ],
+     [
+      "Cruella",
+      2
+     ],
+     [
+      "Superbad",
+      2
+     ],
+     [
+      "Zombieland",
+      2,
+      [
+       "Zombieland 2",
+       "Zombieland: Double Tap"
+      ]
+     ],
+     [
+      "The Amazing Spider-Man",
+      2,
+      [
+       "Amazing Spider-Man"
+      ]
+     ],
+     [
+      "Crazy, Stupid, Love",
+      2,
+      [
+       "Crazy Stupid Love"
+      ]
+     ],
+     [
+      "Der Teufel trägt Prada 2",
+      2,
+      [
+       "The Devil Wears Prada 2"
+      ]
+     ],
+     [
+      "Blood Diamond",
+      3
+     ],
+     [
+      "Aviator",
+      3,
+      [
+       "The Aviator"
+      ]
+     ],
+     [
+      "Gangs of New York",
+      3
+     ],
+     [
+      "Gilbert Grape – Irgendwo in Iowa",
+      3,
+      [
+       "What's Eating Gilbert Grape",
+       "Gilbert Grape"
+      ]
+     ],
+     [
+      "The Beach",
+      3
+     ],
+     [
+      "Zeiten des Aufruhrs",
+      3,
+      [
+       "Revolutionary Road"
+      ]
+     ],
+     [
+      "Ocean's Twelve / Thirteen",
+      3,
+      [
+       "Ocean's Twelve",
+       "Oceans 12",
+       "Ocean's Thirteen",
+       "Oceans 13"
+      ]
+     ],
+     [
+      "Ocean's 8",
+      3,
+      [
+       "Ocean's Eight"
+      ]
+     ],
+     [
+      "Moneyball",
+      3,
+      [
+       "Die Kunst zu gewinnen"
+      ]
+     ],
+     [
+      "Herz aus Stahl",
+      3,
+      [
+       "Fury"
+      ]
+     ],
+     [
+      "Bullet Train",
+      3
+     ],
+     [
+      "Interview mit einem Vampir",
+      3,
+      [
+       "Interview with the Vampire"
+      ]
+     ],
+     [
+      "Rendezvous mit Joe Black",
+      3,
+      [
+       "Meet Joe Black"
+      ]
+     ],
+     [
+      "Snatch",
+      3,
+      [
+       "Schweine und Diamanten"
+      ]
+     ],
+     [
+      "12 Monkeys",
+      3,
+      [
+       "Twelve Monkeys"
+      ]
+     ],
+     [
+      "Ad Astra",
+      3
+     ],
+     [
+      "Babylon",
+      3,
+      [
+       "Rausch der Ekstase"
+      ]
+     ],
+     [
+      "Thelma & Louise",
+      3
+     ],
+     [
+      "The Big Short",
+      3,
+      [
+       "Big Short"
+      ]
+     ],
+     [
+      "Megamind",
+      3
+     ],
+     [
+      "Sieben Jahre in Tibet",
+      3,
+      [
+       "Seven Years in Tibet"
+      ]
+     ],
+     [
+      "Terminal",
+      3,
+      [
+       "The Terminal"
+      ]
+     ],
+     [
+      "Philadelphia",
+      3
+     ],
+     [
+      "Schlaflos in Seattle",
+      3,
+      [
+       "Sleepless in Seattle"
+      ]
+     ],
+     [
+      "E-Mail für Dich",
+      3,
+      [
+       "You've Got Mail"
+      ]
+     ],
+     [
+      "Sully",
+      3
+     ],
+     [
+      "Captain Phillips",
+      3
+     ],
+     [
+      "Bridge of Spies",
+      3
+     ],
+     [
+      "Illuminati",
+      3,
+      [
+       "Angels & Demons"
+      ]
+     ],
+     [
+      "Eine Klasse für sich",
+      3,
+      [
+       "A League of Their Own"
+      ]
+     ],
+     [
+      "Elvis",
+      3
+     ],
+     [
+      "Ein Mann namens Otto",
+      3,
+      [
+       "A Man Called Otto"
+      ]
+     ],
+     [
+      "Man lernt nie aus",
+      3,
+      [
+       "The Intern"
+      ]
+     ],
+     [
+      "Alice im Wunderland",
+      3,
+      [
+       "Alice in Wonderland"
+      ]
+     ],
+     [
+      "Brokeback Mountain",
+      3
+     ],
+     [
+      "Love and Other Drugs",
+      3,
+      [
+       "Love & Other Drugs"
+      ]
+     ],
+     [
+      "Rio",
+      3,
+      [
+       "Rio 2"
+      ]
+     ],
+     [
+      "Als du mich sahst",
+      3,
+      [
+       "The Idea of You"
+      ]
+     ],
+     [
+      "Salt",
+      3
+     ],
+     [
+      "Wanted",
+      3
+     ],
+     [
+      "Durchgeknallt",
+      3,
+      [
+       "Girl, Interrupted"
+      ]
+     ],
+     [
+      "Eternals",
+      3
+     ],
+     [
+      "The Tourist",
+      3
+     ],
+     [
+      "The Favourite",
+      3,
+      [
+       "The Favorite"
+      ]
+     ],
+     [
+      "Birdman",
+      3
+     ],
+     [
+      "Bugonia",
+      3
+     ],
+     [
+      "Die Croods",
+      3,
+      [
+       "The Croods",
+       "Croods"
+      ]
+     ],
+     [
+      "Die Odyssee",
+      3,
+      [
+       "The Odyssey"
+      ]
+     ],
+     [
+      "Der Mann in der eisernen Maske",
+      4,
+      [
+       "The Man in the Iron Mask"
+      ]
+     ],
+     [
+      "Jim Carroll – In den Straßen von New York",
+      4,
+      [
+       "The Basketball Diaries",
+       "Basketball Diaries"
+      ]
+     ],
+     [
+      "Schneller als der Tod",
+      4,
+      [
+       "The Quick and the Dead"
+      ]
+     ],
+     [
+      "Legenden der Leidenschaft",
+      4,
+      [
+       "Legends of the Fall"
+      ]
+     ],
+     [
+      "Babel",
+      4
+     ],
+     [
+      "Burn After Reading",
+      4
+     ],
+     [
+      "The Tree of Life",
+      4,
+      [
+       "Tree of Life"
+      ]
+     ],
+     [
+      "Aus der Mitte entspringt ein Fluss",
+      4,
+      [
+       "A River Runs Through It"
+      ]
+     ],
+     [
+      "Splash",
+      4,
+      [
+       "Jungfrau am Haken"
+      ]
+     ],
+     [
+      "Scott & Huutsch",
+      4,
+      [
+       "Turner & Hooch"
+      ]
+     ],
+     [
+      "Road to Perdition",
+      4
+     ],
+     [
+      "Cloud Atlas",
+      4
+     ],
+     [
+      "Saving Mr. Banks",
+      4
+     ],
+     [
+      "Geliebte Jane",
+      4,
+      [
+       "Becoming Jane"
+      ]
+     ],
+     [
+      "Der fremde Sohn",
+      4,
+      [
+       "Changeling"
+      ]
+     ],
+     [
+      "Nur noch 60 Sekunden",
+      4,
+      [
+       "Gone in 60 Seconds"
+      ]
+     ],
+     [
+      "Der Knochenjäger",
+      4,
+      [
+       "The Bone Collector"
+      ]
+     ],
+     [
+      "Battle of the Sexes",
+      4
+     ],
+     [
+      "Kinds of Kindness",
+      4
+     ],
+     [
+      "Critters 3",
+      5
+     ],
+     [
+      "Colossal",
+      5
+     ],
+     [
+      "Hackers",
+      5,
+      [
+       "Hackers – Im Netz des FBI"
       ]
      ]
     ]
@@ -4763,745 +4864,625 @@
  "fermi": {
   "questions": [
    {
-    "q": "Der Wüstenplanet Arrakis aus „Dune“ besteht komplett aus Wüste. Wie viele Saharas bräuchte man, um den Mond zu bedecken?",
-    "unit": "Saharas",
-    "answer": 4,
-    "lead": "Ohne Anhaltspunkt ist das schwer, aber vielleicht kennst du zwei beliebte Fakten. Erstens: Als flache Scheibe wäre der Mond ungefähr so groß wie die USA. Er ist aber eine Kugel, und deren Oberfläche ist viermal so groß wie die Scheibe. Zweitens: Die Sahara ist ungefähr so groß wie die USA. Zusammen ergibt das rund vier Saharas.",
-    "source": "NASA Moon Fact Sheet; WorldAtlas"
+    "q": "Wie viele Hotdog-Würstchen von Oscar Mayer wiegen zusammen so viel wie eine Oscar-Statuette? (Gemeint sind die klassischen Würstchen der US-Marke, nicht die extragroßen.)",
+    "unit": "Würstchen",
+    "answer": 85,
+    "lead": "Ein einzelnes Würstchen wiegt wohl knapp 50 Gramm. Einen Oscar hast du vermutlich noch nicht gewonnen, aber eine kleine Statue, die man mit einer Hand hochhalten kann, dürfte höchstens um die 5 Kilo wiegen. Das wären 100 Würstchen. Tatsächlich wiegt der Oscar rund 3,86 kg und ein Würstchen etwa 45 g, also sind es rund 85.",
+    "source": "The Academy; Packungsangabe von Oscar Mayer"
    },
    {
-    "q": "Wie viel haben alle Filme des Marvel Cinematic Universe zusammen weltweit an den Kinokassen eingespielt, von „Iron Man“ (2008) bis „Spider-Man: Brand New Day“ (2026)?",
-    "unit": "US-Dollar",
-    "answer": 35200000000,
-    "lead": "„Iron Man“ kam 2008 heraus, das ist 18 Jahre her. Anfangs waren es wenige Filme, um 2019 herum mehrere pro Jahr, also rechne im Schnitt mit 2 pro Jahr: rund 36 Filme. Jetzt fehlt das durchschnittliche Einspielergebnis. Die größten Filme schafften über 2 Milliarden Dollar, kleinere nur ein paar Hundert Millionen. Mit 750 Millionen pro Film landest du bei 27 Milliarden Dollar.",
-    "source": "Wikipedia box office table, 38 films summed"
+    "q": "Wie viele Pizzen mit 30 cm Durchmesser bräuchte man, um den Markusplatz in Venedig zu bedecken? (In geraden Reihen und Spalten, Rand an Rand.)",
+    "unit": "Pizzen",
+    "answer": 140000,
+    "lead": "Der Markusplatz sieht ungefähr so groß aus wie zwei Fußballfelder. Ein Feld ist etwa 100 Meter lang und 70 Meter breit, also rund 7.000 m², zwei davon sind 14.000 m². Eine 30-cm-Pizza belegt ein Quadrat von 30 × 30 cm, also passen etwa 11 auf einen Quadratmeter; die Ecken dazwischen bleiben frei. Das ergibt rund 150.000 Pizzen. Tatsächlich misst der Platz etwa 175 × 72 m, also rund 12.600 m².",
+    "source": "Italia.it, italienische Tourismuszentrale"
    },
    {
-    "q": "Timothée Chalamet spielt in „Marty Supreme“ einen Tischtennis-Zocker. Wie viele Tischtennisbälle wiegen zusammen so viel wie er?",
-    "unit": "Tischtennisbälle",
-    "answer": 25000,
-    "lead": "Chalamet wirkt ziemlich schlank, also schätze ihn auf etwa 68 kg. Ein Tischtennisball wiegt fast nichts, vielleicht 4,5 Gramm. 68.000 Gramm geteilt durch 4,5 ergibt rund 15.000 Bälle. Tatsächlich wiegt ein Ball nur 2,7 Gramm, deshalb sind es noch mehr.",
-    "source": "ITTF Laws; weight estimated from stat sites"
+    "q": "Wie oft kommt das Wort „the“ in der King-James-Bibel vor, der klassischen englischen Bibelübersetzung von 1611?",
+    "unit": "Mal",
+    "answer": 64000,
+    "lead": "Die King-James-Bibel hat wahrscheinlich um die 1.000 Seiten. Die Gesamtzahl der Wörter ist schwer zu schätzen, aber auf jeder Seite stehen vielleicht 50 Zeilen, und „the“ kommt vermutlich in jeder Zeile einmal vor. Das sind 50.000 Zeilen, also rund 50.000-mal „the“. Gezählt sind es etwa 64.000, ungefähr jedes zwölfte Wort.",
+    "source": "KJV-Text (Project Gutenberg), ausgezählt von Fermi.gg"
    }
   ]
  },
  "perceptle": {
-  "variant": "friday",
+  "variant": "normal",
   "items": [
    {
-    "variant": "friday",
-    "n": 84,
+    "variant": "normal",
+    "n": 69,
     "dots": [
      {
-      "x": 282.47163915773854,
-      "y": 360.53277127910405
+      "x": 461.65182582102716,
+      "y": 117.10022171027958
      },
      {
-      "x": 239.4622898218222,
-      "y": 442.84588393056765
+      "x": 641.4741766778752,
+      "y": 89.41434421110898
      },
      {
-      "x": 424.26269731950015,
-      "y": 86.18639696156606
+      "x": 644.3215984664857,
+      "y": 117.35576654784381
      },
      {
-      "x": 538.1789243547246,
-      "y": 173.06932768551633
+      "x": 239.51305525144562,
+      "y": 88.15381021006033
      },
      {
-      "x": 448.11188822612166,
-      "y": 420.01463109627366
+      "x": 445.3682308574207,
+      "y": 331.86134873889387
      },
      {
-      "x": 267.3283908958547,
-      "y": 208.64918056176975
+      "x": 518.6711248918436,
+      "y": 405.4005156387575
      },
      {
-      "x": 509.16195958154276,
-      "y": 385.95576573861763
+      "x": 170.76954146614298,
+      "y": 325.7123914803378
      },
      {
-      "x": 318.2395274587907,
-      "y": 260.4321861662902
+      "x": 568.5177732398733,
+      "y": 383.98154301103204
      },
      {
-      "x": 565.0541067146696,
-      "y": 205.5665944563225
+      "x": 624.0354525134899,
+      "y": 258.9663408906199
      },
      {
-      "x": 682.5466631120071,
-      "y": 236.65680188452825
+      "x": 499.6586336917244,
+      "y": 441.3318116776645
      },
      {
-      "x": 132.13814469520003,
-      "y": 260.0418110820465
+      "x": 410.5673904623836,
+      "y": 365.82704034401104
      },
      {
-      "x": 77.51767178298905,
-      "y": 426.02180388756096
+      "x": 731.6508895833977,
+      "y": 57.01889300486073
      },
      {
-      "x": 69.27727929782122,
-      "y": 75.30304573476315
+      "x": 140.83529093768448,
+      "y": 382.595619650092
      },
      {
-      "x": 580.3282069624402,
-      "y": 369.452767285984
+      "x": 110.57507501915097,
+      "y": 368.9362168428488
      },
      {
-      "x": 313.7134589604102,
-      "y": 319.47702454635873
+      "x": 500.24639430455863,
+      "y": 410.9229390742257
      },
      {
-      "x": 556.7401215946302,
-      "y": 179.68882121145725
+      "x": 447.0886160572991,
+      "y": 352.73086802102625
      },
      {
-      "x": 211.24499438796192,
-      "y": 203.22635870892555
+      "x": 95.61870652716607,
+      "y": 139.74631602643058
      },
      {
-      "x": 428.06443894747645,
-      "y": 228.1970865651965
+      "x": 318.4651606227271,
+      "y": 237.4149944446981
      },
      {
-      "x": 647.333735995926,
-      "y": 366.36918142903596
+      "x": 454.59006641292945,
+      "y": 430.08808127138764
      },
      {
-      "x": 658.464656881988,
-      "y": 211.6666921065189
+      "x": 474.4279974838719,
+      "y": 406.186095578596
      },
      {
-      "x": 596.4193129516207,
-      "y": 266.5595068410039
+      "x": 679.2211113800295,
+      "y": 431.40592555049807
      },
      {
-      "x": 695.9775810013525,
-      "y": 409.80234467657283
+      "x": 116.27072748495266,
+      "y": 305.94127828720957
      },
      {
-      "x": 576.2848597136326,
-      "y": 285.59163632337004
+      "x": 457.0033164927736,
+      "y": 64.07857203157619
      },
      {
-      "x": 421.3728385209106,
-      "y": 396.15533034317195
+      "x": 701.224751258269,
+      "y": 291.02591790724546
      },
      {
-      "x": 196.34809005074203,
-      "y": 317.1836124919355
+      "x": 355.16994753619656,
+      "y": 110.79422537470236
      },
      {
-      "x": 723.5411839326844,
-      "y": 129.1964545683004
+      "x": 610.9307186631486,
+      "y": 432.67728401813656
      },
      {
-      "x": 185.04563466180116,
-      "y": 282.19563466031104
+      "x": 468.36047443794087,
+      "y": 198.4176684031263
      },
      {
-      "x": 132.04765086760744,
-      "y": 232.1577189094387
+      "x": 532.8430711524561,
+      "y": 438.69076686678454
      },
      {
-      "x": 510.7945610117167,
-      "y": 82.69824763061479
+      "x": 315.3549045068212,
+      "y": 119.72531844163314
      },
      {
-      "x": 132.37166721373796,
-      "y": 372.3369376780465
+      "x": 501.6518493788317,
+      "y": 297.69918208243325
      },
      {
-      "x": 486.74021346960217,
-      "y": 90.81858654273674
+      "x": 185.7353610219434,
+      "y": 359.0075866202824
      },
      {
-      "x": 504.9477389175445,
-      "y": 181.87247299123555
+      "x": 335.49483007285744,
+      "y": 372.848702208139
      },
      {
-      "x": 277.4060633429326,
-      "y": 227.71429875632748
+      "x": 142.04334860201925,
+      "y": 315.99292452679947
      },
      {
-      "x": 560.5610121134669,
-      "y": 80.39640497416258
+      "x": 500.8037623949349,
+      "y": 263.5910444124602
      },
      {
-      "x": 389.76212857523933,
-      "y": 102.03876649029553
+      "x": 444.7740516695194,
+      "y": 134.61115854792297
      },
      {
-      "x": 738.1889565312304,
-      "y": 208.39752004481852
+      "x": 671.9266547285952,
+      "y": 336.2136621098034
      },
      {
-      "x": 121.88154737930745,
-      "y": 345.6552237528376
+      "x": 340.41165200062096,
+      "y": 420.4060110170394
      },
      {
-      "x": 639.7432457236573,
-      "y": 58.565068903844804
+      "x": 591.5677562030032,
+      "y": 212.98837394220755
      },
      {
-      "x": 277.1123521239497,
-      "y": 388.17538659786806
+      "x": 98.3354700775817,
+      "y": 195.478746406734
      },
      {
-      "x": 674.6755188656971,
-      "y": 410.1284995744936
+      "x": 252.2980139986612,
+      "y": 248.65447704214603
      },
      {
-      "x": 349.51651487732306,
-      "y": 383.5712570720352
+      "x": 606.7610424570739,
+      "y": 72.20019291387871
      },
      {
-      "x": 728.7931386008859,
-      "y": 80.67127262009308
+      "x": 136.3830605521798,
+      "y": 434.882580190897
      },
      {
-      "x": 543.171519623138,
-      "y": 343.74864669982344
+      "x": 566.5481769386679,
+      "y": 79.56778278108686
      },
      {
-      "x": 506.8451147223823,
-      "y": 132.12076793424785
+      "x": 673.6239294917323,
+      "y": 240.54511124268174
      },
      {
-      "x": 179.21843313612044,
-      "y": 248.98979732766747
+      "x": 366.2108779209666,
+      "y": 302.3870902392082
      },
      {
-      "x": 566.3465056731366,
-      "y": 97.25618331925943
+      "x": 492.55795027595013,
+      "y": 173.4593321988359
      },
      {
-      "x": 443.9919650135562,
-      "y": 91.96237326832488
+      "x": 270.84386709611863,
+      "y": 395.80286799697205
      },
      {
-      "x": 350.67248300882056,
-      "y": 241.01680144667625
+      "x": 644.7538447473198,
+      "y": 298.4791279095225
      },
      {
-      "x": 267.6332037290558,
-      "y": 111.63825273048133
+      "x": 595.0061911880039,
+      "y": 386.25890210736543
      },
      {
-      "x": 476.59387385239825,
-      "y": 241.39492807677016
+      "x": 213.6909653362818,
+      "y": 238.23482336476445
      },
      {
-      "x": 366.4075191365555,
-      "y": 300.8665940607898
+      "x": 732.0572123909369,
+      "y": 268.91229341970757
      },
      {
-      "x": 363.37042076746,
-      "y": 434.74456790136173
+      "x": 97.7103201765567,
+      "y": 299.4752777623944
      },
      {
-      "x": 146.24427345115691,
-      "y": 60.15127781312913
+      "x": 621.1516686528921,
+      "y": 313.59493910102174
      },
      {
-      "x": 650.1197071536444,
-      "y": 150.38123154779896
+      "x": 276.74276089062914,
+      "y": 304.2056438489817
      },
      {
-      "x": 391.31016202969477,
-      "y": 132.8692154143937
+      "x": 150.336331857834,
+      "y": 113.37737385882065
      },
      {
-      "x": 599.5162925310433,
-      "y": 384.12161364452913
+      "x": 508.26830172678456,
+      "y": 200.9918806888163
      },
      {
-      "x": 472.31588947353885,
-      "y": 104.73550463328138
+      "x": 651.6275969217531,
+      "y": 441.244638976641
      },
      {
-      "x": 298.64455663599074,
-      "y": 289.6978771616705
+      "x": 603.7166494713165,
+      "y": 198.10901251621544
      },
      {
-      "x": 407.6932576787658,
-      "y": 69.96157505083829
+      "x": 55.89502629823983,
+      "y": 363.09810638893396
      },
      {
-      "x": 607.9427488287911,
-      "y": 305.22724895505235
+      "x": 386.66567352833226,
+      "y": 118.10160995228216
      },
      {
-      "x": 594.0476746065542,
-      "y": 314.9657110963017
+      "x": 616.9788182619959,
+      "y": 175.54502830840647
      },
      {
-      "x": 445.9583439142443,
-      "y": 221.74662295961753
+      "x": 212.9713737173006,
+      "y": 295.60961954062805
      },
      {
-      "x": 131.78336423588917,
-      "y": 125.65884868381545
+      "x": 79.82802416663617,
+      "y": 65.11768277734518
      },
      {
-      "x": 529.7318936907686,
-      "y": 388.8789658481255
+      "x": 204.13710053777322,
+      "y": 409.6449517365545
      },
      {
-      "x": 135.3558649122715,
-      "y": 289.59180725039914
+      "x": 335.40180483367294,
+      "y": 113.81225177785382
      },
      {
-      "x": 115.47195475082844,
-      "y": 435.75817317934707
+      "x": 366.60779593279585,
+      "y": 439.3541122484021
      },
      {
-      "x": 250.6592643726617,
-      "y": 213.35199736524373
+      "x": 212.49631208833307,
+      "y": 218.5266872518696
      },
      {
-      "x": 86.56001006253064,
-      "y": 383.91600880073383
+      "x": 119.55770784290507,
+      "y": 398.50491154240444
      },
      {
-      "x": 375.08084838977084,
-      "y": 278.21311856387183
-     },
-     {
-      "x": 305.98089170642197,
-      "y": 182.22724039573222
-     },
-     {
-      "x": 96.42255959566683,
-      "y": 361.7509659403004
-     },
-     {
-      "x": 459.90176155930385,
-      "y": 339.17473091743886
-     },
-     {
-      "x": 442.19085867749527,
-      "y": 359.94481451576576
-     },
-     {
-      "x": 640.3579603997059,
-      "y": 164.40816761460155
-     },
-     {
-      "x": 80.92455352656543,
-      "y": 137.6746904430911
-     },
-     {
-      "x": 338.1830145535059,
-      "y": 143.57634386746213
-     },
-     {
-      "x": 264.2305270815268,
-      "y": 437.16324909124523
-     },
-     {
-      "x": 491.96936776163056,
-      "y": 408.6565134092234
-     },
-     {
-      "x": 100.30450955498964,
-      "y": 148.4580477233976
-     },
-     {
-      "x": 456.2073326972313,
-      "y": 265.3053796943277
-     },
-     {
-      "x": 353.4807105711661,
-      "y": 311.69814680935815
-     },
-     {
-      "x": 72.59127026889473,
-      "y": 107.89439402520657
-     },
-     {
-      "x": 149.49542430229485,
-      "y": 172.4356432328932
-     },
-     {
-      "x": 316.02533096214756,
-      "y": 281.66366706835106
+      "x": 400.86464357562363,
+      "y": 81.36899483390152
      }
     ],
     "vel": [
      {
-      "x": -41.780570211798256,
-      "y": 6.756009439779886
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 63.51637840412937,
-      "y": 19.817771886330725
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 43.66464119901954,
-      "y": -39.225496962989546
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 25.323073349861513,
-      "y": 46.006209218972884
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 25.134621736986432,
-      "y": 34.25018079677663
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -45.87661974674259,
-      "y": -19.508131767920695
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 5.765221928051922,
-      "y": -68.54794341180242
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -59.126020987937835,
-      "y": 25.713639534742278
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 64.57908702141081,
-      "y": -27.189809667495556
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 50.39977699646143,
-      "y": -51.05872771444857
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -59.05736603541174,
-      "y": 32.87091390075425
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 16.620750823996403,
-      "y": 34.05825509331153
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -16.020871603531862,
-      "y": 46.304719515408735
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 37.6803009451855,
-      "y": -13.816290228791157
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -7.51172661711349,
-      "y": 33.87899635647728
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -20.954605450248263,
-      "y": 29.65331250991825
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 40.05408420044144,
-      "y": 9.616292453659472
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -54.1626468879949,
-      "y": 2.1331000673315947
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 14.008190370025222,
-      "y": -36.50503124842004
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -50.79777309765078,
-      "y": 22.112414487137443
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -30.91397417681456,
-      "y": -30.91063035942329
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 18.98482435717269,
-      "y": 56.790770894774546
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 39.262569556634574,
-      "y": -49.792416376867024
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -61.313064916470175,
-      "y": 13.203868019598293
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -63.11289998809879,
-      "y": 21.985003412366954
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 15.232669575893272,
-      "y": -41.882541222737736
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 38.11518286603636,
-      "y": -36.65550527442304
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -58.2437866918516,
-      "y": -0.5040676153334792
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -59.26392599411597,
-      "y": -8.432889628567022
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 37.190712677306514,
-      "y": 28.418688155097385
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 47.99452511606287,
-      "y": 2.02208188744262
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 18.293185296140315,
-      "y": -37.3333732530106
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 18.418881321644104,
-      "y": -50.47655445637824
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 41.60976875039688,
-      "y": 30.150691878455216
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 21.81529799797482,
-      "y": -62.532997055544726
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 60.43090007059457,
-      "y": -26.228066078541694
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -43.17741053696792,
-      "y": 39.31134430862518
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 52.178719585223234,
-      "y": 18.651620672429146
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 41.08883609841537,
-      "y": -31.565142296549286
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -67.40414281025696,
-      "y": -34.56590447579299
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 50.82587048767677,
-      "y": -37.02465171527896
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 38.82200185395924,
-      "y": 26.616495788219474
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -38.5260809852102,
-      "y": -14.769138230648275
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 45.31122725862192,
-      "y": 40.120751336815616
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -54.550038571780206,
-      "y": 3.1482616279859656
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 62.40314661338227,
-      "y": -29.93240228441016
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -32.70892320242091,
-      "y": 27.453442561251904
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -35.40117888915058,
-      "y": -9.017189972495817
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -38.90890535475879,
-      "y": 41.63910600885947
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -45.85131690098626,
-      "y": 13.241487935262734
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -48.185662380653014,
-      "y": 23.179452061667835
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 26.267617174011058,
-      "y": 41.67650842784801
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 36.64067050308875,
-      "y": -26.882476191505372
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -18.521333421924034,
-      "y": 62.15577422313861
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -36.244656369153525,
-      "y": -52.21083160533935
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 7.971377957966175,
-      "y": -70.88057289249832
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 14.400212709582421,
-      "y": -72.01877417545192
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -24.13175175234581,
-      "y": -57.21382726058549
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 38.21709482010208,
-      "y": 40.00893785090402
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 66.70477566104381,
-      "y": -6.041022290770317
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 48.11302458235876,
-      "y": 30.438980388850272
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 23.755817264363806,
-      "y": 42.91329320943109
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 61.30370911425321,
-      "y": 20.684409410469527
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -74.40319256437057,
-      "y": 7.115063845166017
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 23.36033363424581,
-      "y": 41.08227180859616
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -39.808376063703534,
-      "y": -34.86967614546377
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -35.50201368481793,
-      "y": 6.393334655589202
+      "x": 0,
+      "y": 0
      },
      {
-      "x": 3.250926027010724,
-      "y": 38.99704965049726
+      "x": 0,
+      "y": 0
      },
      {
-      "x": -52.83802379043364,
-      "y": 49.793210908270986
-     },
-     {
-      "x": -45.24847326264139,
-      "y": -14.379923296244112
-     },
-     {
-      "x": -6.163228923793604,
-      "y": -48.23631201875984
-     },
-     {
-      "x": 37.69513662427857,
-      "y": 64.34451116299539
-     },
-     {
-      "x": 24.53892560666498,
-      "y": 30.628250773975257
-     },
-     {
-      "x": -53.47360313844008,
-      "y": -35.95254588974119
-     },
-     {
-      "x": 44.50749921703338,
-      "y": 2.2050664841900427
-     },
-     {
-      "x": 56.39039464461144,
-      "y": 20.266729751534992
-     },
-     {
-      "x": 64.28916379383438,
-      "y": -33.459321797502696
-     },
-     {
-      "x": 44.95571034679216,
-      "y": -22.53150634868477
-     },
-     {
-      "x": -0.7912017023153836,
-      "y": -58.262450536215425
-     },
-     {
-      "x": 38.41624110906505,
-      "y": 21.85015564604357
-     },
-     {
-      "x": -23.55049353262646,
-      "y": 26.74917447470874
-     },
-     {
-      "x": 54.746184809400084,
-      "y": -20.468097895337902
-     },
-     {
-      "x": 21.104346870223967,
-      "y": -52.59563002662213
-     },
-     {
-      "x": -28.561972635058925,
-      "y": 45.507117552622425
+      "x": 0,
+      "y": 0
      }
     ]
    },
    {
-    "variant": "friday",
-    "x0": 78.38096732273698,
-    "vx": 462.02057129413913,
-    "vy": 507.45083851863996,
-    "T": 2.416432564374476,
-    "landingX": 357.17747879120634,
-    "g": 420,
-    "bounces": 1
+    "variant": "normal",
+    "x0": 79.75967520847917,
+    "vx": 287.53720843751853,
+    "vy": 581.0901896904422,
+    "T": 1.2913115326454272,
+    "landingX": 451.0597885285189,
+    "g": 900,
+    "bounces": 0
    },
    {
-    "variant": "friday",
-    "targetAngle": 639,
-    "frameAngle": -13.690885815769434,
+    "variant": "normal",
+    "targetAngle": 261,
+    "frameAngle": -9.248387528816238,
     "stripeOffsets": [
-     -23.368487446568906,
-     2.3803247651085258,
-     -110.69348327349871
+     166.72861404251307,
+     147.0951976859942,
+     67.91822602506727
     ]
    },
    {
-    "variant": "friday",
-    "bpm": 77,
-    "T": 779.2207792207793
+    "variant": "normal",
+    "bpm": 118,
+    "T": 508.47457627118644
    },
    {
-    "variant": "friday",
+    "variant": "normal",
     "mode": "fraction",
-    "num": 9,
-    "den": 7,
-    "fromLeft": false,
-    "x1": 240,
-    "x2": 560,
-    "targetX": 148.57142857142856
+    "num": 1,
+    "den": 6,
+    "fromLeft": true,
+    "x1": 100,
+    "x2": 700,
+    "targetX": 200
    }
   ],
   "sigma": {
@@ -5531,87 +5512,87 @@
   "rounds": [
    {
     "t": {
-     "n": "Tennisschläger",
-     "e": "🎾",
-     "i": "uix-solid:tennis-racket",
+     "n": "Cricketschläger",
+     "e": "🏏",
+     "i": "uix-solid:cricket-bat",
      "h": 0,
-     "m": 0.685,
-     "f": "Gesamtlänge: 68,6 cm"
+     "m": 0.965,
+     "f": "Gesamtlänge: 96,5 cm"
     },
     "r": {
-     "n": "Tischtennisschläger (nach Art des Viscaria)",
-     "e": "🏓",
-     "i": "pinhead:table-tennis-paddle",
+     "n": "Fußball (Größe 5, FIFA-Norm)",
+     "e": "⚽",
+     "i": "pinhead:soccer-ball",
      "h": 0,
-     "m": 0.257
+     "m": 0.22
     }
    },
    {
     "t": {
-     "n": "USB-C-Stick",
-     "e": "💾",
-     "i": "mdi:usb-flash-drive",
-     "h": 1,
-     "m": 0.05245,
-     "f": "Der SanDisk Ultra Luxe speichert und überträgt Dateien per USB-C. Gemessen mit ganz ausgefahrenem Stecker."
-    },
-    "r": {
-     "n": "CD (Compact Disc)",
-     "e": "💿",
-     "i": "mdi:disc",
-     "h": 0,
-     "m": 0.12
-    }
-   },
-   {
-    "t": {
-     "n": "Burj Khalifa",
-     "e": "🏙️",
-     "i": "mingcute:burj-khalifa-tower-fill",
-     "h": 0,
-     "m": 828,
-     "f": "Architektonische Höhe bis zur Spitze: 828 m"
-    },
-    "r": {
-     "n": "Olympische Laufbahn (400-m-Standardbahn, 8 Bahnen)",
-     "e": "🏟️",
-     "i": "uix-solid:speed-skating-oval",
-     "h": 1,
-     "m": 176.91
-    }
-   },
-   {
-    "t": {
-     "n": "Mensch (durchschnittlicher erwachsener Mann)",
-     "e": "🧍‍♂️",
+     "n": "Statue of Unity (Indien, ohne Sockel)",
+     "e": "🗿",
      "i": "mdi:human-male",
      "h": 0,
-     "m": 1.71,
-     "f": "Körpergröße im Stehen: 1,71 m"
+     "m": 182,
+     "f": "Die Statue in Gujarat zeigt Vallabhbhai Patel, einen Anführer der indischen Unabhängigkeitsbewegung. Gemessen ohne Sockel: 182 m"
     },
     "r": {
-     "n": "Olympischer Sprungturm (Wettkampfplattform, Seitenansicht)",
-     "e": "🤽",
-     "i": "uix-solid:diving-platform",
+     "n": "Mutter-Heimat-Statue (Wolgograd)",
+     "e": "🗽",
+     "i": "pinhead:statue",
      "h": 0,
-     "m": 10
+     "m": 85
     }
    },
    {
     "t": {
-     "n": "Kolosseum",
-     "e": "🏛️",
-     "i": "iconoven:colosseum",
+     "n": "Shetlandpony (durchschnittliches erwachsenes Tier)",
+     "e": "🐴",
+     "i": "mdi:horse",
      "h": 0,
-     "m": 48.5,
-     "f": "Höhe der erhaltenen Außenmauer: 48,5 m"
+     "m": 1.34,
+     "f": "Widerristhöhe: 96,5 cm. Das gesuchte Maß ist die Gesamthöhe von 1,34 m."
     },
     "r": {
-     "n": "Air Force One (Boeing VC-25A)",
-     "e": "✈️",
-     "i": "uix-solid:airliner-side",
+     "n": "Dromedar (durchschnittliches erwachsenes Männchen)",
+     "e": "🐪",
+     "i": "twemoji:camel",
      "h": 1,
-     "m": 70.7
+     "m": 3.132
+    }
+   },
+   {
+    "t": {
+     "n": "Querflöte (Konzertflöte in C)",
+     "e": "🪈",
+     "i": "game-icons:flute",
+     "h": 1,
+     "m": 0.67,
+     "f": "Gesamtlänge zusammengesetzt: 67 cm"
+    },
+    "r": {
+     "n": "Coca-Cola-Glasflasche (237-ml-Konturflasche)",
+     "e": "🍾",
+     "i": "mdi:bottle-soda-classic",
+     "h": 0,
+     "m": 0.188
+    }
+   },
+   {
+    "t": {
+     "n": "Zwergpinguin (durchschnittliches erwachsenes Tier, stehend)",
+     "e": "🐧",
+     "i": "mdi:penguin",
+     "h": 0,
+     "m": 0.33,
+     "f": "Höhe im Stehen: 32,5 cm"
+    },
+    "r": {
+     "n": "Kaiserpinguin (durchschnittliches erwachsenes Tier)",
+     "e": "🐧",
+     "i": "game-icons:penguin",
+     "h": 0,
+     "m": 1.165
     }
    }
   ]
