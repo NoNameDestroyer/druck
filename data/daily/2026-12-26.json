@@ -1,0 +1,4624 @@
+{
+ "date": "2026-12-26",
+ "wordle": {
+  "word": "react",
+  "lang": "en",
+  "de": "reagieren",
+  "hint": "Auf etwas antworten, das gerade passiert ist"
+ },
+ "travle": {
+  "from": "Georgia",
+  "to": "Denmark",
+  "de_from": "Georgien",
+  "de_to": "Dänemark"
+ },
+ "krillion": {
+  "day": 164,
+  "prompts": [
+   {
+    "en": "Name a makeup or haircare brand",
+    "de": "Nenne eine Make-up- oder Haarpflegemarke",
+    "answers": [
+     [
+      "L'Oréal",
+      0,
+      [
+       "L'Oreal",
+       "Loreal",
+       "L'Oréal Paris"
+      ]
+     ],
+     [
+      "Maybelline",
+      0,
+      [
+       "Maybelline New York"
+      ]
+     ],
+     [
+      "Schwarzkopf",
+      0
+     ],
+     [
+      "Garnier",
+      0
+     ],
+     [
+      "Nivea",
+      0
+     ],
+     [
+      "Pantene",
+      0,
+      [
+       "Pantene Pro-V"
+      ]
+     ],
+     [
+      "MAC",
+      0,
+      [
+       "M.A.C",
+       "MAC Cosmetics"
+      ]
+     ],
+     [
+      "Essence",
+      0
+     ],
+     [
+      "Max Factor",
+      2
+     ],
+     [
+      "Revlon",
+      2
+     ],
+     [
+      "Rimmel",
+      2,
+      [
+       "Rimmel London"
+      ]
+     ],
+     [
+      "Head & Shoulders",
+      2,
+      [
+       "Head and Shoulders"
+      ]
+     ],
+     [
+      "Wella",
+      2
+     ],
+     [
+      "Syoss",
+      2
+     ],
+     [
+      "Guhl",
+      2
+     ],
+     [
+      "Gliss Kur",
+      2,
+      [
+       "Gliss",
+       "Schauma"
+      ]
+     ],
+     [
+      "Elvital",
+      2,
+      [
+       "Elvive"
+      ]
+     ],
+     [
+      "Catrice",
+      2
+     ],
+     [
+      "Manhattan",
+      2
+     ],
+     [
+      "Astor",
+      2
+     ],
+     [
+      "Clinique",
+      2
+     ],
+     [
+      "Estée Lauder",
+      2,
+      [
+       "Estee Lauder"
+      ]
+     ],
+     [
+      "Lancôme",
+      2,
+      [
+       "Lancome"
+      ]
+     ],
+     [
+      "Dior",
+      2,
+      [
+       "Dior Beauty"
+      ]
+     ],
+     [
+      "Chanel",
+      2
+     ],
+     [
+      "Benefit",
+      2,
+      [
+       "Benefit Cosmetics"
+      ]
+     ],
+     [
+      "NYX",
+      2,
+      [
+       "NYX Professional Makeup"
+      ]
+     ],
+     [
+      "Fenty Beauty",
+      2,
+      [
+       "Fenty"
+      ]
+     ],
+     [
+      "Rare Beauty",
+      2
+     ],
+     [
+      "Urban Decay",
+      2
+     ],
+     [
+      "Too Faced",
+      2
+     ],
+     [
+      "Charlotte Tilbury",
+      2
+     ],
+     [
+      "Kiko Milano",
+      2,
+      [
+       "Kiko"
+      ]
+     ],
+     [
+      "Bobbi Brown",
+      2
+     ],
+     [
+      "Shiseido",
+      2
+     ],
+     [
+      "Dove",
+      2
+     ],
+     [
+      "Herbal Essences",
+      2
+     ],
+     [
+      "Tresemmé",
+      2,
+      [
+       "Tresemme"
+      ]
+     ],
+     [
+      "Olaplex",
+      2
+     ],
+     [
+      "Kérastase",
+      2,
+      [
+       "Kerastase"
+      ]
+     ],
+     [
+      "Redken",
+      2
+     ],
+     [
+      "Taft",
+      2
+     ],
+     [
+      "Got2b",
+      2,
+      [
+       "got2b"
+      ]
+     ],
+     [
+      "Aussie",
+      2
+     ],
+     [
+      "Alverde",
+      2
+     ],
+     [
+      "Balea",
+      2
+     ],
+     [
+      "Lavera",
+      2
+     ],
+     [
+      "Sebamed",
+      3
+     ],
+     [
+      "Alterra",
+      3
+     ],
+     [
+      "Isana",
+      3
+     ],
+     [
+      "Garnier Fructis",
+      3,
+      [
+       "Fructis"
+      ]
+     ],
+     [
+      "Huda Beauty",
+      3
+     ],
+     [
+      "Anastasia Beverly Hills",
+      3,
+      [
+       "ABH"
+      ]
+     ],
+     [
+      "Kylie Cosmetics",
+      3
+     ],
+     [
+      "e.l.f.",
+      3,
+      [
+       "elf",
+       "e.l.f. Cosmetics"
+      ]
+     ],
+     [
+      "Milani",
+      3
+     ],
+     [
+      "CoverGirl",
+      3,
+      [
+       "Cover Girl"
+      ]
+     ],
+     [
+      "Smashbox",
+      3
+     ],
+     [
+      "Nars",
+      3,
+      [
+       "NARS"
+      ]
+     ],
+     [
+      "Glossier",
+      3
+     ],
+     [
+      "Sephora Collection",
+      3,
+      [
+       "Sephora"
+      ]
+     ],
+     [
+      "Laura Mercier",
+      3
+     ],
+     [
+      "Giorgio Armani Beauty",
+      3,
+      [
+       "Armani Beauty"
+      ]
+     ],
+     [
+      "Yves Saint Laurent",
+      3,
+      [
+       "YSL",
+       "YSL Beauty"
+      ]
+     ],
+     [
+      "Babor",
+      3
+     ],
+     [
+      "Artdeco",
+      3,
+      [
+       "ARTDECO"
+      ]
+     ],
+     [
+      "Paul Mitchell",
+      3
+     ],
+     [
+      "Aveda",
+      3
+     ],
+     [
+      "Goldwell",
+      3
+     ],
+     [
+      "John Frieda",
+      3
+     ],
+     [
+      "Batiste",
+      3
+     ],
+     [
+      "Moroccanoil",
+      3
+     ],
+     [
+      "Bumble and bumble",
+      3,
+      [
+       "Bumble & Bumble"
+      ]
+     ],
+     [
+      "Davines",
+      4
+     ],
+     [
+      "Sebastian Professional",
+      4,
+      [
+       "Sebastian"
+      ]
+     ],
+     [
+      "Matrix",
+      4
+     ],
+     [
+      "Joico",
+      4
+     ],
+     [
+      "Pat McGrath Labs",
+      4,
+      [
+       "Pat McGrath"
+      ]
+     ],
+     [
+      "Hourglass",
+      4
+     ],
+     [
+      "Natasha Denona",
+      4
+     ],
+     [
+      "ColourPop",
+      4,
+      [
+       "Colourpop"
+      ]
+     ],
+     [
+      "Makeup Revolution",
+      4,
+      [
+       "Revolution"
+      ]
+     ],
+     [
+      "Wet n Wild",
+      4,
+      [
+       "wet n wild"
+      ]
+     ],
+     [
+      "Physicians Formula",
+      4
+     ],
+     [
+      "Bourjois",
+      4
+     ],
+     [
+      "Lush",
+      4
+     ],
+     [
+      "Kevin Murphy",
+      4
+     ],
+     [
+      "Ouai",
+      4,
+      [
+       "OUAI"
+      ]
+     ],
+     [
+      "Briogeo",
+      4
+     ],
+     [
+      "Sisley",
+      5,
+      [
+       "Sisley Paris"
+      ]
+     ],
+     [
+      "Ilia",
+      5,
+      [
+       "ILIA"
+      ]
+     ],
+     [
+      "Kosas",
+      5
+     ],
+     [
+      "Westman Atelier",
+      5
+     ],
+     [
+      "Tata Harper",
+      5
+     ],
+     [
+      "Alcina",
+      5
+     ],
+     [
+      "Plantur",
+      5,
+      [
+       "Plantur 39"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name something that has an electric version and a non-electric version",
+    "de": "Nenne etwas, das es sowohl elektrisch als auch nicht elektrisch gibt",
+    "answers": [
+     [
+      "Auto",
+      0,
+      [
+       "Car",
+       "Elektroauto",
+       "E-Auto"
+      ]
+     ],
+     [
+      "Fahrrad",
+      0,
+      [
+       "Bike",
+       "Bicycle",
+       "E-Bike"
+      ]
+     ],
+     [
+      "Zahnbürste",
+      0,
+      [
+       "Toothbrush"
+      ]
+     ],
+     [
+      "Gitarre",
+      0,
+      [
+       "Guitar",
+       "E-Gitarre"
+      ]
+     ],
+     [
+      "Rasierer",
+      0,
+      [
+       "Razor",
+       "Shaver"
+      ]
+     ],
+     [
+      "Herd",
+      0,
+      [
+       "Stove",
+       "Cooker"
+      ]
+     ],
+     [
+      "Roller",
+      2,
+      [
+       "Scooter",
+       "E-Scooter",
+       "Tretroller"
+      ]
+     ],
+     [
+      "Klavier",
+      2,
+      [
+       "Piano",
+       "E-Piano"
+      ]
+     ],
+     [
+      "Bass",
+      2,
+      [
+       "Bass guitar",
+       "E-Bass"
+      ]
+     ],
+     [
+      "Geige",
+      2,
+      [
+       "Violin",
+       "E-Geige"
+      ]
+     ],
+     [
+      "Schlagzeug",
+      2,
+      [
+       "Drums",
+       "E-Drums",
+       "Drum kit"
+      ]
+     ],
+     [
+      "Wasserkocher",
+      2,
+      [
+       "Kettle",
+       "Teekessel"
+      ]
+     ],
+     [
+      "Kaffeemühle",
+      2,
+      [
+       "Coffee grinder"
+      ]
+     ],
+     [
+      "Mixer",
+      2,
+      [
+       "Blender",
+       "Hand blender"
+      ]
+     ],
+     [
+      "Schneebesen",
+      2,
+      [
+       "Whisk",
+       "Handrührgerät"
+      ]
+     ],
+     [
+      "Dosenöffner",
+      2,
+      [
+       "Can opener"
+      ]
+     ],
+     [
+      "Bleistiftspitzer",
+      2,
+      [
+       "Pencil sharpener",
+       "Anspitzer"
+      ]
+     ],
+     [
+      "Schreibmaschine",
+      2,
+      [
+       "Typewriter"
+      ]
+     ],
+     [
+      "Grill",
+      2,
+      [
+       "BBQ",
+       "Barbecue",
+       "Elektrogrill"
+      ]
+     ],
+     [
+      "Heizung",
+      2,
+      [
+       "Heater"
+      ]
+     ],
+     [
+      "Kamin",
+      2,
+      [
+       "Fireplace",
+       "Elektrokamin"
+      ]
+     ],
+     [
+      "Kerze",
+      2,
+      [
+       "Candle",
+       "LED-Kerze"
+      ]
+     ],
+     [
+      "Rasenmäher",
+      2,
+      [
+       "Lawn mower"
+      ]
+     ],
+     [
+      "Säge",
+      2,
+      [
+       "Saw",
+       "Kettensäge"
+      ]
+     ],
+     [
+      "Bohrer",
+      2,
+      [
+       "Drill",
+       "Bohrmaschine"
+      ]
+     ],
+     [
+      "Schraubendreher",
+      2,
+      [
+       "Screwdriver",
+       "Akkuschrauber"
+      ]
+     ],
+     [
+      "Zug",
+      2,
+      [
+       "Train",
+       "Lok",
+       "Lokomotive"
+      ]
+     ],
+     [
+      "Bus",
+      2,
+      [
+       "E-Bus"
+      ]
+     ],
+     [
+      "Motorrad",
+      2,
+      [
+       "Motorcycle",
+       "E-Motorrad"
+      ]
+     ],
+     [
+      "Boot",
+      2,
+      [
+       "Boat"
+      ]
+     ],
+     [
+      "Rollstuhl",
+      2,
+      [
+       "Wheelchair"
+      ]
+     ],
+     [
+      "Uhr",
+      2,
+      [
+       "Clock",
+       "Watch"
+      ]
+     ],
+     [
+      "Wecker",
+      2,
+      [
+       "Alarm clock"
+      ]
+     ],
+     [
+      "Decke",
+      2,
+      [
+       "Blanket",
+       "Heizdecke"
+      ]
+     ],
+     [
+      "Ofen",
+      2,
+      [
+       "Oven"
+      ]
+     ],
+     [
+      "Waage",
+      2,
+      [
+       "Scale",
+       "Küchenwaage"
+      ]
+     ],
+     [
+      "Pfeffermühle",
+      2,
+      [
+       "Pepper grinder",
+       "Pepper mill"
+      ]
+     ],
+     [
+      "Zigarette",
+      2,
+      [
+       "Cigarette",
+       "E-Zigarette"
+      ]
+     ],
+     [
+      "Orgel",
+      2,
+      [
+       "Organ"
+      ]
+     ],
+     [
+      "Nähmaschine",
+      2,
+      [
+       "Sewing machine"
+      ]
+     ],
+     [
+      "Fensterheber",
+      3,
+      [
+       "Window winder",
+       "Power windows"
+      ]
+     ],
+     [
+      "Laubbläser",
+      3,
+      [
+       "Leaf blower",
+       "Rechen"
+      ]
+     ],
+     [
+      "Heckenschere",
+      3,
+      [
+       "Hedge trimmer"
+      ]
+     ],
+     [
+      "Milchaufschäumer",
+      3,
+      [
+       "Milk frother"
+      ]
+     ],
+     [
+      "Kaffeemaschine",
+      3,
+      [
+       "Coffee maker",
+       "Espressomaschine"
+      ]
+     ],
+     [
+      "Thermometer",
+      3,
+      [
+       "Elektronisches Thermometer"
+      ]
+     ],
+     [
+      "Metronom",
+      3,
+      [
+       "Metronome"
+      ]
+     ],
+     [
+      "Stimmgerät",
+      3,
+      [
+       "Tuner",
+       "Stimmgabel"
+      ]
+     ],
+     [
+      "Ukulele",
+      3,
+      [
+       "E-Ukulele"
+      ]
+     ],
+     [
+      "Cello",
+      3,
+      [
+       "E-Cello"
+      ]
+     ],
+     [
+      "Harfe",
+      3,
+      [
+       "Harp"
+      ]
+     ],
+     [
+      "Akkordeon",
+      3,
+      [
+       "Accordion"
+      ]
+     ],
+     [
+      "Saxofon",
+      3,
+      [
+       "Saxophone",
+       "EWI"
+      ]
+     ],
+     [
+      "Brotmesser",
+      3,
+      [
+       "Electric knife",
+       "Elektromesser"
+      ]
+     ],
+     [
+      "Saftpresse",
+      3,
+      [
+       "Juicer",
+       "Entsafter"
+      ]
+     ],
+     [
+      "Nudelmaschine",
+      3,
+      [
+       "Pasta maker"
+      ]
+     ],
+     [
+      "Eismaschine",
+      3,
+      [
+       "Ice cream maker"
+      ]
+     ],
+     [
+      "Wok",
+      3
+     ],
+     [
+      "Fondue",
+      3,
+      [
+       "Fondue set"
+      ]
+     ],
+     [
+      "Raclette",
+      3,
+      [
+       "Raclette grill"
+      ]
+     ],
+     [
+      "Zahnseide",
+      3,
+      [
+       "Munddusche",
+       "Water flosser"
+      ]
+     ],
+     [
+      "Nagelfeile",
+      3,
+      [
+       "Nail file"
+      ]
+     ],
+     [
+      "Lockenstab",
+      3,
+      [
+       "Curling iron"
+      ]
+     ],
+     [
+      "Föhn",
+      3,
+      [
+       "Haarföhn",
+       "Hair dryer"
+      ]
+     ],
+     [
+      "Fächer",
+      3,
+      [
+       "Fan",
+       "Ventilator"
+      ]
+     ],
+     [
+      "Rollladen",
+      3,
+      [
+       "Roller shutter",
+       "Rollo"
+      ]
+     ],
+     [
+      "Jalousie",
+      3,
+      [
+       "Blinds"
+      ]
+     ],
+     [
+      "Garagentor",
+      3,
+      [
+       "Garage door"
+      ]
+     ],
+     [
+      "Tacker",
+      3,
+      [
+       "Stapler"
+      ]
+     ],
+     [
+      "Radiergummi",
+      3,
+      [
+       "Eraser"
+      ]
+     ],
+     [
+      "Taschenlampe",
+      3,
+      [
+       "Flashlight",
+       "Torch",
+       "Kurbeltaschenlampe"
+      ]
+     ],
+     [
+      "Spielzeugeisenbahn",
+      3,
+      [
+       "Model railway",
+       "Modelleisenbahn",
+       "Toy train"
+      ]
+     ],
+     [
+      "Rennbahn",
+      3,
+      [
+       "Carrera",
+       "Slot car track"
+      ]
+     ],
+     [
+      "Massagesessel",
+      3,
+      [
+       "Massage chair",
+       "Massagestuhl"
+      ]
+     ],
+     [
+      "Bett",
+      3,
+      [
+       "Bed",
+       "Pflegebett"
+      ]
+     ],
+     [
+      "Sessel",
+      3,
+      [
+       "Recliner",
+       "Fernsehsessel"
+      ]
+     ],
+     [
+      "Schreibtisch",
+      3,
+      [
+       "Desk",
+       "Höhenverstellbarer Schreibtisch"
+      ]
+     ],
+     [
+      "Skateboard",
+      3,
+      [
+       "E-Skateboard"
+      ]
+     ],
+     [
+      "Einrad",
+      3,
+      [
+       "Unicycle"
+      ]
+     ],
+     [
+      "Golfwagen",
+      3,
+      [
+       "Golf cart"
+      ]
+     ],
+     [
+      "Kinderwagen",
+      4,
+      [
+       "Stroller",
+       "Pram"
+      ]
+     ],
+     [
+      "Rikscha",
+      4,
+      [
+       "Rickshaw",
+       "E-Rikscha"
+      ]
+     ],
+     [
+      "Gabelstapler",
+      4,
+      [
+       "Forklift"
+      ]
+     ],
+     [
+      "Traktor",
+      4,
+      [
+       "Tractor"
+      ]
+     ],
+     [
+      "Fähre",
+      4,
+      [
+       "Ferry"
+      ]
+     ],
+     [
+      "Flugzeug",
+      4,
+      [
+       "Airplane",
+       "Plane"
+      ]
+     ],
+     [
+      "Kühlbox",
+      4,
+      [
+       "Cool box",
+       "Cooler"
+      ]
+     ],
+     [
+      "Milchpumpe",
+      4,
+      [
+       "Breast pump"
+      ]
+     ],
+     [
+      "Heftmaschine",
+      4,
+      [
+       "Long-arm stapler"
+      ]
+     ],
+     [
+      "Mühle",
+      4,
+      [
+       "Mill",
+       "Getreidemühle"
+      ]
+     ],
+     [
+      "Töpferscheibe",
+      4,
+      [
+       "Pottery wheel"
+      ]
+     ],
+     [
+      "Spinnrad",
+      4,
+      [
+       "Spinning wheel"
+      ]
+     ],
+     [
+      "Webstuhl",
+      4,
+      [
+       "Loom"
+      ]
+     ],
+     [
+      "Mandoline",
+      4,
+      [
+       "Mandolin"
+      ]
+     ],
+     [
+      "Sitar",
+      5,
+      [
+       "E-Sitar"
+      ]
+     ],
+     [
+      "Theremin",
+      5
+     ],
+     [
+      "Hackbrett",
+      5,
+      [
+       "Hammered dulcimer"
+      ]
+     ],
+     [
+      "Kartoffelschäler",
+      5,
+      [
+       "Potato peeler"
+      ]
+     ],
+     [
+      "Seilwinde",
+      5,
+      [
+       "Winch"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+    "de": "Nenne eine Musikerin, einen Musiker oder eine Band von außerhalb der USA mit mindestens 500.000 monatlichen Hörern auf Spotify",
+    "answers": [
+     [
+      "Ed Sheeran",
+      0
+     ],
+     [
+      "Adele",
+      0
+     ],
+     [
+      "The Beatles",
+      0,
+      [
+       "Beatles"
+      ]
+     ],
+     [
+      "Queen",
+      0
+     ],
+     [
+      "Rammstein",
+      0
+     ],
+     [
+      "Dua Lipa",
+      0
+     ],
+     [
+      "Coldplay",
+      0
+     ],
+     [
+      "Harry Styles",
+      0
+     ],
+     [
+      "Helene Fischer",
+      2
+     ],
+     [
+      "Shakira",
+      2
+     ],
+     [
+      "Rihanna",
+      2
+     ],
+     [
+      "Justin Bieber",
+      2,
+      [
+       "Bieber"
+      ]
+     ],
+     [
+      "The Weeknd",
+      2,
+      [
+       "Weeknd"
+      ]
+     ],
+     [
+      "Drake",
+      2
+     ],
+     [
+      "Elton John",
+      2
+     ],
+     [
+      "ABBA",
+      2
+     ],
+     [
+      "The Rolling Stones",
+      2,
+      [
+       "Rolling Stones"
+      ]
+     ],
+     [
+      "Pink Floyd",
+      2
+     ],
+     [
+      "Led Zeppelin",
+      2
+     ],
+     [
+      "AC/DC",
+      2,
+      [
+       "ACDC"
+      ]
+     ],
+     [
+      "Arctic Monkeys",
+      2
+     ],
+     [
+      "Oasis",
+      2
+     ],
+     [
+      "Radiohead",
+      2
+     ],
+     [
+      "Muse",
+      2
+     ],
+     [
+      "Depeche Mode",
+      2
+     ],
+     [
+      "Kraftwerk",
+      2
+     ],
+     [
+      "Scorpions",
+      2
+     ],
+     [
+      "Die Toten Hosen",
+      2,
+      [
+       "Toten Hosen"
+      ]
+     ],
+     [
+      "Die Ärzte",
+      2,
+      [
+       "Die Aerzte",
+       "Ärzte"
+      ]
+     ],
+     [
+      "Herbert Grönemeyer",
+      2,
+      [
+       "Grönemeyer"
+      ]
+     ],
+     [
+      "Peter Fox",
+      2
+     ],
+     [
+      "Apache 207",
+      2
+     ],
+     [
+      "Shirin David",
+      2
+     ],
+     [
+      "Capital Bra",
+      2
+     ],
+     [
+      "Cro",
+      2,
+      [
+       "CRO"
+      ]
+     ],
+     [
+      "Mark Forster",
+      2
+     ],
+     [
+      "Tokio Hotel",
+      2
+     ],
+     [
+      "Robin Schulz",
+      2
+     ],
+     [
+      "Felix Jaehn",
+      2
+     ],
+     [
+      "Avicii",
+      2
+     ],
+     [
+      "David Guetta",
+      2
+     ],
+     [
+      "Calvin Harris",
+      2
+     ],
+     [
+      "Martin Garrix",
+      2
+     ],
+     [
+      "Tiësto",
+      2,
+      [
+       "Tiesto"
+      ]
+     ],
+     [
+      "Bad Bunny",
+      2
+     ],
+     [
+      "Karol G",
+      2
+     ],
+     [
+      "J Balvin",
+      2
+     ],
+     [
+      "Rosalía",
+      2,
+      [
+       "Rosalia"
+      ]
+     ],
+     [
+      "BTS",
+      2
+     ],
+     [
+      "Blackpink",
+      2,
+      [
+       "BLACKPINK"
+      ]
+     ],
+     [
+      "Måneskin",
+      2,
+      [
+       "Maneskin"
+      ]
+     ],
+     [
+      "Stromae",
+      2
+     ],
+     [
+      "Céline Dion",
+      2,
+      [
+       "Celine Dion"
+      ]
+     ],
+     [
+      "Shawn Mendes",
+      2
+     ],
+     [
+      "Lewis Capaldi",
+      2
+     ],
+     [
+      "Sam Smith",
+      2
+     ],
+     [
+      "Ellie Goulding",
+      2
+     ],
+     [
+      "Rita Ora",
+      2
+     ],
+     [
+      "Charli XCX",
+      2
+     ],
+     [
+      "Little Mix",
+      2
+     ],
+     [
+      "One Direction",
+      2
+     ],
+     [
+      "Gorillaz",
+      2
+     ],
+     [
+      "Daft Punk",
+      2
+     ],
+     [
+      "U2",
+      2
+     ],
+     [
+      "Sia",
+      2
+     ],
+     [
+      "Kylie Minogue",
+      2
+     ],
+     [
+      "Tame Impala",
+      2
+     ],
+     [
+      "Lorde",
+      2
+     ],
+     [
+      "Måns Zelmerlöw",
+      3,
+      [
+       "Mans Zelmerlow"
+      ]
+     ],
+     [
+      "Sido",
+      3
+     ],
+     [
+      "Bushido",
+      3
+     ],
+     [
+      "Seeed",
+      3
+     ],
+     [
+      "Wincent Weiss",
+      3
+     ],
+     [
+      "AnnenMayKantereit",
+      3,
+      [
+       "AMK"
+      ]
+     ],
+     [
+      "Kontra K",
+      3
+     ],
+     [
+      "Udo Lindenberg",
+      3
+     ],
+     [
+      "Nena",
+      3
+     ],
+     [
+      "Roland Kaiser",
+      3
+     ],
+     [
+      "Bausa",
+      3
+     ],
+     [
+      "RAF Camora",
+      3
+     ],
+     [
+      "Bonez MC",
+      3
+     ],
+     [
+      "Ski Aggu",
+      3
+     ],
+     [
+      "Badmómzjay",
+      3,
+      [
+       "Badmomzjay"
+      ]
+     ],
+     [
+      "Zartmann",
+      3
+     ],
+     [
+      "Paul Kalkbrenner",
+      3
+     ],
+     [
+      "Alle Farben",
+      3
+     ],
+     [
+      "Topic",
+      3
+     ],
+     [
+      "Purple Disco Machine",
+      3
+     ],
+     [
+      "Fred again..",
+      3,
+      [
+       "Fred again"
+      ]
+     ],
+     [
+      "Raye",
+      3,
+      [
+       "RAYE"
+      ]
+     ],
+     [
+      "Calum Scott",
+      3
+     ],
+     [
+      "Rag'n'Bone Man",
+      3,
+      [
+       "Rag n Bone Man"
+      ]
+     ],
+     [
+      "Bastille",
+      3
+     ],
+     [
+      "Placebo",
+      3
+     ],
+     [
+      "Nightwish",
+      3
+     ],
+     [
+      "Sabaton",
+      3
+     ],
+     [
+      "Ghost",
+      3
+     ],
+     [
+      "Iron Maiden",
+      3
+     ],
+     [
+      "Black Sabbath",
+      3
+     ],
+     [
+      "Deep Purple",
+      3
+     ],
+     [
+      "Within Temptation",
+      3
+     ],
+     [
+      "Aurora",
+      3,
+      [
+       "AURORA"
+      ]
+     ],
+     [
+      "Sigrid",
+      3
+     ],
+     [
+      "Kygo",
+      3
+     ],
+     [
+      "Alan Walker",
+      3
+     ],
+     [
+      "Robyn",
+      3
+     ],
+     [
+      "Roxette",
+      3
+     ],
+     [
+      "a-ha",
+      3,
+      [
+       "A-ha"
+      ]
+     ],
+     [
+      "Christine and the Queens",
+      3
+     ],
+     [
+      "Aya Nakamura",
+      3
+     ],
+     [
+      "Indila",
+      3
+     ],
+     [
+      "Zaz",
+      3
+     ],
+     [
+      "Loreen",
+      3
+     ],
+     [
+      "Nina Chuba",
+      4
+     ],
+     [
+      "Electric Callboy",
+      4,
+      [
+       "Eskimo Callboy"
+      ]
+     ],
+     [
+      "Böhse Onkelz",
+      4,
+      [
+       "Boehse Onkelz"
+      ]
+     ],
+     [
+      "Lindemann",
+      5
+     ],
+     [
+      "Ofenbach",
+      5
+     ],
+     [
+      "Ayliva",
+      4
+     ],
+     [
+      "Kollegah",
+      4
+     ]
+    ]
+   },
+   {
+    "en": "Name a wild animal that lives in cities",
+    "de": "Nenne ein Wildtier, das in Städten lebt",
+    "answers": [
+     [
+      "Taube",
+      0,
+      [
+       "Pigeon",
+       "Stadttaube"
+      ]
+     ],
+     [
+      "Ratte",
+      0,
+      [
+       "Rat",
+       "Wanderratte"
+      ]
+     ],
+     [
+      "Fuchs",
+      0,
+      [
+       "Fox",
+       "Rotfuchs"
+      ]
+     ],
+     [
+      "Waschbär",
+      0,
+      [
+       "Raccoon"
+      ]
+     ],
+     [
+      "Eichhörnchen",
+      0,
+      [
+       "Squirrel"
+      ]
+     ],
+     [
+      "Krähe",
+      0,
+      [
+       "Crow",
+       "Rabenkrähe"
+      ]
+     ],
+     [
+      "Spatz",
+      0,
+      [
+       "Sparrow",
+       "Haussperling"
+      ]
+     ],
+     [
+      "Maus",
+      2,
+      [
+       "Mouse",
+       "Hausmaus"
+      ]
+     ],
+     [
+      "Möwe",
+      2,
+      [
+       "Gull",
+       "Seagull",
+       "Lachmöwe"
+      ]
+     ],
+     [
+      "Igel",
+      2,
+      [
+       "Hedgehog"
+      ]
+     ],
+     [
+      "Steinmarder",
+      2,
+      [
+       "Marten",
+       "Marder"
+      ]
+     ],
+     [
+      "Wildschwein",
+      2,
+      [
+       "Wild boar",
+       "Boar"
+      ]
+     ],
+     [
+      "Kaninchen",
+      2,
+      [
+       "Rabbit",
+       "Wildkaninchen"
+      ]
+     ],
+     [
+      "Amsel",
+      2,
+      [
+       "Blackbird"
+      ]
+     ],
+     [
+      "Kohlmeise",
+      2,
+      [
+       "Great tit",
+       "Meise"
+      ]
+     ],
+     [
+      "Blaumeise",
+      2,
+      [
+       "Blue tit"
+      ]
+     ],
+     [
+      "Star",
+      2,
+      [
+       "Starling"
+      ]
+     ],
+     [
+      "Elster",
+      2,
+      [
+       "Magpie"
+      ]
+     ],
+     [
+      "Dohle",
+      2,
+      [
+       "Jackdaw"
+      ]
+     ],
+     [
+      "Mauersegler",
+      2,
+      [
+       "Swift"
+      ]
+     ],
+     [
+      "Rauchschwalbe",
+      2,
+      [
+       "Swallow",
+       "Schwalbe"
+      ]
+     ],
+     [
+      "Mehlschwalbe",
+      2,
+      [
+       "House martin"
+      ]
+     ],
+     [
+      "Fledermaus",
+      2,
+      [
+       "Bat",
+       "Zwergfledermaus"
+      ]
+     ],
+     [
+      "Stockente",
+      2,
+      [
+       "Mallard",
+       "Ente"
+      ]
+     ],
+     [
+      "Graureiher",
+      2,
+      [
+       "Grey heron",
+       "Reiher"
+      ]
+     ],
+     [
+      "Kanadagans",
+      2,
+      [
+       "Canada goose"
+      ]
+     ],
+     [
+      "Höckerschwan",
+      2,
+      [
+       "Mute swan",
+       "Schwan"
+      ]
+     ],
+     [
+      "Wanderfalke",
+      2,
+      [
+       "Peregrine falcon"
+      ]
+     ],
+     [
+      "Turmfalke",
+      2,
+      [
+       "Kestrel"
+      ]
+     ],
+     [
+      "Kojote",
+      2,
+      [
+       "Coyote"
+      ]
+     ],
+     [
+      "Opossum",
+      2,
+      [
+       "Virginia-Opossum"
+      ]
+     ],
+     [
+      "Affe",
+      2,
+      [
+       "Monkey",
+       "Makake",
+       "Rhesusaffe"
+      ]
+     ],
+     [
+      "Kakerlake",
+      2,
+      [
+       "Cockroach",
+       "Schabe"
+      ]
+     ],
+     [
+      "Rotkehlchen",
+      2,
+      [
+       "Robin"
+      ]
+     ],
+     [
+      "Hausrotschwanz",
+      3,
+      [
+       "Black redstart"
+      ]
+     ],
+     [
+      "Grünfink",
+      3,
+      [
+       "Greenfinch"
+      ]
+     ],
+     [
+      "Buchfink",
+      3,
+      [
+       "Chaffinch"
+      ]
+     ],
+     [
+      "Ringeltaube",
+      3,
+      [
+       "Wood pigeon"
+      ]
+     ],
+     [
+      "Türkentaube",
+      3,
+      [
+       "Collared dove"
+      ]
+     ],
+     [
+      "Halsbandsittich",
+      3,
+      [
+       "Rose-ringed parakeet",
+       "Ring-necked parakeet",
+       "Sittich"
+      ]
+     ],
+     [
+      "Mönchssittich",
+      3,
+      [
+       "Monk parakeet"
+      ]
+     ],
+     [
+      "Nilgans",
+      3,
+      [
+       "Egyptian goose"
+      ]
+     ],
+     [
+      "Kormoran",
+      3,
+      [
+       "Cormorant"
+      ]
+     ],
+     [
+      "Habicht",
+      3,
+      [
+       "Goshawk"
+      ]
+     ],
+     [
+      "Sperber",
+      3,
+      [
+       "Sparrowhawk"
+      ]
+     ],
+     [
+      "Uhu",
+      3,
+      [
+       "Eagle owl"
+      ]
+     ],
+     [
+      "Schleiereule",
+      3,
+      [
+       "Barn owl"
+      ]
+     ],
+     [
+      "Waldkauz",
+      3,
+      [
+       "Tawny owl"
+      ]
+     ],
+     [
+      "Weißstorch",
+      3,
+      [
+       "White stork",
+       "Storch"
+      ]
+     ],
+     [
+      "Biber",
+      3,
+      [
+       "Beaver"
+      ]
+     ],
+     [
+      "Nutria",
+      3,
+      [
+       "Coypu"
+      ]
+     ],
+     [
+      "Bisamratte",
+      3,
+      [
+       "Muskrat"
+      ]
+     ],
+     [
+      "Feldhase",
+      3,
+      [
+       "Hare",
+       "Hase"
+      ]
+     ],
+     [
+      "Reh",
+      3,
+      [
+       "Roe deer"
+      ]
+     ],
+     [
+      "Dachs",
+      3,
+      [
+       "Badger"
+      ]
+     ],
+     [
+      "Iltis",
+      3,
+      [
+       "Polecat"
+      ]
+     ],
+     [
+      "Mauswiesel",
+      3,
+      [
+       "Weasel",
+       "Wiesel"
+      ]
+     ],
+     [
+      "Maulwurf",
+      3,
+      [
+       "Mole"
+      ]
+     ],
+     [
+      "Spitzmaus",
+      3,
+      [
+       "Shrew"
+      ]
+     ],
+     [
+      "Siebenschläfer",
+      3,
+      [
+       "Edible dormouse"
+      ]
+     ],
+     [
+      "Erdkröte",
+      3,
+      [
+       "Common toad",
+       "Kröte"
+      ]
+     ],
+     [
+      "Grasfrosch",
+      3,
+      [
+       "Frog",
+       "Frosch"
+      ]
+     ],
+     [
+      "Ringelnatter",
+      3,
+      [
+       "Grass snake"
+      ]
+     ],
+     [
+      "Mauereidechse",
+      3,
+      [
+       "Wall lizard",
+       "Eidechse"
+      ]
+     ],
+     [
+      "Gecko",
+      3
+     ],
+     [
+      "Leguan",
+      3,
+      [
+       "Iguana"
+      ]
+     ],
+     [
+      "Stinktier",
+      3,
+      [
+       "Skunk"
+      ]
+     ],
+     [
+      "Hirsch",
+      3,
+      [
+       "Deer",
+       "Weißwedelhirsch"
+      ]
+     ],
+     [
+      "Schakal",
+      4,
+      [
+       "Jackal",
+       "Goldschakal"
+      ]
+     ],
+     [
+      "Grauhörnchen",
+      4,
+      [
+       "Grey squirrel"
+      ]
+     ],
+     [
+      "Hyäne",
+      4,
+      [
+       "Hyena",
+       "Tüpfelhyäne"
+      ]
+     ],
+     [
+      "Leopard",
+      4
+     ],
+     [
+      "Languren",
+      4,
+      [
+       "Langur"
+      ]
+     ],
+     [
+      "Pavian",
+      4,
+      [
+       "Baboon"
+      ]
+     ],
+     [
+      "Flughund",
+      4,
+      [
+       "Flying fox",
+       "Fruit bat"
+      ]
+     ],
+     [
+      "Possum",
+      4,
+      [
+       "Fuchskusu",
+       "Brushtail possum"
+      ]
+     ],
+     [
+      "Ibis",
+      4,
+      [
+       "Australian white ibis",
+       "Bin chicken"
+      ]
+     ],
+     [
+      "Kakadu",
+      4,
+      [
+       "Cockatoo",
+       "Gelbhaubenkakadu"
+      ]
+     ],
+     [
+      "Bengalischer Waran",
+      5,
+      [
+       "Monitor lizard",
+       "Waran"
+      ]
+     ],
+     [
+      "Wolf",
+      4
+     ],
+     [
+      "Elch",
+      5,
+      [
+       "Moose"
+      ]
+     ],
+     [
+      "Schwarzbär",
+      4,
+      [
+       "Black bear",
+       "Bär"
+      ]
+     ],
+     [
+      "Eisbär",
+      5,
+      [
+       "Polar bear"
+      ]
+     ],
+     [
+      "Seelöwe",
+      4,
+      [
+       "Sea lion"
+      ]
+     ],
+     [
+      "Hauskrähe",
+      4,
+      [
+       "House crow"
+      ]
+     ],
+     [
+      "Gelbbauch-Schmuckschildkröte",
+      4,
+      [
+       "Red-eared slider",
+       "Schmuckschildkröte"
+      ]
+     ],
+     [
+      "Zauneidechse",
+      4,
+      [
+       "Sand lizard"
+      ]
+     ],
+     [
+      "Kreuzspinne",
+      3,
+      [
+       "Spinne",
+       "Spider"
+      ]
+     ],
+     [
+      "Mauerbiene",
+      4,
+      [
+       "Mason bee"
+      ]
+     ],
+     [
+      "Hornisse",
+      3,
+      [
+       "Hornet"
+      ]
+     ],
+     [
+      "Wespe",
+      3,
+      [
+       "Wasp"
+      ]
+     ],
+     [
+      "Silberfischchen",
+      4,
+      [
+       "Silverfish"
+      ]
+     ],
+     [
+      "Hirschkäfer",
+      5,
+      [
+       "Stag beetle"
+      ]
+     ],
+     [
+      "Mink",
+      4,
+      [
+       "Amerikanischer Nerz",
+       "Nerz"
+      ]
+     ],
+     [
+      "Marderhund",
+      5,
+      [
+       "Raccoon dog"
+      ]
+     ],
+     [
+      "Wasserfledermaus",
+      5,
+      [
+       "Daubenton's bat"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+    "de": "Nenne etwas, das in manchen Ländern legal und in anderen verboten ist (keine Gewalt, kein Missbrauch). Gemeint ist das Verhalten oder die Sache selbst, Gewalttaten zählen nicht.",
+    "answers": [
+     [
+      "Cannabis",
+      0,
+      [
+       "Marihuana",
+       "Marijuana",
+       "Weed",
+       "Gras",
+       "Kiffen"
+      ]
+     ],
+     [
+      "Alkohol",
+      0,
+      [
+       "Alcohol"
+      ]
+     ],
+     [
+      "Glücksspiel",
+      0,
+      [
+       "Gambling",
+       "Casino"
+      ]
+     ],
+     [
+      "Waffenbesitz",
+      0,
+      [
+       "Guns",
+       "Waffen",
+       "Schusswaffen"
+      ]
+     ],
+     [
+      "Gleichgeschlechtliche Ehe",
+      0,
+      [
+       "Ehe für alle",
+       "Same-sex marriage",
+       "Homo-Ehe"
+      ]
+     ],
+     [
+      "Prostitution",
+      0,
+      [
+       "Sexarbeit",
+       "Sex work"
+      ]
+     ],
+     [
+      "Abtreibung",
+      2,
+      [
+       "Abortion",
+       "Schwangerschaftsabbruch"
+      ]
+     ],
+     [
+      "Sterbehilfe",
+      2,
+      [
+       "Euthanasia",
+       "Assisted suicide"
+      ]
+     ],
+     [
+      "Polygamie",
+      2,
+      [
+       "Polygamy",
+       "Mehrehe"
+      ]
+     ],
+     [
+      "Feuerwerk",
+      2,
+      [
+       "Fireworks",
+       "Böller"
+      ]
+     ],
+     [
+      "Kaugummi",
+      2,
+      [
+       "Chewing gum"
+      ]
+     ],
+     [
+      "Rauchen in Restaurants",
+      2,
+      [
+       "Smoking indoors",
+       "Rauchen"
+      ]
+     ],
+     [
+      "E-Zigaretten",
+      2,
+      [
+       "Vapes",
+       "Vaping",
+       "E-Zigarette"
+      ]
+     ],
+     [
+      "Tempo ohne Limit",
+      2,
+      [
+       "Kein Tempolimit",
+       "Autobahn ohne Tempolimit"
+      ]
+     ],
+     [
+      "Rechts abbiegen bei Rot",
+      2,
+      [
+       "Right on red"
+      ]
+     ],
+     [
+      "Pfefferspray",
+      2,
+      [
+       "Pepper spray"
+      ]
+     ],
+     [
+      "Messer tragen",
+      2,
+      [
+       "Messer",
+       "Knives"
+      ]
+     ],
+     [
+      "Drohnen fliegen",
+      2,
+      [
+       "Drones",
+       "Drohne"
+      ]
+     ],
+     [
+      "Leihmutterschaft",
+      2,
+      [
+       "Surrogacy"
+      ]
+     ],
+     [
+      "Eizellspende",
+      2,
+      [
+       "Egg donation"
+      ]
+     ],
+     [
+      "Halten von Wildtieren",
+      2,
+      [
+       "Exotic pets",
+       "Exotische Haustiere"
+      ]
+     ],
+     [
+      "Jagen",
+      2,
+      [
+       "Hunting",
+       "Jagd"
+      ]
+     ],
+     [
+      "Walfang",
+      2,
+      [
+       "Whaling"
+      ]
+     ],
+     [
+      "Stierkampf",
+      2,
+      [
+       "Bullfighting"
+      ]
+     ],
+     [
+      "Kryptowährung",
+      2,
+      [
+       "Crypto",
+       "Bitcoin"
+      ]
+     ],
+     [
+      "Uber",
+      2,
+      [
+       "Ridesharing"
+      ]
+     ],
+     [
+      "Airbnb",
+      3,
+      [
+       "Kurzzeitvermietung",
+       "Short-term rentals"
+      ]
+     ],
+     [
+      "Online-Poker",
+      3,
+      [
+       "Poker"
+      ]
+     ],
+     [
+      "Sportwetten",
+      2,
+      [
+       "Sports betting",
+       "Wetten"
+      ]
+     ],
+     [
+      "Lotterie",
+      3,
+      [
+       "Lottery",
+       "Lotto"
+      ]
+     ],
+     [
+      "Psilocybin",
+      3,
+      [
+       "Zauberpilze",
+       "Magic mushrooms",
+       "Pilze"
+      ]
+     ],
+     [
+      "Kokablätter",
+      3,
+      [
+       "Coca leaves",
+       "Coca"
+      ]
+     ],
+     [
+      "Absinth",
+      3,
+      [
+       "Absinthe"
+      ]
+     ],
+     [
+      "Kinder-Überraschungsei",
+      3,
+      [
+       "Kinder Egg",
+       "Überraschungsei"
+      ]
+     ],
+     [
+      "Rohmilch",
+      3,
+      [
+       "Raw milk",
+       "Rohmilchkäse"
+      ]
+     ],
+     [
+      "Foie gras",
+      3,
+      [
+       "Stopfleber"
+      ]
+     ],
+     [
+      "Haggis",
+      3
+     ],
+     [
+      "Gentechnik",
+      3,
+      [
+       "GMO",
+       "Genmais"
+      ]
+     ],
+     [
+      "Hormonfleisch",
+      3,
+      [
+       "Hormone beef",
+       "Chlorhühnchen"
+      ]
+     ],
+     [
+      "Nacktbaden",
+      3,
+      [
+       "FKK",
+       "Public nudity"
+      ]
+     ],
+     [
+      "Oben ohne",
+      3,
+      [
+       "Topless"
+      ]
+     ],
+     [
+      "Burka tragen",
+      4,
+      [
+       "Burka",
+       "Vollverschleierung",
+       "Niqab"
+      ]
+     ],
+     [
+      "Alkohol in der Öffentlichkeit",
+      3,
+      [
+       "Public drinking",
+       "Wegbier"
+      ]
+     ],
+     [
+      "Jaywalking",
+      3,
+      [
+       "Bei Rot über die Straße",
+       "Über rot gehen"
+      ]
+     ],
+     [
+      "Barfuß Auto fahren",
+      4,
+      [
+       "Driving barefoot"
+      ]
+     ],
+     [
+      "Radarwarner",
+      3,
+      [
+       "Blitzerwarner",
+       "Radar detector"
+      ]
+     ],
+     [
+      "Dashcam",
+      3,
+      [
+       "Dashcams"
+      ]
+     ],
+     [
+      "Kopfhörer beim Radfahren",
+      4,
+      [
+       "Headphones while cycling"
+      ]
+     ],
+     [
+      "Motorrad ohne Helm",
+      3,
+      [
+       "Helmpflicht",
+       "No helmet"
+      ]
+     ],
+     [
+      "Autofahren mit 16",
+      3,
+      [
+       "Driving at 16",
+       "Führerschein mit 16"
+      ]
+     ],
+     [
+      "Wählen mit 16",
+      3,
+      [
+       "Voting at 16"
+      ]
+     ],
+     [
+      "Homeschooling",
+      3,
+      [
+       "Hausunterricht"
+      ]
+     ],
+     [
+      "Sonntagsöffnung",
+      3,
+      [
+       "Shopping on Sunday",
+       "Sonntagsverkauf"
+      ]
+     ],
+     [
+      "Rasenmähen am Sonntag",
+      4,
+      [
+       "Mowing on Sunday"
+      ]
+     ],
+     [
+      "VPN",
+      3,
+      [
+       "VPNs"
+      ]
+     ],
+     [
+      "Facebook",
+      3,
+      [
+       "Social Media"
+      ]
+     ],
+     [
+      "TikTok",
+      3
+     ],
+     [
+      "Google",
+      4
+     ],
+     [
+      "WhatsApp-Anrufe",
+      4,
+      [
+       "WhatsApp"
+      ]
+     ],
+     [
+      "Pornografie",
+      3,
+      [
+       "Porn",
+       "Pornos"
+      ]
+     ],
+     [
+      "Sexspielzeug",
+      4,
+      [
+       "Sex toys"
+      ]
+     ],
+     [
+      "Tattoos",
+      4,
+      [
+       "Tätowierung"
+      ]
+     ],
+     [
+      "Ehe zwischen Cousins",
+      3,
+      [
+       "Cousin marriage"
+      ]
+     ],
+     [
+      "Doppelte Staatsbürgerschaft",
+      3,
+      [
+       "Dual citizenship"
+      ]
+     ],
+     [
+      "Fahrradfahren ohne Helm",
+      4,
+      [
+       "Cycling without helmet"
+      ]
+     ],
+     [
+      "Laserpointer",
+      4,
+      [
+       "Laser pointer"
+      ]
+     ],
+     [
+      "Schwerter",
+      4,
+      [
+       "Swords",
+       "Katana"
+      ]
+     ],
+     [
+      "Armbrust",
+      4,
+      [
+       "Crossbow"
+      ]
+     ],
+     [
+      "Fallschirmspringen vom Gebäude",
+      5,
+      [
+       "BASE jumping",
+       "Base-Jumping"
+      ]
+     ],
+     [
+      "Hausbrauen",
+      4,
+      [
+       "Homebrewing",
+       "Bier brauen"
+      ]
+     ],
+     [
+      "Schnapsbrennen",
+      4,
+      [
+       "Moonshine",
+       "Destillieren"
+      ]
+     ],
+     [
+      "Wildcampen",
+      3,
+      [
+       "Wild camping",
+       "Camping"
+      ]
+     ],
+     [
+      "Lagerfeuer am Strand",
+      4,
+      [
+       "Beach bonfire"
+      ]
+     ],
+     [
+      "Metalldetektor",
+      4,
+      [
+       "Metal detecting",
+       "Sondengehen"
+      ]
+     ],
+     [
+      "Ein Haustier-Waschbär",
+      5,
+      [
+       "Pet raccoon"
+      ]
+     ],
+     [
+      "Hamster als Haustier",
+      4,
+      [
+       "Pet hamster",
+       "Hamster"
+      ]
+     ],
+     [
+      "Frettchen als Haustier",
+      4,
+      [
+       "Pet ferret",
+       "Frettchen"
+      ]
+     ],
+     [
+      "Rauchen unter 21",
+      4,
+      [
+       "Smoking under 21"
+      ]
+     ],
+     [
+      "Trinken ab 16",
+      3,
+      [
+       "Bier ab 16",
+       "Drinking age"
+      ]
+     ],
+     [
+      "Bitcoin-Mining",
+      4,
+      [
+       "Crypto mining"
+      ]
+     ],
+     [
+      "Wäsche draußen aufhängen",
+      5,
+      [
+       "Hanging laundry outside"
+      ]
+     ],
+     [
+      "Tauben füttern",
+      3,
+      [
+       "Feeding pigeons"
+      ]
+     ],
+     [
+      "Graffiti",
+      4,
+      [
+       "Street art"
+      ]
+     ],
+     [
+      "Hunde in Restaurants",
+      4,
+      [
+       "Dogs in restaurants"
+      ]
+     ],
+     [
+      "Schnupftabak",
+      4,
+      [
+       "Snus"
+      ]
+     ],
+     [
+      "Ayahuasca",
+      5
+     ],
+     [
+      "Peyote",
+      5
+     ],
+     [
+      "Khat",
+      5,
+      [
+       "Kat"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a video game franchise with at least three games",
+    "de": "Nenne eine Videospielreihe mit mindestens drei Spielen",
+    "answers": [
+     [
+      "Super Mario",
+      0,
+      [
+       "Mario"
+      ]
+     ],
+     [
+      "Pokémon",
+      0,
+      [
+       "Pokemon"
+      ]
+     ],
+     [
+      "The Legend of Zelda",
+      0,
+      [
+       "Zelda"
+      ]
+     ],
+     [
+      "Call of Duty",
+      0,
+      [
+       "CoD"
+      ]
+     ],
+     [
+      "FIFA",
+      0,
+      [
+       "EA Sports FC",
+       "EA FC"
+      ]
+     ],
+     [
+      "Grand Theft Auto",
+      0,
+      [
+       "GTA"
+      ]
+     ],
+     [
+      "Minecraft",
+      0
+     ],
+     [
+      "Assassin's Creed",
+      2,
+      [
+       "Assassins Creed"
+      ]
+     ],
+     [
+      "Battlefield",
+      2
+     ],
+     [
+      "Halo",
+      2
+     ],
+     [
+      "Sonic",
+      2,
+      [
+       "Sonic the Hedgehog"
+      ]
+     ],
+     [
+      "Final Fantasy",
+      2,
+      [
+       "FF"
+      ]
+     ],
+     [
+      "Resident Evil",
+      2
+     ],
+     [
+      "Tomb Raider",
+      2
+     ],
+     [
+      "Need for Speed",
+      2,
+      [
+       "NFS"
+      ]
+     ],
+     [
+      "Mario Kart",
+      2
+     ],
+     [
+      "Die Sims",
+      2,
+      [
+       "The Sims",
+       "Sims"
+      ]
+     ],
+     [
+      "Far Cry",
+      2
+     ],
+     [
+      "Gears of War",
+      2
+     ],
+     [
+      "God of War",
+      2
+     ],
+     [
+      "The Elder Scrolls",
+      2,
+      [
+       "Elder Scrolls",
+       "Skyrim"
+      ]
+     ],
+     [
+      "Fallout",
+      2
+     ],
+     [
+      "Street Fighter",
+      2
+     ],
+     [
+      "Mortal Kombat",
+      2
+     ],
+     [
+      "Tekken",
+      2
+     ],
+     [
+      "Metal Gear",
+      2,
+      [
+       "Metal Gear Solid"
+      ]
+     ],
+     [
+      "Kingdom Hearts",
+      2
+     ],
+     [
+      "Donkey Kong",
+      2
+     ],
+     [
+      "Kirby",
+      2
+     ],
+     [
+      "Metroid",
+      2
+     ],
+     [
+      "Super Smash Bros.",
+      2,
+      [
+       "Smash Bros",
+       "Smash"
+      ]
+     ],
+     [
+      "Animal Crossing",
+      2
+     ],
+     [
+      "Crash Bandicoot",
+      2,
+      [
+       "Crash"
+      ]
+     ],
+     [
+      "Spyro",
+      2
+     ],
+     [
+      "Ratchet & Clank",
+      2,
+      [
+       "Ratchet and Clank"
+      ]
+     ],
+     [
+      "Uncharted",
+      2
+     ],
+     [
+      "Mass Effect",
+      2
+     ],
+     [
+      "Dragon Age",
+      3
+     ],
+     [
+      "Diablo",
+      2
+     ],
+     [
+      "StarCraft",
+      3
+     ],
+     [
+      "Warcraft",
+      2,
+      [
+       "World of Warcraft"
+      ]
+     ],
+     [
+      "Age of Empires",
+      2
+     ],
+     [
+      "Civilization",
+      2,
+      [
+       "Civ",
+       "Sid Meier's Civilization"
+      ]
+     ],
+     [
+      "Anno",
+      2
+     ],
+     [
+      "Die Siedler",
+      3,
+      [
+       "The Settlers",
+       "Siedler"
+      ]
+     ],
+     [
+      "Gran Turismo",
+      2
+     ],
+     [
+      "Forza",
+      2,
+      [
+       "Forza Motorsport",
+       "Forza Horizon"
+      ]
+     ],
+     [
+      "Tony Hawk's Pro Skater",
+      3,
+      [
+       "Tony Hawk"
+      ]
+     ],
+     [
+      "Guitar Hero",
+      2
+     ],
+     [
+      "SingStar",
+      3
+     ],
+     [
+      "Just Dance",
+      2
+     ],
+     [
+      "Dark Souls",
+      2,
+      [
+       "Souls"
+      ]
+     ],
+     [
+      "Monster Hunter",
+      3
+     ],
+     [
+      "Dragon Quest",
+      3
+     ],
+     [
+      "Persona",
+      3
+     ],
+     [
+      "Fire Emblem",
+      3
+     ],
+     [
+      "Xenoblade",
+      4,
+      [
+       "Xenoblade Chronicles"
+      ]
+     ],
+     [
+      "The Witcher",
+      2,
+      [
+       "Witcher"
+      ]
+     ],
+     [
+      "Borderlands",
+      3
+     ],
+     [
+      "BioShock",
+      3,
+      [
+       "Bioshock"
+      ]
+     ],
+     [
+      "Half-Life",
+      3,
+      [
+       "Half Life"
+      ]
+     ],
+     [
+      "Doom",
+      2,
+      [
+       "DOOM"
+      ]
+     ],
+     [
+      "Wolfenstein",
+      3
+     ],
+     [
+      "Quake",
+      3
+     ],
+     [
+      "Hitman",
+      3
+     ],
+     [
+      "Splinter Cell",
+      3
+     ],
+     [
+      "Prince of Persia",
+      3
+     ],
+     [
+      "Rayman",
+      3
+     ],
+     [
+      "Banjo-Kazooie",
+      4,
+      [
+       "Banjo"
+      ]
+     ],
+     [
+      "Pikmin",
+      3
+     ],
+     [
+      "Mega Man",
+      3,
+      [
+       "Megaman"
+      ]
+     ],
+     [
+      "Castlevania",
+      3
+     ],
+     [
+      "Silent Hill",
+      3
+     ],
+     [
+      "Devil May Cry",
+      3,
+      [
+       "DMC"
+      ]
+     ],
+     [
+      "Yakuza",
+      3,
+      [
+       "Like a Dragon"
+      ]
+     ],
+     [
+      "Saints Row",
+      3
+     ],
+     [
+      "Watch Dogs",
+      3
+     ],
+     [
+      "Just Cause",
+      3
+     ],
+     [
+      "Dead Space",
+      3
+     ],
+     [
+      "Lego Star Wars",
+      3,
+      [
+       "LEGO Star Wars"
+      ]
+     ],
+     [
+      "Professor Layton",
+      4
+     ],
+     [
+      "Ace Attorney",
+      4,
+      [
+       "Phoenix Wright"
+      ]
+     ],
+     [
+      "Harvest Moon",
+      4,
+      [
+       "Story of Seasons"
+      ]
+     ],
+     [
+      "Pro Evolution Soccer",
+      3,
+      [
+       "PES",
+       "eFootball"
+      ]
+     ],
+     [
+      "NBA 2K",
+      3,
+      [
+       "2K"
+      ]
+     ],
+     [
+      "Madden NFL",
+      3,
+      [
+       "Madden"
+      ]
+     ],
+     [
+      "Football Manager",
+      3
+     ],
+     [
+      "Fußball Manager",
+      4,
+      [
+       "Anstoss"
+      ]
+     ],
+     [
+      "Gothic",
+      3
+     ],
+     [
+      "Risen",
+      4
+     ],
+     [
+      "Sacred",
+      4
+     ],
+     [
+      "Crysis",
+      3
+     ],
+     [
+      "Star Fox",
+      4,
+      [
+       "Starfox"
+      ]
+     ],
+     [
+      "F-Zero",
+      4,
+      [
+       "F Zero"
+      ]
+     ],
+     [
+      "Wipeout",
+      4,
+      [
+       "WipEout"
+      ]
+     ],
+     [
+      "Burnout",
+      3
+     ],
+     [
+      "Ridge Racer",
+      4
+     ],
+     [
+      "Colin McRae Rally",
+      4,
+      [
+       "Dirt",
+       "DiRT"
+      ]
+     ],
+     [
+      "Trackmania",
+      4,
+      [
+       "TrackMania"
+      ]
+     ],
+     [
+      "Lemmings",
+      4
+     ],
+     [
+      "Worms",
+      3
+     ],
+     [
+      "Command & Conquer",
+      3,
+      [
+       "C&C",
+       "Command and Conquer"
+      ]
+     ],
+     [
+      "Total War",
+      3
+     ],
+     [
+      "Heroes of Might and Magic",
+      4,
+      [
+       "Heroes"
+      ]
+     ],
+     [
+      "Baldur's Gate",
+      3,
+      [
+       "Baldurs Gate"
+      ]
+     ],
+     [
+      "Divinity",
+      4,
+      [
+       "Divinity Original Sin"
+      ]
+     ],
+     [
+      "Shin Megami Tensei",
+      5,
+      [
+       "SMT"
+      ]
+     ],
+     [
+      "Ys",
+      5
+     ],
+     [
+      "Suikoden",
+      5
+     ],
+     [
+      "Star Ocean",
+      5
+     ],
+     [
+      "Wild Arms",
+      5
+     ],
+     [
+      "Disgaea",
+      5
+     ],
+     [
+      "Danganronpa",
+      4
+     ]
+    ]
+   },
+   {
+    "en": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+    "de": "Nenne ein Lebensmittel, das kleiner als eine Weintraube ist (ein ganzes Stück, nicht klein geschnitten)",
+    "answers": [
+     [
+      "Erbse",
+      0,
+      [
+       "Pea"
+      ]
+     ],
+     [
+      "Reiskorn",
+      0,
+      [
+       "Rice",
+       "Reis"
+      ]
+     ],
+     [
+      "Blaubeere",
+      0,
+      [
+       "Blueberry",
+       "Heidelbeere"
+      ]
+     ],
+     [
+      "Erdnuss",
+      0,
+      [
+       "Peanut"
+      ]
+     ],
+     [
+      "Linse",
+      0,
+      [
+       "Lentil"
+      ]
+     ],
+     [
+      "Maiskorn",
+      0,
+      [
+       "Corn kernel",
+       "Mais"
+      ]
+     ],
+     [
+      "Kichererbse",
+      2,
+      [
+       "Chickpea"
+      ]
+     ],
+     [
+      "Bohne",
+      2,
+      [
+       "Bean",
+       "Kidneybohne"
+      ]
+     ],
+     [
+      "Johannisbeere",
+      2,
+      [
+       "Currant",
+       "Redcurrant"
+      ]
+     ],
+     [
+      "Rosine",
+      2,
+      [
+       "Raisin"
+      ]
+     ],
+     [
+      "Cranberry",
+      2,
+      [
+       "Preiselbeere"
+      ]
+     ],
+     [
+      "Kaffeebohne",
+      2,
+      [
+       "Coffee bean"
+      ]
+     ],
+     [
+      "Haselnuss",
+      2,
+      [
+       "Hazelnut"
+      ]
+     ],
+     [
+      "Mandel",
+      2,
+      [
+       "Almond"
+      ]
+     ],
+     [
+      "Cashew",
+      2,
+      [
+       "Cashewkern"
+      ]
+     ],
+     [
+      "Pistazie",
+      2,
+      [
+       "Pistachio"
+      ]
+     ],
+     [
+      "Sonnenblumenkern",
+      2,
+      [
+       "Sunflower seed"
+      ]
+     ],
+     [
+      "Kürbiskern",
+      2,
+      [
+       "Pumpkin seed"
+      ]
+     ],
+     [
+      "Pinienkern",
+      2,
+      [
+       "Pine nut"
+      ]
+     ],
+     [
+      "Sesamkorn",
+      2,
+      [
+       "Sesame seed",
+       "Sesam"
+      ]
+     ],
+     [
+      "Senfkorn",
+      2,
+      [
+       "Mustard seed"
+      ]
+     ],
+     [
+      "Pfefferkorn",
+      2,
+      [
+       "Peppercorn"
+      ]
+     ],
+     [
+      "Kaper",
+      2,
+      [
+       "Caper",
+       "Kapern"
+      ]
+     ],
+     [
+      "Quinoa",
+      2
+     ],
+     [
+      "Popcorn",
+      2,
+      [
+       "Popcornkorn"
+      ]
+     ],
+     [
+      "Smartie",
+      2,
+      [
+       "Smarties"
+      ]
+     ],
+     [
+      "M&M",
+      2,
+      [
+       "M&Ms",
+       "MnMs"
+      ]
+     ],
+     [
+      "Tic Tac",
+      2,
+      [
+       "TicTac"
+      ]
+     ],
+     [
+      "Gummibärchen",
+      2,
+      [
+       "Gummy bear",
+       "Gummibär"
+      ]
+     ],
+     [
+      "Jelly Belly",
+      3,
+      [
+       "Jelly bean",
+       "Jelly Beans"
+      ]
+     ],
+     [
+      "Streusel",
+      2,
+      [
+       "Sprinkles",
+       "Zuckerstreusel"
+      ]
+     ],
+     [
+      "Schokodrops",
+      3,
+      [
+       "Chocolate chips"
+      ]
+     ],
+     [
+      "Granatapfelkern",
+      2,
+      [
+       "Pomegranate seed"
+      ]
+     ],
+     [
+      "Kaviar",
+      2,
+      [
+       "Caviar",
+       "Fischei"
+      ]
+     ],
+     [
+      "Krabbe",
+      3,
+      [
+       "Shrimp",
+       "Garnele"
+      ]
+     ],
+     [
+      "Nordseekrabbe",
+      3,
+      [
+       "Brown shrimp"
+      ]
+     ],
+     [
+      "Wildreis",
+      3,
+      [
+       "Wild rice"
+      ]
+     ],
+     [
+      "Hirse",
+      3,
+      [
+       "Millet"
+      ]
+     ],
+     [
+      "Couscous",
+      3,
+      [
+       "Couscouskorn"
+      ]
+     ],
+     [
+      "Weizenkorn",
+      3,
+      [
+       "Wheat",
+       "Weizen"
+      ]
+     ],
+     [
+      "Haferflocke",
+      3,
+      [
+       "Oat",
+       "Haferflocken"
+      ]
+     ],
+     [
+      "Gerstenkorn",
+      3,
+      [
+       "Barley",
+       "Graupe"
+      ]
+     ],
+     [
+      "Buchweizen",
+      3,
+      [
+       "Buckwheat"
+      ]
+     ],
+     [
+      "Amaranth",
+      3
+     ],
+     [
+      "Chiasamen",
+      3,
+      [
+       "Chia seed",
+       "Chia"
+      ]
+     ],
+     [
+      "Leinsamen",
+      3,
+      [
+       "Flaxseed",
+       "Leinsamenkorn"
+      ]
+     ],
+     [
+      "Mohn",
+      3,
+      [
+       "Poppy seed",
+       "Mohnsamen"
+      ]
+     ],
+     [
+      "Kümmel",
+      3,
+      [
+       "Caraway"
+      ]
+     ],
+     [
+      "Fenchelsamen",
+      3,
+      [
+       "Fennel seed"
+      ]
+     ],
+     [
+      "Koriandersamen",
+      3,
+      [
+       "Coriander seed"
+      ]
+     ],
+     [
+      "Kardamom",
+      3,
+      [
+       "Cardamom"
+      ]
+     ],
+     [
+      "Nelke",
+      3,
+      [
+       "Clove",
+       "Gewürznelke"
+      ]
+     ],
+     [
+      "Wacholderbeere",
+      3,
+      [
+       "Juniper berry"
+      ]
+     ],
+     [
+      "Piment",
+      3,
+      [
+       "Allspice"
+      ]
+     ],
+     [
+      "Sternanis",
+      4,
+      [
+       "Star anise"
+      ]
+     ],
+     [
+      "Edamame",
+      3,
+      [
+       "Edamamebohne"
+      ]
+     ],
+     [
+      "Mungbohne",
+      3,
+      [
+       "Mung bean"
+      ]
+     ],
+     [
+      "Sojabohne",
+      3,
+      [
+       "Soybean"
+      ]
+     ],
+     [
+      "Kaffeekirsche",
+      4,
+      [
+       "Coffee cherry"
+      ]
+     ],
+     [
+      "Physalis",
+      4,
+      [
+       "Kapstachelbeere"
+      ]
+     ],
+     [
+      "Holunderbeere",
+      3,
+      [
+       "Elderberry"
+      ]
+     ],
+     [
+      "Stachelbeere",
+      4,
+      [
+       "Gooseberry"
+      ]
+     ],
+     [
+      "Brombeere",
+      3,
+      [
+       "Blackberry"
+      ]
+     ],
+     [
+      "Himbeere",
+      3,
+      [
+       "Raspberry"
+      ]
+     ],
+     [
+      "Walderdbeere",
+      3,
+      [
+       "Wild strawberry"
+      ]
+     ],
+     [
+      "Sanddornbeere",
+      4,
+      [
+       "Sea buckthorn"
+      ]
+     ],
+     [
+      "Aroniabeere",
+      4,
+      [
+       "Aronia",
+       "Chokeberry"
+      ]
+     ],
+     [
+      "Goji-Beere",
+      3,
+      [
+       "Goji berry",
+       "Goji"
+      ]
+     ],
+     [
+      "Maulbeere",
+      4,
+      [
+       "Mulberry"
+      ]
+     ],
+     [
+      "Berberitze",
+      4,
+      [
+       "Barberry"
+      ]
+     ],
+     [
+      "Olive",
+      4,
+      [
+       "Kalamata",
+       "Oliven"
+      ]
+     ],
+     [
+      "Schokolinse",
+      3,
+      [
+       "Chocolate lentil"
+      ]
+     ],
+     [
+      "Silberperle",
+      4,
+      [
+       "Silver dragee",
+       "Zuckerperle"
+      ]
+     ],
+     [
+      "Mini-Marshmallow",
+      3,
+      [
+       "Mini marshmallows"
+      ]
+     ],
+     [
+      "Nonpareille",
+      4,
+      [
+       "Nonpareils",
+       "Liebesperlen"
+      ]
+     ],
+     [
+      "Tapiokaperle",
+      3,
+      [
+       "Tapioca pearl",
+       "Boba"
+      ]
+     ],
+     [
+      "Sago",
+      4,
+      [
+       "Sagoperle"
+      ]
+     ],
+     [
+      "Perlgraupe",
+      4,
+      [
+       "Pearl barley"
+      ]
+     ],
+     [
+      "Orzo",
+      4,
+      [
+       "Risoni"
+      ]
+     ],
+     [
+      "Fregola",
+      5
+     ],
+     [
+      "Erdmandel",
+      4,
+      [
+       "Tiger nut"
+      ]
+     ],
+     [
+      "Lupine",
+      4,
+      [
+       "Lupin bean",
+       "Lupinenkern"
+      ]
+     ],
+     [
+      "Kakaonibs",
+      4,
+      [
+       "Cacao nibs"
+      ]
+     ],
+     [
+      "Kakaobohne",
+      4,
+      [
+       "Cocoa bean"
+      ]
+     ],
+     [
+      "Hanfsamen",
+      4,
+      [
+       "Hemp seed"
+      ]
+     ],
+     [
+      "Nigella",
+      5,
+      [
+       "Schwarzkümmel",
+       "Nigella seed"
+      ]
+     ],
+     [
+      "Bockshornklee",
+      5,
+      [
+       "Fenugreek"
+      ]
+     ],
+     [
+      "Anissamen",
+      4,
+      [
+       "Anise seed",
+       "Anis"
+      ]
+     ],
+     [
+      "Dill-Samen",
+      5,
+      [
+       "Dill seed"
+      ]
+     ],
+     [
+      "Selleriesamen",
+      5,
+      [
+       "Celery seed"
+      ]
+     ],
+     [
+      "Ameisenei",
+      5,
+      [
+       "Escamoles"
+      ]
+     ],
+     [
+      "Heuschrecke",
+      4,
+      [
+       "Grasshopper",
+       "Grille"
+      ]
+     ],
+     [
+      "Mehlwurm",
+      4,
+      [
+       "Mealworm"
+      ]
+     ],
+     [
+      "Lachskaviar",
+      4,
+      [
+       "Salmon roe",
+       "Ikura"
+      ]
+     ],
+     [
+      "Fliegende Fische Rogen",
+      5,
+      [
+       "Tobiko"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "fermi": {
+  "questions": [
+   {
+    "q": "Wie viele Wörter werden im Musical „Hamilton“ gesungen und gerappt?",
+    "unit": "Wörter",
+    "answer": 20520,
+    "lead": "Das Cast-Album dauert etwa zweieinhalb Stunden, also grob 140 Minuten, in denen tatsächlich gesungen wird. Wie schnell kommen die Wörter? Es ist größtenteils Rap, also schneller als normales Sprechen, vielleicht 150 Wörter pro Minute.",
+    "source": "FiveThirtyEight cast album word count"
+   },
+   {
+    "q": "Wie viel haben die Menschen in den USA im November und Dezember 2025 im Einzelhandel ausgegeben, also in der Weihnachtseinkaufssaison?",
+    "unit": "US-Dollar",
+    "answer": 972000000000,
+    "lead": "In den USA gibt es rund 130 Millionen Haushalte. Entscheidend ist die Schätzung der durchschnittlichen Ausgaben pro Haushalt. Dazu zählen nicht nur Lebensmittel, Deko und Geschenke, sondern der gesamte Einzelhandel: Drogerien, Elektronik, sogar Firmen, die im Baumarkt einkaufen. Wohlhabende Haushalte ziehen den Schnitt zusätzlich nach oben. Bei 3.000 Dollar pro Haushalt und Monat kommt man für zwei Monate auf 780 Milliarden Dollar.",
+    "source": "NRF holiday sales, Nov-Dec 2025"
+   },
+   {
+    "q": "Wie viele Mini-Babybel-Käse passen in einen MINI Cooper?",
+    "unit": "Babybel",
+    "answer": 73000,
+    "lead": "Ein MINI ist ein kleines Auto, aber randvoll gefüllt, samt Sitzen, kommt man vielleicht auf 2.500 Liter. Ein Babybel ist ein kleiner Puck, etwa 4 cm breit und 2 cm hoch. Dicht gepackt passen rund 40 in einen Liter, mit Lücken eher 25.",
+    "source": "EPA fueleconomy.gov and Bel Group"
+   }
+  ]
+ },
+ "magnitudle": {
+  "rounds": [
+   {
+    "t": {
+     "n": "Cricket-Pitch",
+     "e": "🏏",
+     "i": "mdi:cricket",
+     "h": 1,
+     "m": 20.12,
+     "f": "Der Abstand zwischen den beiden Bowling-Linien eines Cricket-Pitches beträgt genau 20,12 m, das sind 22 Yards."
+    },
+    "r": {
+     "n": "Melbourne Cricket Ground (Spielfeld beim Australian Football)",
+     "e": "🏟️",
+     "i": "mdi:stadium",
+     "h": 1,
+     "m": 160
+    }
+   },
+   {
+    "t": {
+     "n": "Welsh Corgi Pembroke (ausgewachsen)",
+     "e": "🐕",
+     "i": "mdi:dog-side",
+     "h": 0,
+     "m": 0.45598086038832625,
+     "f": "Der kurzbeinige Hütehund aus Wales hat Stehohren und einen langen Rumpf. Schulterhöhe hier: rund 46 cm."
+    },
+    "r": {
+     "n": "Boxer (ausgewachsener Rüde)",
+     "e": "🐶",
+     "i": "uix-solid:dog-breed-terrier",
+     "h": 0,
+     "m": 0.7965092590197512
+    }
+   },
+   {
+    "t": {
+     "n": "Reese's Peanut Butter Cup",
+     "e": "🥜",
+     "i": "iconoven:muffin",
+     "h": 1,
+     "m": 0.0508,
+     "f": "Das amerikanische Schoko-Erdnussbutter-Törtchen misst etwa 5 cm im Durchmesser."
+    },
+    "r": {
+     "n": "Sphynx-Katze (ausgewachsener Kater)",
+     "e": "🐈",
+     "i": "game-icons:cat",
+     "h": 0,
+     "m": 0.3767602593599277
+    }
+   },
+   {
+    "t": {
+     "n": "Erde",
+     "e": "🌍",
+     "i": "mdi:circle",
+     "h": 1,
+     "m": 12756200,
+     "f": "Äquatordurchmesser: 12.756 km."
+    },
+    "r": {
+     "n": "Merkur",
+     "e": "🪨",
+     "i": "mdi:circle",
+     "h": 1,
+     "m": 4879000
+    }
+   },
+   {
+    "t": {
+     "n": "Murmel (Zielmurmel bei Turnieren)",
+     "e": "🔮",
+     "i": "mdi:circle",
+     "h": 1,
+     "m": 0.015875,
+     "f": "Eine Glasmurmel mit farbigem Band im Inneren, in der Größe der Zielmurmel beim US-Murmelturnier: knapp 1,6 cm."
+    },
+    "r": {
+     "n": "Billardkugel (Pool)",
+     "e": "🎱",
+     "i": "mdi:circle",
+     "h": 0,
+     "m": 0.05715
+    }
+   }
+  ]
+ }
+}
