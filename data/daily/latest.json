@@ -1,3506 +1,102 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "wordle": {
-  "word": "guilt",
+  "word": "sleet",
   "lang": "en",
-  "de": "Schuld",
-  "hint": "Das schlechte Gewissen, das einen plagt, wenn man etwas falsch gemacht hat"
+  "de": "Schneeregen",
+  "hint": "Nasses Winterwetter: halb Regen, halb Schnee, manchmal als Graupel"
  },
  "travle": {
-  "from": "Latvia",
-  "to": "Andorra",
-  "de_from": "Lettland",
-  "de_to": "Andorra"
+  "from": "Lebanon",
+  "to": "Italy",
+  "de_from": "Libanon",
+  "de_to": "Italien"
  },
  "krillion": {
-  "day": 165,
+  "day": 166,
   "prompts": [
    {
-    "en": "Name something that is flat and round",
-    "de": "Nenne etwas, das flach und rund ist",
+    "en": "Name a country where bears live in the wild",
+    "de": "Nenne ein Land, in dem Bären in freier Wildbahn leben",
     "answers": [
      [
-      "Pizza",
-      0
-     ],
-     [
-      "Münze",
+      "USA",
       0,
       [
-       "Coin",
-       "Geldstück",
-       "Taler"
+       "Vereinigte Staaten",
+       "United States",
+       "US",
+       "Amerika",
+       "Alaska"
       ]
      ],
      [
-      "CD",
+      "Kanada",
       0,
       [
-       "Compact Disc"
+       "Canada"
       ]
      ],
      [
-      "Pfannkuchen",
+      "Russland",
       0,
       [
-       "Pancake",
-       "Eierkuchen",
-       "Crêpe",
-       "Crepe",
-       "Palatschinke"
-      ]
-     ],
-     [
-      "Teller",
-      0,
-      [
-       "Plate"
-      ]
-     ],
-     [
-      "Frisbee",
-      0,
-      [
-       "Frisbeescheibe",
-       "Wurfscheibe"
-      ]
-     ],
-     [
-      "Schallplatte",
-      0,
-      [
-       "Vinyl",
-       "LP",
-       "Platte",
-       "Record",
-       "Vinylplatte"
-      ]
-     ],
-     [
-      "Keks",
-      2,
-      [
-       "Cookie",
-       "Plätzchen"
-      ]
-     ],
-     [
-      "Untersetzer",
-      2,
-      [
-       "Coaster"
-      ]
-     ],
-     [
-      "Bierdeckel",
-      2,
-      [
-       "Bierfilz"
-      ]
-     ],
-     [
-      "DVD",
-      2
-     ],
-     [
-      "Blu-ray",
-      2,
-      [
-       "Bluray",
-       "Blu-ray Disc"
-      ]
-     ],
-     [
-      "Diskus",
-      2,
-      [
-       "Discus",
-       "Diskusscheibe"
-      ]
-     ],
-     [
-      "Puck",
-      2,
-      [
-       "Eishockeypuck",
-       "Hockey Puck"
-      ]
-     ],
-     [
-      "Medaille",
-      2,
-      [
-       "Medal"
-      ]
-     ],
-     [
-      "Knopf",
-      2,
-      [
-       "Button"
-      ]
-     ],
-     [
-      "Tablette",
-      2,
-      [
-       "Pille",
-       "Pill"
-      ]
-     ],
-     [
-      "Tortilla",
-      2,
-      [
-       "Wrap"
-      ]
-     ],
-     [
-      "Fladenbrot",
-      2,
-      [
-       "Flatbread"
-      ]
-     ],
-     [
-      "Hamburger-Patty",
-      2,
-      [
-       "Patty",
-       "Burger-Patty"
-      ]
-     ],
-     [
-      "Kartoffelchip",
-      2,
-      [
-       "Chip",
-       "Chips",
-       "Potato Chip"
-      ]
-     ],
-     [
-      "Untertasse",
-      2,
-      [
-       "Unterteller",
-       "Saucer"
-      ]
-     ],
-     [
-      "Topfdeckel",
-      2,
-      [
-       "Deckel",
-       "Lid"
-      ]
-     ],
-     [
-      "Dartscheibe",
-      2,
-      [
-       "Dartboard"
-      ]
-     ],
-     [
-      "Zielscheibe",
-      2,
-      [
-       "Target"
-      ]
-     ],
-     [
-      "Gullydeckel",
-      2,
-      [
-       "Gullideckel",
-       "Kanaldeckel",
-       "Manhole Cover"
-      ]
-     ],
-     [
-      "Uhr",
-      2,
-      [
-       "Wanduhr",
-       "Zifferblatt",
-       "Clock"
-      ]
-     ],
-     [
-      "Anstecker",
-      2,
-      [
-       "Ansteckbutton",
-       "Pin"
-      ]
-     ],
-     [
-      "Bratpfanne",
-      2,
-      [
-       "Pfanne",
-       "Pan"
-      ]
-     ],
-     [
-      "Oreo",
-      3
-     ],
-     [
-      "Waffel",
-      3,
-      [
-       "Waffle"
-      ]
-     ],
-     [
-      "Pita",
-      3,
-      [
-       "Pitabrot"
-      ]
-     ],
-     [
-      "Rösti",
-      3
-     ],
-     [
-      "Kartoffelpuffer",
-      3,
-      [
-       "Reibekuchen",
-       "Reiberdatschi"
-      ]
-     ],
-     [
-      "Spiegelei",
-      3,
-      [
-       "Fried Egg"
-      ]
-     ],
-     [
-      "Salamischeibe",
-      3,
-      [
-       "Wurstscheibe",
-       "Salami"
-      ]
-     ],
-     [
-      "Gurkenscheibe",
-      3
-     ],
-     [
-      "Zitronenscheibe",
-      3
-     ],
-     [
-      "Hostie",
-      3,
-      [
-       "Oblate",
-       "Wafer"
-      ]
-     ],
-     [
-      "Lebkuchen",
-      3,
-      [
-       "Elisenlebkuchen"
-      ]
-     ],
-     [
-      "Camembert",
-      3
-     ],
-     [
-      "Gong",
-      3
-     ],
-     [
-      "Tamburin",
-      3,
-      [
-       "Tambourine"
-      ]
-     ],
-     [
-      "Becken",
-      3,
-      [
-       "Cymbal",
-       "Hi-Hat"
-      ]
-     ],
-     [
-      "Pokerchip",
-      3,
-      [
-       "Jeton",
-       "Chip"
-      ]
-     ],
-     [
-      "Damestein",
-      3,
-      [
-       "Spielstein"
-      ]
-     ],
-     [
-      "Lenkrad",
-      3,
-      [
-       "Steering Wheel"
-      ]
-     ],
-     [
-      "Kreissägeblatt",
-      3,
-      [
-       "Sägeblatt",
-       "Saw Blade"
-      ]
-     ],
-     [
-      "Knopfzelle",
-      3,
-      [
-       "Knopfbatterie"
-      ]
-     ],
-     [
-      "Seerosenblatt",
-      3,
-      [
-       "Seerose",
-       "Lily Pad"
-      ]
-     ],
-     [
-      "Trampolin",
-      3,
-      [
-       "Trampoline"
-      ]
-     ],
-     [
-      "Tortenboden",
-      3,
-      [
-       "Kuchenboden"
-      ]
-     ],
-     [
-      "Sticker",
-      3,
-      [
-       "Aufkleber"
-      ]
-     ],
-     [
-      "Amerikaner",
-      4
-     ],
-     [
-      "Florentiner",
-      4
-     ],
-     [
-      "Blini",
-      4
-     ],
-     [
-      "Galette",
-      4
-     ],
-     [
-      "Chapati",
-      4,
-      [
-       "Roti"
-      ]
-     ],
-     [
-      "Papadam",
-      4,
-      [
-       "Poppadom",
-       "Papad"
-      ]
-     ],
-     [
-      "Mühlstein",
-      4,
-      [
-       "Millstone"
-      ]
-     ],
-     [
-      "Schleifscheibe",
-      4,
-      [
-       "Trennscheibe"
-      ]
-     ],
-     [
-      "Plattenteller",
-      4,
-      [
-       "Turntable"
-      ]
-     ],
-     [
-      "Petrischale",
-      4,
-      [
-       "Petri Dish"
-      ]
-     ],
-     [
-      "Pizzastein",
-      4
-     ],
-     [
-      "Mond",
-      4,
-      [
-       "Vollmond",
-       "Moon"
-      ]
-     ],
-     [
-      "Fliegende Untertasse",
-      4,
-      [
-       "Ufo",
-       "UFO"
-      ]
-     ],
-     [
-      "Plattfisch",
-      5,
-      [
-       "Flatfish"
-      ]
-     ],
-     [
-      "Sanddollar",
-      5,
-      [
-       "Sand Dollar"
-      ]
-     ],
-     [
-      "Flohhüpfen",
-      5,
-      [
-       "Tiddlywinks"
-      ]
-     ],
-     [
-      "Dosa",
-      5
-     ],
-     [
-      "Injera",
-      5
-     ]
-    ]
-   },
-   {
-    "en": "Name a sign or symptom of pregnancy",
-    "de": "Nenne ein Anzeichen oder Symptom einer Schwangerschaft",
-    "answers": [
-     [
-      "Übelkeit",
-      0,
-      [
-       "Morgenübelkeit",
-       "Nausea",
-       "Morning Sickness",
-       "Schwangerschaftsübelkeit"
-      ]
-     ],
-     [
-      "Ausbleibende Periode",
-      0,
-      [
-       "Periode bleibt aus",
-       "keine Periode",
-       "Missed Period",
-       "Ausbleiben der Regel",
-       "Regel bleibt aus"
-      ]
-     ],
-     [
-      "Babybauch",
-      0,
-      [
-       "Bauch wächst",
-       "dicker Bauch",
-       "Babybump",
-       "Bump"
-      ]
-     ],
-     [
-      "Heißhunger",
-      0,
-      [
-       "Gelüste",
-       "Cravings",
-       "Heißhungerattacken"
-      ]
-     ],
-     [
-      "Erbrechen",
-      0,
-      [
-       "Vomiting",
-       "Übergeben"
-      ]
-     ],
-     [
-      "Müdigkeit",
-      0,
-      [
-       "Erschöpfung",
-       "Fatigue",
-       "Tiredness"
-      ]
-     ],
-     [
-      "Brustspannen",
-      2,
-      [
-       "empfindliche Brüste",
-       "Brustschmerzen",
-       "Sore Breasts",
-       "spannende Brüste"
-      ]
-     ],
-     [
-      "Größere Brüste",
-      2,
-      [
-       "Brustwachstum",
-       "Breast Growth"
-      ]
-     ],
-     [
-      "Häufiger Harndrang",
-      2,
-      [
-       "häufiges Wasserlassen",
-       "Frequent Urination",
-       "ständig aufs Klo"
-      ]
-     ],
-     [
-      "Stimmungsschwankungen",
-      2,
-      [
-       "Mood Swings",
-       "Launen"
-      ]
-     ],
-     [
-      "Rückenschmerzen",
-      2,
-      [
-       "Back Pain"
-      ]
-     ],
-     [
-      "Gewichtszunahme",
-      2,
-      [
-       "Weight Gain",
-       "Zunehmen"
-      ]
-     ],
-     [
-      "Geschwollene Füße",
-      2,
-      [
-       "Wassereinlagerungen",
-       "Ödeme",
-       "Swollen Feet",
-       "geschwollene Knöchel"
-      ]
-     ],
-     [
-      "Sodbrennen",
-      2,
-      [
-       "Heartburn"
-      ]
-     ],
-     [
-      "Verstopfung",
-      2,
-      [
-       "Constipation"
-      ]
-     ],
-     [
-      "Kindsbewegungen",
-      2,
-      [
-       "Tritte",
-       "Baby tritt",
-       "Kicking",
-       "Kicks"
-      ]
-     ],
-     [
-      "Schwangerschaftsstreifen",
-      2,
-      [
-       "Dehnungsstreifen",
-       "Stretch Marks"
-      ]
-     ],
-     [
-      "Positiver Schwangerschaftstest",
-      2,
-      [
-       "positiver Test",
-       "Positive Test"
-      ]
-     ],
-     [
-      "Kopfschmerzen",
-      2,
-      [
-       "Headache"
-      ]
-     ],
-     [
-      "Schwindel",
-      2,
-      [
-       "Dizziness",
-       "Schwindelgefühl"
-      ]
-     ],
-     [
-      "Geruchsempfindlichkeit",
-      2,
-      [
-       "empfindlicher Geruchssinn",
-       "Smell Sensitivity"
-      ]
-     ],
-     [
-      "Abneigung gegen Essen",
-      2,
-      [
-       "Ekel vor Speisen",
-       "Food Aversion"
-      ]
-     ],
-     [
-      "Blähungen",
-      2,
-      [
-       "Bloating",
-       "Völlegefühl"
-      ]
-     ],
-     [
-      "Unterleibsziehen",
-      2,
-      [
-       "Ziehen im Unterleib",
-       "Unterleibskrämpfe",
-       "Cramps"
-      ]
-     ],
-     [
-      "Schlafstörungen",
-      2,
-      [
-       "Schlaflosigkeit",
-       "Insomnia"
-      ]
-     ],
-     [
-      "Wehen",
-      2,
-      [
-       "Contractions"
-      ]
-     ],
-     [
-      "Mehr Hunger",
-      2,
-      [
-       "Hunger",
-       "vermehrter Appetit",
-       "Appetite"
-      ]
-     ],
-     [
-      "Einnistungsblutung",
-      3,
-      [
-       "leichte Blutung",
-       "Schmierblutung",
-       "Spotting"
-      ]
-     ],
-     [
-      "Dunklere Brustwarzen",
-      3,
-      [
-       "dunklere Vorhöfe"
-      ]
-     ],
-     [
-      "Kurzatmigkeit",
-      3,
-      [
-       "Atemnot",
-       "Shortness of Breath"
-      ]
-     ],
-     [
-      "Ausfluss",
-      3,
-      [
-       "Discharge"
-      ]
-     ],
-     [
-      "Wadenkrämpfe",
-      3,
-      [
-       "Beinkrämpfe",
-       "Leg Cramps"
-      ]
-     ],
-     [
-      "Übungswehen",
-      3,
-      [
-       "Braxton-Hicks",
-       "Vorwehen"
-      ]
-     ],
-     [
-      "Krampfadern",
-      3,
-      [
-       "Varicose Veins"
-      ]
-     ],
-     [
-      "Hämorrhoiden",
-      3,
-      [
-       "Hemorrhoids"
-      ]
-     ],
-     [
-      "Pickel",
-      3,
-      [
-       "Akne",
-       "Unreine Haut",
-       "Acne"
-      ]
-     ],
-     [
-      "Strahlender Teint",
-      3,
-      [
-       "Glow",
-       "Pregnancy Glow",
-       "Schwangerschaftsglow"
-      ]
-     ],
-     [
-      "Herzrasen",
-      3,
-      [
-       "erhöhter Puls",
-       "Herzklopfen"
-      ]
-     ],
-     [
-      "Gereiztheit",
-      3,
-      [
-       "Reizbarkeit"
-      ]
-     ],
-     [
-      "Weinerlichkeit",
-      3,
-      [
-       "Emotionalität",
-       "nah am Wasser gebaut"
-      ]
-     ],
-     [
-      "Vergesslichkeit",
-      3,
-      [
-       "Schwangerschaftsdemenz",
-       "Baby Brain",
-       "Mommy Brain"
-      ]
-     ],
-     [
-      "Nestbautrieb",
-      3,
-      [
-       "Nesting"
-      ]
-     ],
-     [
-      "Durst",
-      3
-     ],
-     [
-      "Kreislaufprobleme",
-      3,
-      [
-       "Ohnmacht",
-       "niedriger Blutdruck"
-      ]
-     ],
-     [
-      "Hüftschmerzen",
-      3
-     ],
-     [
-      "Blasensprung",
-      3,
-      [
-       "Fruchtblase platzt",
-       "Fruchtwasser",
-       "Water Breaking"
-      ]
-     ],
-     [
-      "Linea nigra",
-      4,
-      [
-       "dunkle Linie am Bauch"
-      ]
-     ],
-     [
-      "Schwangerschaftsmaske",
-      4,
-      [
-       "Melasma",
-       "Chloasma"
-      ]
-     ],
-     [
-      "Erhöhte Basaltemperatur",
-      4,
-      [
-       "erhöhte Körpertemperatur"
-      ]
-     ],
-     [
-      "Metallischer Geschmack",
-      4,
-      [
-       "Metallgeschmack"
-      ]
-     ],
-     [
-      "Vermehrter Speichelfluss",
-      4,
-      [
-       "Ptyalismus",
-       "Hypersalivation"
-      ]
-     ],
-     [
-      "Nasenbluten",
-      4,
-      [
-       "Nosebleeds"
-      ]
-     ],
-     [
-      "Schwangerschaftsschnupfen",
-      4,
-      [
-       "verstopfte Nase"
-      ]
-     ],
-     [
-      "Zahnfleischbluten",
-      4,
-      [
-       "Bleeding Gums"
-      ]
-     ],
-     [
-      "Symphysenlockerung",
-      4,
-      [
-       "Beckenschmerzen",
-       "Pelvic Pain"
-      ]
-     ],
-     [
-      "Ischiasschmerzen",
-      4,
-      [
-       "Ischias",
-       "Sciatica"
-      ]
-     ],
-     [
-      "Volleres Haar",
-      4,
-      [
-       "dichtere Haare"
-      ]
-     ],
-     [
-      "Schwangerschaftsdiabetes",
-      4,
-      [
-       "Gestationsdiabetes"
-      ]
-     ],
-     [
-      "Anämie",
-      4,
-      [
-       "Blutarmut",
-       "Eisenmangel"
-      ]
-     ],
-     [
-      "Ausgestülpter Bauchnabel",
-      4,
-      [
-       "Nabel stülpt sich aus"
-      ]
-     ],
-     [
-      "Erhöhtes hCG",
-      4,
-      [
-       "hCG",
-       "Schwangerschaftshormon"
-      ]
-     ],
-     [
-      "Vormilch",
-      4,
-      [
-       "Kolostrum",
-       "Colostrum",
-       "Milchfluss"
-      ]
-     ],
-     [
-      "Rippenschmerzen",
-      4
-     ],
-     [
-      "Schleimpfropf",
-      4,
-      [
-       "Mucus Plug"
-      ]
-     ],
-     [
-      "Karpaltunnelsyndrom",
-      5,
-      [
-       "Carpal Tunnel"
-      ]
-     ],
-     [
-      "Restless Legs",
-      5,
-      [
-       "unruhige Beine"
-      ]
-     ],
-     [
-      "Pica",
-      5,
-      [
-       "Lust auf Erde",
-       "Lust auf Kreide"
-      ]
-     ],
-     [
-      "Präeklampsie",
-      5,
-      [
-       "Schwangerschaftsvergiftung",
-       "Preeclampsia"
-      ]
-     ],
-     [
-      "Schwangerschaftscholestase",
-      5,
-      [
-       "Juckreiz",
-       "Itching"
-      ]
-     ],
-     [
-      "Hyperemesis gravidarum",
-      5,
-      [
-       "Hyperemesis"
-      ]
-     ]
-    ]
-   },
-   {
-    "en": "Name a word for a piece of something (like “slice”, single words only)",
-    "de": "Nenne ein Wort für ein Stück von etwas (wie „Scheibe“, nur einzelne Wörter)",
-    "answers": [
-     [
-      "Scheibe",
-      0,
-      [
-       "Slice"
-      ]
-     ],
-     [
-      "Stück",
-      0,
-      [
-       "Piece",
-       "Stückchen"
-      ]
-     ],
-     [
-      "Teil",
-      0,
-      [
-       "Part"
-      ]
-     ],
-     [
-      "Krümel",
-      0,
-      [
-       "Crumb"
-      ]
-     ],
-     [
-      "Brocken",
-      0,
-      [
-       "Chunk"
-      ]
-     ],
-     [
-      "Splitter",
-      0,
-      [
-       "Splinter"
-      ]
-     ],
-     [
-      "Fetzen",
-      2,
-      [
-       "Shred",
-       "Scrap"
-      ]
-     ],
-     [
-      "Bissen",
-      2,
-      [
-       "Bite"
-      ]
-     ],
-     [
-      "Happen",
-      2,
-      [
-       "Morsel"
-      ]
-     ],
-     [
-      "Portion",
-      2,
-      [
-       "Serving"
-      ]
-     ],
-     [
-      "Anteil",
-      2,
-      [
-       "Share"
-      ]
-     ],
-     [
-      "Segment",
-      2
-     ],
-     [
-      "Fragment",
-      2
-     ],
-     [
-      "Abschnitt",
-      2,
-      [
-       "Section"
-      ]
-     ],
-     [
-      "Würfel",
-      2,
-      [
-       "Cube"
-      ]
-     ],
-     [
-      "Streifen",
-      2,
-      [
-       "Strip"
-      ]
-     ],
-     [
-      "Flocke",
-      2,
-      [
-       "Flake"
-      ]
-     ],
-     [
-      "Klumpen",
-      2,
-      [
-       "Lump"
-      ]
-     ],
-     [
-      "Tropfen",
-      2,
-      [
-       "Drop"
-      ]
-     ],
-     [
-      "Prise",
-      2,
-      [
-       "Pinch"
-      ]
-     ],
-     [
-      "Schnipsel",
-      2,
-      [
-       "Snippet",
-       "Schnippel"
-      ]
-     ],
-     [
-      "Schnitte",
-      2
-     ],
-     [
-      "Riegel",
-      2,
-      [
-       "Bar"
-      ]
-     ],
-     [
-      "Rest",
-      2,
-      [
-       "Remnant",
-       "Leftover"
-      ]
-     ],
-     [
-      "Hälfte",
-      2,
-      [
-       "Half"
-      ]
-     ],
-     [
-      "Viertel",
-      2,
-      [
-       "Quarter"
-      ]
-     ],
-     [
-      "Bruchteil",
-      2,
-      [
-       "Fraction"
-      ]
-     ],
-     [
-      "Scherbe",
-      2,
-      [
-       "Shard"
-      ]
-     ],
-     [
-      "Bisschen",
-      2,
-      [
-       "Bit"
-      ]
-     ],
-     [
-      "Ecke",
-      2,
-      [
-       "Corner"
-      ]
-     ],
-     [
-      "Keil",
-      3,
-      [
-       "Wedge"
-      ]
-     ],
-     [
-      "Spalte",
-      3,
-      [
-       "Apfelspalte"
-      ]
-     ],
-     [
-      "Schnitz",
-      3,
-      [
-       "Schnitzel"
-      ]
-     ],
-     [
-      "Rippe",
-      3,
-      [
-       "Schokorippe"
-      ]
-     ],
-     [
-      "Zipfel",
-      3
-     ],
-     [
-      "Körnchen",
-      3,
-      [
-       "Korn",
-       "Grain"
-      ]
-     ],
-     [
-      "Krume",
-      3
-     ],
-     [
-      "Brösel",
-      3,
-      [
-       "Bröckchen"
-      ]
-     ],
-     [
-      "Flicken",
-      3,
-      [
-       "Patch"
-      ]
-     ],
-     [
-      "Stummel",
-      3,
-      [
-       "Stub"
-      ]
-     ],
-     [
-      "Stumpf",
-      3,
-      [
-       "Stump"
-      ]
-     ],
-     [
-      "Überbleibsel",
-      3
-     ],
-     [
-      "Drittel",
-      3,
-      [
-       "Third"
-      ]
-     ],
-     [
-      "Bruchstück",
-      3
-     ],
-     [
-      "Span",
-      3,
-      [
-       "Shaving",
-       "Holzspan"
-      ]
-     ],
-     [
-      "Kapitel",
-      3,
-      [
-       "Chapter"
-      ]
-     ],
-     [
-      "Auszug",
-      3,
-      [
-       "Excerpt"
-      ]
-     ],
-     [
-      "Ausschnitt",
-      3,
-      [
-       "Clip"
-      ]
-     ],
-     [
-      "Glied",
-      3,
-      [
-       "Link",
-       "Kettenglied"
-      ]
-     ],
-     [
-      "Element",
-      3
-     ],
-     [
-      "Baustein",
-      3
-     ],
-     [
-      "Stange",
-      3,
-      [
-       "Stick"
-      ]
-     ],
-     [
-      "Block",
-      3
-     ],
-     [
-      "Klotz",
-      3
-     ],
-     [
-      "Häppchen",
-      3,
-      [
-       "Snack"
-      ]
-     ],
-     [
-      "Schicht",
-      3,
-      [
-       "Layer"
-      ]
-     ],
-     [
-      "Lage",
-      3
-     ],
-     [
-      "Blatt",
-      3,
-      [
-       "Sheet"
-      ]
-     ],
-     [
-      "Faden",
-      3,
-      [
-       "Thread"
-      ]
-     ],
-     [
-      "Faser",
-      3,
-      [
-       "Fiber"
-      ]
-     ],
-     [
-      "Strähne",
-      3,
-      [
-       "Strand"
-      ]
-     ],
-     [
-      "Partikel",
-      3,
-      [
-       "Particle"
-      ]
-     ],
-     [
-      "Schluck",
-      3,
-      [
-       "Sip",
-       "Gulp"
-      ]
-     ],
-     [
-      "Handvoll",
-      3,
-      [
-       "Handful"
-      ]
-     ],
-     [
-      "Spritzer",
-      3,
-      [
-       "Splash",
-       "Dash"
-      ]
-     ],
-     [
-      "Schuss",
-      3
-     ],
-     [
-      "Kugel",
-      3,
-      [
-       "Scoop",
-       "Eiskugel"
-      ]
-     ],
-     [
-      "Klacks",
-      3,
-      [
-       "Dollop",
-       "Klecks"
-      ]
-     ],
-     [
-      "Ration",
-      3
-     ],
-     [
-      "Teilstück",
-      3
-     ],
-     [
-      "Kanten",
-      4,
-      [
-       "Knust",
-       "Knäppchen",
-       "Scherzl"
-      ]
-     ],
-     [
-      "Fitzel",
-      4,
-      [
-       "Fitzelchen"
-      ]
-     ],
-     [
-      "Tranche",
-      4
-     ],
-     [
-      "Parzelle",
-      4,
-      [
-       "Plot"
-      ]
-     ],
-     [
-      "Passage",
-      4
-     ],
-     [
-      "Komponente",
-      4,
-      [
-       "Component"
-      ]
-     ],
-     [
-      "Modul",
-      4,
-      [
-       "Module"
-      ]
-     ],
-     [
-      "Barren",
-      4,
-      [
-       "Ingot"
-      ]
-     ],
-     [
-      "Nugget",
-      4
-     ],
-     [
-      "Scholle",
-      4,
-      [
-       "Clod"
-      ]
-     ],
-     [
-      "Batzen",
-      4
-     ],
-     [
-      "Filet",
-      4
-     ],
-     [
-      "Lamelle",
-      4
-     ],
-     [
-      "Bogen",
-      4
-     ],
-     [
-      "Strang",
-      4
-     ],
-     [
-      "Büschel",
-      4,
-      [
-       "Tuft"
-      ]
-     ],
-     [
-      "Quäntchen",
-      4
-     ],
-     [
-      "Mundvoll",
-      4,
-      [
-       "Mouthful"
-      ]
-     ],
-     [
-      "Hauch",
-      4,
-      [
-       "Touch"
-      ]
-     ],
-     [
-      "Tupfer",
-      4,
-      [
-       "Dab"
-      ]
-     ],
-     [
-      "Scheit",
-      4,
-      [
-       "Holzscheit",
-       "Log"
-      ]
-     ],
-     [
-      "Sektor",
-      4,
-      [
-       "Sector"
-      ]
-     ],
-     [
-      "Sequenz",
-      4,
-      [
-       "Sequence"
-      ]
-     ],
-     [
-      "Spreißel",
-      5,
-      [
-       "Spreissel"
-      ]
-     ],
-     [
-      "Schiefer",
-      5
-     ],
-     [
-      "Trumm",
-      5,
-      [
-       "Trümmer"
-      ]
-     ]
-    ]
-   },
-   {
-    "en": "Name something a social media app lets you do to someone else's post or account (like follow it)",
-    "de": "Nenne etwas, das man in einer Social-Media-App mit dem Beitrag oder Profil einer anderen Person machen kann (wie folgen)",
-    "answers": [
-     [
-      "Liken",
-      0,
-      [
-       "Like",
-       "Gefällt mir",
-       "Herz geben",
-       "Mögen",
-       "Herzen"
-      ]
-     ],
-     [
-      "Kommentieren",
-      0,
-      [
-       "Comment",
-       "Kommentar schreiben"
-      ]
-     ],
-     [
-      "Teilen",
-      0,
-      [
-       "Share"
-      ]
-     ],
-     [
-      "Folgen",
-      0,
-      [
-       "Follow"
-      ]
-     ],
-     [
-      "Blockieren",
-      0,
-      [
-       "Block",
-       "Sperren"
-      ]
-     ],
-     [
-      "Melden",
-      0,
-      [
-       "Report"
-      ]
-     ],
-     [
-      "Speichern",
-      0,
-      [
-       "Save",
-       "Bookmark",
-       "Merken",
-       "Lesezeichen"
-      ]
-     ],
-     [
-      "Entfolgen",
-      2,
-      [
-       "Unfollow",
-       "nicht mehr folgen",
-       "Deabonnieren"
-      ]
-     ],
-     [
-      "Stummschalten",
-      2,
-      [
-       "Mute"
-      ]
-     ],
-     [
-      "Reposten",
-      2,
-      [
-       "Repost",
-       "Retweet",
-       "Rebloggen",
-       "Reblog",
-       "Retweeten"
-      ]
-     ],
-     [
-      "Zitieren",
-      2,
-      [
-       "Quote",
-       "Quote-Tweet",
-       "Zitat-Post"
-      ]
-     ],
-     [
-      "Markieren",
-      2,
-      [
-       "Tag",
-       "Taggen",
-       "Verlinken"
-      ]
-     ],
-     [
-      "Erwähnen",
-      2,
-      [
-       "Mention",
-       "@-Erwähnung"
-      ]
-     ],
-     [
-      "Nachricht senden",
-      2,
-      [
-       "DM",
-       "Message",
-       "Direktnachricht",
-       "Anschreiben"
-      ]
-     ],
-     [
-      "Antworten",
-      2,
-      [
-       "Reply"
-      ]
-     ],
-     [
-      "Abonnieren",
-      2,
-      [
-       "Subscribe",
-       "Abo"
-      ]
-     ],
-     [
-      "Reagieren",
-      2,
-      [
-       "React",
-       "Emoji-Reaktion",
-       "Reaktion"
-      ]
-     ],
-     [
-      "Freundschaftsanfrage senden",
-      2,
-      [
-       "Befreunden",
-       "Add Friend",
-       "Hinzufügen",
-       "Freund hinzufügen"
-      ]
-     ],
-     [
-      "Entfreunden",
-      2,
-      [
-       "Unfriend",
-       "Freundschaft beenden"
-      ]
-     ],
-     [
-      "Weiterleiten",
-      3,
-      [
-       "Forward"
-      ]
-     ],
-     [
-      "Dislike",
-      3,
-      [
-       "Daumen runter",
-       "Gefällt mir nicht"
-      ]
-     ],
-     [
-      "Downvote",
-      3,
-      [
-       "Runtervoten"
-      ]
-     ],
-     [
-      "Upvote",
-      3,
-      [
-       "Hochvoten"
-      ]
-     ],
-     [
-      "Remixen",
-      3,
-      [
-       "Remix"
-      ]
-     ],
-     [
-      "Duett",
-      3,
-      [
-       "Duet"
-      ]
-     ],
-     [
-      "Screenshot machen",
-      3,
-      [
-       "Screenshot"
-      ]
-     ],
-     [
-      "Herunterladen",
-      3,
-      [
-       "Download"
-      ]
-     ],
-     [
-      "Link kopieren",
-      3,
-      [
-       "Copy Link"
-      ]
-     ],
-     [
-      "Ausblenden",
-      3,
-      [
-       "Verbergen",
-       "Hide"
-      ]
-     ],
-     [
-      "Favorisieren",
-      3,
-      [
-       "Favorite",
-       "Favorit",
-       "Fav"
-      ]
-     ],
-     [
-      "Benachrichtigungen aktivieren",
-      3,
-      [
-       "Glocke",
-       "Notify",
-       "Notifications on"
-      ]
-     ],
-     [
-      "Zur Story hinzufügen",
-      3,
-      [
-       "In Story teilen",
-       "Add to Story"
-      ]
-     ],
-     [
-      "Pinnen",
-      3,
-      [
-       "Pin"
-      ]
-     ],
-     [
-      "Bewerten",
-      3,
-      [
-       "Rate",
-       "Rating"
-      ]
-     ],
-     [
-      "Vernetzen",
-      3,
-      [
-       "Connect",
-       "Kontakt hinzufügen"
-      ]
-     ],
-     [
-      "Ignorieren",
-      3,
-      [
-       "Ignore"
-      ]
-     ],
-     [
-      "Profil ansehen",
-      3,
-      [
-       "Anschauen",
-       "View",
-       "Ansehen"
-      ]
-     ],
-     [
-      "Like zurücknehmen",
-      3,
-      [
-       "Unlike",
-       "Entliken"
-      ]
-     ],
-     [
-      "Swipen",
-      3,
-      [
-       "Wischen",
-       "Swipe"
-      ]
-     ],
-     [
-      "Anstupsen",
-      4,
-      [
-       "Poke",
-       "Anstoßen"
-      ]
-     ],
-     [
-      "Stitch",
-      4
-     ],
-     [
-      "Einbetten",
-      4,
-      [
-       "Embed"
-      ]
-     ],
-     [
-      "Nicht interessiert",
-      4,
-      [
-       "Not Interested",
-       "Weniger davon"
-      ]
-     ],
-     [
-      "Einschränken",
-      4,
-      [
-       "Restrict"
-      ]
-     ],
-     [
-      "Enge Freunde",
-      4,
-      [
-       "Close Friends",
-       "Zu engen Freunden hinzufügen"
-      ]
-     ],
-     [
-      "Übersetzen",
-      4,
-      [
-       "Translate"
-      ]
-     ],
-     [
-      "Trinkgeld geben",
-      4,
-      [
-       "Tip",
-       "Spenden",
-       "Tippen"
-      ]
-     ],
-     [
-      "Geschenk senden",
-      4,
-      [
-       "Gifts",
-       "Gift",
-       "TikTok-Geschenk"
-      ]
-     ],
-     [
-      "Zur Liste hinzufügen",
-      4,
-      [
-       "Liste",
-       "Add to List"
-      ]
-     ],
-     [
-      "Zur Sammlung hinzufügen",
-      4,
-      [
-       "Collection",
-       "Sammlung"
-      ]
-     ],
-     [
-      "Empfehlen",
-      4,
-      [
-       "Recommend"
-      ]
-     ],
-     [
-      "Kanal beitreten",
-      4,
-      [
-       "Join",
-       "Mitglied werden",
-       "Kanalmitgliedschaft"
-      ]
-     ],
-     [
-      "Super Like",
-      4,
-      [
-       "Superlike"
-      ]
-     ],
-     [
-      "Matchen",
-      4,
-      [
-       "Match"
-      ]
-     ],
-     [
-      "Videoantwort",
-      4,
-      [
-       "Mit Video antworten"
-      ]
-     ],
-     [
-      "Später ansehen",
-      4,
-      [
-       "Watch Later"
-      ]
-     ],
-     [
-      "Zur Playlist hinzufügen",
-      4,
-      [
-       "Add to Playlist",
-       "Playlist"
-      ]
-     ],
-     [
-      "Fan werden",
-      4,
-      [
-       "Fan"
-      ]
-     ],
-     [
-      "Teilnehmen",
-      4,
-      [
-       "Live beitreten"
-      ]
-     ],
-     [
-      "Snoozen",
-      5,
-      [
-       "Snooze",
-       "Schlummern",
-       "30 Tage pausieren"
-      ]
-     ],
-     [
-      "Community Note",
-      5,
-      [
-       "Kontext hinzufügen",
-       "Community Notes"
-      ]
-     ],
-     [
-      "Super Thanks",
-      5,
-      [
-       "Super Chat"
-      ]
-     ],
-     [
-      "Kenntnisse bestätigen",
-      5,
-      [
-       "Endorse",
-       "Bestätigen"
-      ]
-     ],
-     [
-      "Kollab-Anfrage",
-      5,
-      [
-       "Collab",
-       "Collab-Anfrage",
-       "Mitwirkenden einladen"
-      ]
-     ]
-    ]
-   },
-   {
-    "en": "Name a non-human character from a Disney animation or Pixar movie",
-    "de": "Nenne eine nicht-menschliche Figur aus einem Disney-Zeichentrickfilm oder Pixar-Film",
-    "answers": [
-     [
-      "Simba",
-      0
-     ],
-     [
-      "Nemo",
-      0
-     ],
-     [
-      "Olaf",
-      0
-     ],
-     [
-      "Dorie",
-      0,
-      [
-       "Dory"
-      ]
-     ],
-     [
-      "Micky Maus",
-      0,
-      [
-       "Mickey Mouse",
-       "Micky",
-       "Mickey"
-      ]
-     ],
-     [
-      "Dumbo",
-      0
-     ],
-     [
-      "Bambi",
-      0
-     ],
-     [
-      "Mufasa",
-      2
-     ],
-     [
-      "Scar",
-      2
-     ],
-     [
-      "Timon",
-      2
-     ],
-     [
-      "Pumbaa",
-      2,
-      [
-       "Pumba"
-      ]
-     ],
-     [
-      "Rafiki",
-      2
-     ],
-     [
-      "Nala",
-      2
-     ],
-     [
-      "Zazu",
-      2
-     ],
-     [
-      "Balu",
-      2,
-      [
-       "Baloo"
-      ]
-     ],
-     [
-      "Baghira",
-      2,
-      [
-       "Bagheera"
-      ]
-     ],
-     [
-      "Shir Khan",
-      2,
-      [
-       "Shere Khan",
-       "Schir Khan"
-      ]
-     ],
-     [
-      "King Louie",
-      2,
-      [
-       "King Louis"
-      ]
-     ],
-     [
-      "Kaa",
-      2
-     ],
-     [
-      "Sebastian",
-      2
-     ],
-     [
-      "Fabius",
-      2,
-      [
-       "Flounder"
-      ]
-     ],
-     [
-      "Abu",
-      2
-     ],
-     [
-      "Dschinni",
-      2,
-      [
-       "Genie",
-       "Flaschengeist"
-      ]
-     ],
-     [
-      "Jago",
-      2,
-      [
-       "Iago"
-      ]
-     ],
-     [
-      "Pascal",
-      2
-     ],
-     [
-      "Maximus",
-      2
-     ],
-     [
-      "Sven",
-      2
-     ],
-     [
-      "Stitch",
-      2,
-      [
-       "Experiment 626"
-      ]
-     ],
-     [
-      "Pluto",
-      2
-     ],
-     [
-      "Goofy",
-      2
-     ],
-     [
-      "Donald Duck",
-      2,
-      [
-       "Donald"
-      ]
-     ],
-     [
-      "Minnie Maus",
-      2,
-      [
-       "Minnie Mouse",
-       "Minnie"
-      ]
-     ],
-     [
-      "Woody",
-      2
-     ],
-     [
-      "Buzz Lightyear",
-      2,
-      [
-       "Buzz"
-      ]
-     ],
-     [
-      "Rex",
-      2
-     ],
-     [
-      "Mr. Potato Head",
-      2,
-      [
-       "Mr. Kartoffelkopf"
-      ]
-     ],
-     [
-      "Jessie",
-      2
-     ],
-     [
-      "Lightning McQueen",
-      2,
-      [
-       "McQueen"
-      ]
-     ],
-     [
-      "Hook",
-      2,
-      [
-       "Mater"
-      ]
-     ],
-     [
-      "WALL·E",
-      2,
-      [
-       "Wall-E",
-       "Walle"
-      ]
-     ],
-     [
-      "Remy",
-      2
-     ],
-     [
-      "Sulley",
-      2,
-      [
-       "Sully",
-       "James P. Sullivan"
-      ]
-     ],
-     [
-      "Mike Glotzkowski",
-      2,
-      [
-       "Mike Wazowski",
-       "Mike"
-      ]
-     ],
-     [
-      "Marlin",
-      2
-     ],
-     [
-      "Dug",
-      2
-     ],
-     [
-      "Winnie Puuh",
-      2,
-      [
-       "Winnie the Pooh",
-       "Pu der Bär",
-       "Puuh"
-      ]
-     ],
-     [
-      "Tigger",
-      2
-     ],
-     [
-      "Ferkel",
-      2,
-      [
-       "Piglet"
-      ]
-     ],
-     [
-      "I-Aah",
-      2,
-      [
-       "Eeyore",
-       "Iaah"
-      ]
-     ],
-     [
-      "Klopfer",
-      2,
-      [
-       "Thumper"
-      ]
-     ],
-     [
-      "Lady",
-      2
-     ],
-     [
-      "Strolch",
-      2,
-      [
-       "Tramp"
-      ]
-     ],
-     [
-      "Pinocchio",
-      2
-     ],
-     [
-      "Jiminy Grille",
-      2,
-      [
-       "Jiminy Cricket"
-      ]
-     ],
-     [
-      "Tinkerbell",
-      2,
-      [
-       "Tinker Bell",
-       "Naseweis"
-      ]
-     ],
-     [
-      "Judy Hopps",
-      2,
-      [
-       "Judy"
-      ]
-     ],
-     [
-      "Nick Wilde",
-      2,
-      [
-       "Nick"
-      ]
-     ],
-     [
-      "Baymax",
-      2
-     ],
-     [
-      "Mushu",
-      2
-     ],
-     [
-      "Freude",
-      2,
-      [
-       "Joy"
-      ]
-     ],
-     [
-      "Kummer",
-      2,
-      [
-       "Sadness"
-      ]
-     ],
-     [
-      "Daisy Duck",
-      3,
-      [
-       "Daisy"
-      ]
-     ],
-     [
-      "Chip",
-      3,
-      [
-       "Chip und Chap"
-      ]
-     ],
-     [
-      "Chap",
-      3,
-      [
-       "Dale"
-      ]
-     ],
-     [
-      "Arielle",
-      3,
-      [
-       "Ariel"
-      ]
-     ],
-     [
-      "Ursula",
-      3
-     ],
-     [
-      "Teppich",
-      3,
-      [
-       "fliegender Teppich",
-       "Magic Carpet"
-      ]
-     ],
-     [
-      "Hamm",
-      3,
-      [
-       "Specki"
-      ]
-     ],
-     [
-      "Slinky",
-      3,
-      [
-       "Slinky Dog"
-      ]
-     ],
-     [
-      "Lotso",
-      3,
-      [
-       "Lots-o'-Huggin' Bear"
-      ]
-     ],
-     [
-      "Forky",
-      3
-     ],
-     [
-      "Bo Peep",
-      3,
-      [
-       "Porzellinchen"
-      ]
-     ],
-     [
-      "Imperator Zurg",
-      3,
-      [
-       "Zurg"
-      ]
-     ],
-     [
-      "EVE",
-      3,
-      [
-       "Eva"
-      ]
-     ],
-     [
-      "Crush",
-      3
-     ],
-     [
-      "Bruce",
-      3
-     ],
-     [
-      "Hank",
-      3
-     ],
-     [
-      "Kevin",
-      3
-     ],
-     [
-      "Pongo",
-      3
-     ],
-     [
-      "Thomas O'Malley",
-      3,
-      [
-       "O'Malley"
-      ]
-     ],
-     [
-      "Duchesse",
-      3,
-      [
-       "Duchess"
-      ]
-     ],
-     [
-      "Robin Hood",
-      3
-     ],
-     [
-      "Cap",
-      3,
-      [
-       "Tod"
-      ]
-     ],
-     [
-      "Bolt",
-      3
-     ],
-     [
-      "Heihei",
-      3,
-      [
-       "Hei Hei"
-      ]
-     ],
-     [
-      "Wut",
-      3,
-      [
-       "Anger"
-      ]
-     ],
-     [
-      "Angst",
-      3,
-      [
-       "Fear"
-      ]
-     ],
-     [
-      "Ekel",
-      3,
-      [
-       "Disgust"
-      ]
-     ],
-     [
-      "Bing Bong",
-      3
-     ],
-     [
-      "Luca",
-      3
-     ],
-     [
-      "Ember",
-      3
-     ],
-     [
-      "Flik",
-      3
-     ],
-     [
-      "Jaq",
-      3
-     ],
-     [
-      "Meeko",
-      3
-     ],
-     [
-      "Phil",
-      3,
-      [
-       "Philoctetes"
-      ]
-     ],
-     [
-      "Ralph",
-      3,
-      [
-       "Randale-Ralph",
-       "Wreck-It Ralph"
-      ]
-     ],
-     [
-      "Vanellope",
-      3,
-      [
-       "Vanellope von Schweetz"
-      ]
-     ],
-     [
-      "Kater Karlo",
-      3,
-      [
-       "Pete"
-      ]
-     ],
-     [
-      "Tick, Trick und Track",
-      3,
-      [
-       "Tick",
-       "Trick",
-       "Track",
-       "Huey",
-       "Dewey",
-       "Louie"
-      ]
-     ],
-     [
-      "Doc Hudson",
-      4
-     ],
-     [
-      "Randall",
-      4,
-      [
-       "Randall Boggs"
-      ]
-     ],
-     [
-      "Si und Am",
-      4,
-      [
-       "Si",
-       "Am"
-      ]
-     ],
-     [
-      "Prinz John",
-      4,
-      [
-       "Prince John"
-      ]
-     ],
-     [
-      "Basil",
-      4
-     ],
-     [
-      "Ratigan",
-      4
-     ],
-     [
-      "Mr. Big",
-      4
-     ],
-     [
-      "Tamatoa",
-      4
-     ],
-     [
-      "Nummer 22",
-      4,
-      [
-       "22"
-      ]
-     ],
-     [
-      "Celia",
-      5
-     ],
-     [
-      "Roz",
-      5
-     ],
-     [
-      "Squirt",
-      5
-     ],
-     [
-      "Alpha",
-      5
-     ],
-     [
-      "Mor'du",
-      5,
-      [
-       "Mordu"
-      ]
-     ],
-     [
-      "Tuk Tuk",
-      5
-     ],
-     [
-      "Aladar",
-      5
-     ],
-     [
-      "Tschernobog",
-      5,
-      [
-       "Chernabog"
-      ]
-     ],
-     [
-      "Sabor",
-      5
-     ],
-     [
-      "Khan",
-      5
-     ],
-     [
-      "B.E.N.",
-      5,
-      [
-       "BEN"
-      ]
-     ],
-     [
-      "Cleo",
-      5
-     ]
-    ]
-   },
-   {
-    "en": "Name an expense that comes with owning or driving a car",
-    "de": "Nenne eine Ausgabe, die mit dem Besitz oder Fahren eines Autos verbunden ist",
-    "answers": [
-     [
-      "Benzin",
-      0,
-      [
-       "Sprit",
-       "Tanken",
-       "Kraftstoff",
-       "Fuel",
-       "Gas",
-       "Diesel"
-      ]
-     ],
-     [
-      "Versicherung",
-      0,
-      [
-       "Kfz-Versicherung",
-       "Autoversicherung",
-       "Insurance",
-       "Haftpflicht",
-       "Vollkasko",
-       "Teilkasko"
-      ]
-     ],
-     [
-      "Kfz-Steuer",
-      0,
-      [
-       "Steuer",
-       "Autosteuer",
-       "Road Tax"
-      ]
-     ],
-     [
-      "Reparaturen",
-      0,
-      [
-       "Reparatur",
-       "Werkstatt",
-       "Repairs"
-      ]
-     ],
-     [
-      "Parken",
-      0,
-      [
-       "Parkgebühren",
-       "Parkticket",
-       "Parkhaus",
-       "Parking"
-      ]
-     ],
-     [
-      "Reifen",
-      0,
-      [
-       "Tires",
-       "Tyres",
-       "Neue Reifen"
-      ]
-     ],
-     [
-      "Inspektion",
-      2,
-      [
-       "Wartung",
-       "Service",
-       "Maintenance"
-      ]
-     ],
-     [
-      "Ölwechsel",
-      2,
-      [
-       "Oil Change",
-       "Motoröl",
-       "Öl"
-      ]
-     ],
-     [
-      "TÜV",
-      2,
-      [
-       "Hauptuntersuchung",
-       "HU",
-       "Pickerl",
-       "MOT"
-      ]
-     ],
-     [
-      "Autowäsche",
-      2,
-      [
-       "Waschanlage",
-       "Car Wash",
-       "Waschstraße"
-      ]
-     ],
-     [
-      "Maut",
-      2,
-      [
-       "Toll",
-       "Autobahnmaut",
-       "Vignette",
-       "Autobahnvignette"
-      ]
-     ],
-     [
-      "Autokredit",
-      2,
-      [
-       "Kredit",
-       "Finanzierung",
-       "Ratenzahlung",
-       "Car Loan"
-      ]
-     ],
-     [
-      "Leasing",
-      2,
-      [
-       "Leasingrate"
-      ]
-     ],
-     [
-      "Kaufpreis",
-      2,
-      [
-       "Anschaffung",
-       "Autokauf"
-      ]
-     ],
-     [
-      "Strafzettel",
-      2,
-      [
-       "Knöllchen",
-       "Parking Ticket",
-       "Verwarnungsgeld"
-      ]
-     ],
-     [
-      "Bußgeld",
-      2,
-      [
-       "Blitzer",
-       "Strafe",
-       "Speeding Ticket",
-       "Geschwindigkeitsübertretung"
-      ]
-     ],
-     [
-      "Winterreifen",
-      2,
-      [
-       "Winter Tires"
-      ]
-     ],
-     [
-      "Reifenwechsel",
-      2,
-      [
-       "Räderwechsel"
-      ]
-     ],
-     [
-      "Zulassung",
-      2,
-      [
-       "Anmeldung",
-       "Zulassungsgebühr",
-       "Registration"
-      ]
-     ],
-     [
-      "Führerschein",
-      2,
-      [
-       "Driver's License",
-       "Fahrerlaubnis"
-      ]
-     ],
-     [
-      "Garage",
-      2,
-      [
-       "Garagenmiete",
-       "Stellplatz",
-       "Tiefgarage"
-      ]
-     ],
-     [
-      "Pannenhilfe",
-      2,
-      [
-       "ADAC",
-       "Automobilclub",
-       "Schutzbrief",
-       "Pannendienst"
-      ]
-     ],
-     [
-      "Kennzeichen",
-      3,
-      [
-       "Nummernschild",
-       "Wunschkennzeichen"
-      ]
-     ],
-     [
-      "Fahrschule",
-      3,
-      [
-       "Fahrstunden",
-       "Fahrprüfung"
-      ]
-     ],
-     [
-      "Wertverlust",
-      3,
-      [
-       "Depreciation"
-      ]
-     ],
-     [
-      "Bremsen",
-      3,
-      [
-       "Bremsbeläge",
-       "Bremsscheiben",
-       "Brakes"
-      ]
-     ],
-     [
-      "Autobatterie",
-      3,
-      [
-       "Batterie",
-       "Battery"
-      ]
-     ],
-     [
-      "Scheibenwischer",
-      3,
-      [
-       "Wischerblätter",
-       "Wiper"
-      ]
-     ],
-     [
-      "Wischwasser",
-      3,
-      [
-       "Scheibenwischwasser",
-       "Scheibenreiniger"
-      ]
-     ],
-     [
-      "Frostschutzmittel",
-      3,
-      [
-       "Kühlmittel",
-       "Antifreeze"
-      ]
-     ],
-     [
-      "Strom",
-      3,
-      [
-       "Laden",
-       "Ladestrom",
-       "Charging",
-       "Ladesäule"
-      ]
-     ],
-     [
-      "Abschleppen",
-      3,
-      [
-       "Abschleppdienst",
-       "Towing"
-      ]
-     ],
-     [
-      "Kindersitz",
-      3,
-      [
-       "Autositz",
-       "Car Seat"
-      ]
-     ],
-     [
-      "Selbstbeteiligung",
-      3,
-      [
-       "Deductible",
-       "Unfall"
-      ]
-     ],
-     [
-      "Steinschlag",
-      3,
-      [
-       "Windschutzscheibe",
-       "Scheibentausch"
-      ]
-     ],
-     [
-      "Lackschaden",
-      3,
-      [
-       "Kratzer",
-       "Lackierung",
-       "Beule",
-       "Delle"
-      ]
-     ],
-     [
-      "Parkplatzmiete",
-      3,
-      [
-       "Anwohnerparkausweis",
-       "Anwohnerparken"
-      ]
-     ],
-     [
-      "AdBlue",
-      4,
-      [
-       "Harnstoff"
-      ]
-     ],
-     [
-      "Navi",
-      4,
-      [
-       "Navigationsgerät",
-       "Navigation"
-      ]
-     ],
-     [
-      "Verbandskasten",
-      4,
-      [
-       "Verbandkasten",
-       "Erste-Hilfe-Kasten"
-      ]
-     ],
-     [
-      "Warndreieck",
-      4,
-      [
-       "Warnweste"
-      ]
-     ],
-     [
-      "Umweltplakette",
-      4,
-      [
-       "Feinstaubplakette"
-      ]
-     ],
-     [
-      "Aufbereitung",
-      4,
-      [
-       "Innenraumreinigung",
-       "Autopflege"
-      ]
-     ],
-     [
-      "Duftbaum",
-      4,
-      [
-       "Wunderbaum",
-       "Lufterfrischer"
-      ]
-     ],
-     [
-      "Klimaservice",
-      4,
-      [
-       "Klimaanlage",
-       "Klimaanlagenwartung"
-      ]
-     ],
-     [
-      "Zahnriemen",
-      4,
-      [
-       "Steuerkette"
-      ]
-     ],
-     [
-      "Zündkerzen",
-      4,
-      [
-       "Spark Plugs"
-      ]
-     ],
-     [
-      "Auspuff",
-      4,
-      [
-       "Exhaust"
-      ]
-     ],
-     [
-      "Kupplung",
-      4,
-      [
-       "Clutch"
-      ]
-     ],
-     [
-      "Getriebe",
-      4,
-      [
-       "Transmission"
-      ]
-     ],
-     [
-      "Stoßdämpfer",
-      4,
-      [
-       "Shock Absorbers"
-      ]
-     ],
-     [
-      "Luftfilter",
-      4
-     ],
-     [
-      "Glühbirnen",
-      4,
-      [
-       "Scheinwerfer",
-       "Lampen"
-      ]
-     ],
-     [
-      "Reifeneinlagerung",
-      4,
-      [
-       "Reifenhotel"
-      ]
-     ],
-     [
-      "Felgen",
-      4,
-      [
-       "Alufelgen"
-      ]
-     ],
-     [
-      "Schneeketten",
-      4
-     ],
-     [
-      "Eiskratzer",
-      4
-     ],
-     [
-      "Alarmanlage",
-      4
-     ],
-     [
-      "Dashcam",
-      4
-     ],
-     [
-      "Handyhalterung",
-      4
-     ],
-     [
-      "Überführungskosten",
-      4,
-      [
-       "Überführung"
-      ]
-     ],
-     [
-      "Abmeldung",
-      4
-     ],
-     [
-      "Ummeldung",
-      4
-     ],
-     [
-      "City-Maut",
-      4,
-      [
-       "Congestion Charge",
-       "Innenstadtmaut"
-      ]
-     ],
-     [
-      "Carport",
-      4
-     ],
-     [
-      "Wallbox",
-      4
-     ],
-     [
-      "Pollenfilter",
-      5,
-      [
-       "Innenraumfilter"
-      ]
-     ],
-     [
-      "Spurvermessung",
-      5,
-      [
-       "Achsvermessung",
-       "Alignment"
-      ]
-     ],
-     [
-      "Auswuchten",
-      5,
-      [
-       "Wuchten"
-      ]
-     ],
-     [
-      "Lenkradkralle",
-      5,
-      [
-       "Diebstahlsicherung"
-      ]
-     ],
-     [
-      "Gutachter",
-      5,
-      [
-       "Gutachten"
-      ]
-     ],
-     [
-      "Katalysator",
-      5,
-      [
-       "Kat"
-      ]
-     ],
-     [
-      "Lambdasonde",
-      5
-     ]
-    ]
-   },
-   {
-    "en": "Name a country with no repeated letters in its name",
-    "de": "Nenne ein Land, in dessen englischem Namen kein Buchstabe doppelt vorkommt (z. B. Peru, nicht aber Japan)",
-    "answers": [
-     [
-      "Peru",
-      0
-     ],
-     [
-      "Kuba",
-      0,
-      [
-       "Cuba"
+       "Russia"
       ]
      ],
      [
       "China",
-      0
-     ],
-     [
-      "Chile",
-      0
-     ],
-     [
-      "Iran",
-      0
-     ],
-     [
-      "Irak",
       0,
       [
-       "Iraq"
+       "Volksrepublik China"
       ]
      ],
      [
-      "Spanien",
-      0,
-      [
-       "Spain"
-      ]
+      "Japan",
+      2
      ],
      [
-      "Frankreich",
+      "Indien",
       2,
       [
-       "France"
+       "India"
       ]
      ],
      [
-      "Deutschland",
+      "Finnland",
       2,
       [
-       "Germany"
+       "Finland"
       ]
      ],
      [
-      "Italien",
+      "Schweden",
       2,
       [
-       "Italy"
+       "Sweden"
+      ]
+     ],
+     [
+      "Norwegen",
+      2,
+      [
+       "Norway",
+       "Spitzbergen",
+       "Svalbard"
+      ]
+     ],
+     [
+      "Rumänien",
+      2,
+      [
+       "Romania"
+      ]
+     ],
+     [
+      "Slowakei",
+      2,
+      [
+       "Slovakia"
       ]
      ],
      [
@@ -3511,10 +107,6 @@
       ]
      ],
      [
-      "Portugal",
-      2
-     ],
-     [
       "Mexiko",
       2,
       [
@@ -3522,49 +114,42 @@
       ]
      ],
      [
-      "Brasilien",
+      "Italien",
       2,
       [
-       "Brazil"
+       "Italy",
+       "Abruzzen",
+       "Trentino"
       ]
      ],
      [
-      "Ägypten",
+      "Spanien",
       2,
       [
-       "Egypt"
+       "Spain",
+       "Asturien"
       ]
      ],
      [
-      "Israel",
-      2
-     ],
-     [
-      "Irland",
+      "Frankreich",
       2,
       [
-       "Ireland"
+       "France",
+       "Pyrenäen"
       ]
      ],
      [
-      "Island",
+      "Slowenien",
       2,
       [
-       "Iceland"
+       "Slovenia"
       ]
      ],
      [
-      "Norwegen",
+      "Kroatien",
       2,
       [
-       "Norway"
-      ]
-     ],
-     [
-      "Ungarn",
-      2,
-      [
-       "Hungary"
+       "Croatia"
       ]
      ],
      [
@@ -3572,120 +157,29 @@
       2,
       [
        "Turkey",
-       "Turkiye"
+       "Türkiye"
       ]
      ],
      [
-      "Ukraine",
-      2
-     ],
-     [
-      "Schweiz",
+      "Mongolei",
       2,
       [
-       "Switzerland"
+       "Mongolia"
       ]
-     ],
-     [
-      "Dänemark",
-      2,
-      [
-       "Denmark"
-      ]
-     ],
-     [
-      "Belgien",
-      2,
-      [
-       "Belgium"
-      ]
-     ],
-     [
-      "Kenia",
-      2,
-      [
-       "Kenya"
-      ]
-     ],
-     [
-      "Vietnam",
-      2
      ],
      [
       "Nepal",
       2
      ],
      [
-      "Oman",
+      "Peru",
       2
      ],
      [
-      "Mali",
-      2
-     ],
-     [
-      "Laos",
-      2
-     ],
-     [
-      "Syrien",
+      "Kolumbien",
       2,
       [
-       "Syria"
-      ]
-     ],
-     [
-      "Jordanien",
-      2,
-      [
-       "Jordan"
-      ]
-     ],
-     [
-      "Kuwait",
-      2
-     ],
-     [
-      "Zypern",
-      2,
-      [
-       "Cyprus"
-      ]
-     ],
-     [
-      "Serbien",
-      2,
-      [
-       "Serbia"
-      ]
-     ],
-     [
-      "Libyen",
-      2,
-      [
-       "Libya"
-      ]
-     ],
-     [
-      "Sudan",
-      2
-     ],
-     [
-      "Niger",
-      2
-     ],
-     [
-      "Estland",
-      2,
-      [
-       "Estonia"
-      ]
-     ],
-     [
-      "Singapur",
-      2,
-      [
-       "Singapore"
+       "Colombia"
       ]
      ],
      [
@@ -3693,76 +187,3747 @@
       2
      ],
      [
-      "Honduras",
+      "Bolivien",
+      2,
+      [
+       "Bolivia"
+      ]
+     ],
+     [
+      "Venezuela",
       2
      ],
      [
-      "Belarus",
+      "Malaysia",
+      2,
+      [
+       "Borneo"
+      ]
+     ],
+     [
+      "Indonesien",
+      2,
+      [
+       "Indonesia",
+       "Sumatra"
+      ]
+     ],
+     [
+      "Thailand",
+      2
+     ],
+     [
+      "Ukraine",
+      3
+     ],
+     [
+      "Bulgarien",
       3,
       [
-       "Weißrussland"
+       "Bulgaria"
       ]
+     ],
+     [
+      "Griechenland",
+      3,
+      [
+       "Greece"
+      ]
+     ],
+     [
+      "Estland",
+      3,
+      [
+       "Estonia"
+      ]
+     ],
+     [
+      "Bosnien und Herzegowina",
+      3,
+      [
+       "Bosnien",
+       "Bosnia",
+       "Bosnia and Herzegovina"
+      ]
+     ],
+     [
+      "Serbien",
+      3,
+      [
+       "Serbia"
+      ]
+     ],
+     [
+      "Montenegro",
+      3
+     ],
+     [
+      "Albanien",
+      3,
+      [
+       "Albania"
+      ]
+     ],
+     [
+      "Nordmazedonien",
+      3,
+      [
+       "North Macedonia",
+       "Mazedonien",
+       "Macedonia"
+      ]
+     ],
+     [
+      "Georgien",
+      3,
+      [
+       "Georgia"
+      ]
+     ],
+     [
+      "Iran",
+      3,
+      [
+       "Persien"
+      ]
+     ],
+     [
+      "Kasachstan",
+      3,
+      [
+       "Kazakhstan"
+      ]
+     ],
+     [
+      "Pakistan",
+      3
+     ],
+     [
+      "Afghanistan",
+      3
      ],
      [
       "Bhutan",
       3
      ],
      [
-      "Brunei",
+      "Sri Lanka",
+      3,
+      [
+       "Ceylon"
+      ]
+     ],
+     [
+      "Bangladesch",
+      3,
+      [
+       "Bangladesh"
+      ]
+     ],
+     [
+      "Myanmar",
+      3,
+      [
+       "Burma",
+       "Birma"
+      ]
+     ],
+     [
+      "Vietnam",
+      3,
+      [
+       "Viet Nam"
+      ]
+     ],
+     [
+      "Laos",
       3
      ],
      [
-      "Tschad",
+      "Kambodscha",
       3,
       [
-       "Chad"
+       "Cambodia"
       ]
      ],
      [
-      "Gabun",
+      "Südkorea",
       3,
       [
-       "Gabon"
+       "South Korea",
+       "Korea"
       ]
      ],
      [
-      "Guinea",
+      "Nordkorea",
+      3,
+      [
+       "North Korea"
+      ]
+     ],
+     [
+      "Taiwan",
       3
      ],
      [
-      "Malediven",
-      3,
+      "Lettland",
+      4,
       [
-       "Maldives"
+       "Latvia"
       ]
      ],
      [
-      "Slowenien",
-      3,
+      "Belarus",
+      4,
       [
-       "Slovenia"
+       "Weißrussland"
+      ]
+     ],
+     [
+      "Armenien",
+      4,
+      [
+       "Armenia"
+      ]
+     ],
+     [
+      "Aserbaidschan",
+      4,
+      [
+       "Azerbaijan"
+      ]
+     ],
+     [
+      "Kirgisistan",
+      4,
+      [
+       "Kyrgyzstan",
+       "Kirgisien"
+      ]
+     ],
+     [
+      "Tadschikistan",
+      4,
+      [
+       "Tajikistan"
       ]
      ],
      [
       "Usbekistan",
-      3,
+      4,
       [
        "Uzbekistan"
       ]
      ],
      [
-      "Tonga",
-      3
-     ],
-     [
-      "Suriname",
+      "Brunei",
       4
      ],
      [
-      "Birma",
+      "Irak",
       4,
       [
-       "Burma"
+       "Iraq",
+       "Kurdistan"
+      ]
+     ],
+     [
+      "Tschechien",
+      4,
+      [
+       "Czechia",
+       "Czech Republic"
+      ]
+     ],
+     [
+      "Österreich",
+      4,
+      [
+       "Austria"
+      ]
+     ],
+     [
+      "Argentinien",
+      5,
+      [
+       "Argentina"
+      ]
+     ],
+     [
+      "Litauen",
+      5,
+      [
+       "Lithuania"
+      ]
+     ],
+     [
+      "Ungarn",
+      5,
+      [
+       "Hungary"
+      ]
+     ],
+     [
+      "Andorra",
+      5
+     ],
+     [
+      "Turkmenistan",
+      5
+     ]
+    ]
+   },
+   {
+    "en": "Name something with physical numbered buttons",
+    "de": "Nenne etwas mit echten, nummerierten Tasten zum Drücken",
+    "answers": [
+     [
+      "Telefon",
+      0,
+      [
+       "Phone",
+       "Festnetztelefon",
+       "Telephone",
+       "Tastentelefon"
+      ]
+     ],
+     [
+      "Taschenrechner",
+      0,
+      [
+       "Calculator",
+       "Rechner"
+      ]
+     ],
+     [
+      "Fernbedienung",
+      0,
+      [
+       "Remote",
+       "TV-Fernbedienung",
+       "Remote Control"
+      ]
+     ],
+     [
+      "Aufzug",
+      0,
+      [
+       "Fahrstuhl",
+       "Lift",
+       "Elevator"
+      ]
+     ],
+     [
+      "Tastatur",
+      0,
+      [
+       "Keyboard",
+       "Computertastatur",
+       "Ziffernblock",
+       "Numpad",
+       "Nummernblock"
+      ]
+     ],
+     [
+      "Geldautomat",
+      0,
+      [
+       "Bankautomat",
+       "ATM",
+       "Bankomat"
+      ]
+     ],
+     [
+      "Handy",
+      2,
+      [
+       "Tastenhandy",
+       "Mobiltelefon",
+       "Nokia",
+       "Nokia 3310",
+       "Cell Phone"
+      ]
+     ],
+     [
+      "Mikrowelle",
+      2,
+      [
+       "Microwave"
+      ]
+     ],
+     [
+      "Kartenterminal",
+      2,
+      [
+       "EC-Terminal",
+       "Kartenlesegerät",
+       "Kartenzahlungsterminal",
+       "PIN-Pad",
+       "Card Reader"
+      ]
+     ],
+     [
+      "Tresor",
+      2,
+      [
+       "Safe",
+       "Hotelsafe",
+       "Wandtresor"
+      ]
+     ],
+     [
+      "Registrierkasse",
+      2,
+      [
+       "Kasse",
+       "Ladenkasse",
+       "Cash Register"
+      ]
+     ],
+     [
+      "Fahrkartenautomat",
+      2,
+      [
+       "Ticketautomat",
+       "Fahrscheinautomat"
+      ]
+     ],
+     [
+      "Getränkeautomat",
+      2,
+      [
+       "Snackautomat",
+       "Verkaufsautomat",
+       "Süßigkeitenautomat",
+       "Vending Machine"
+      ]
+     ],
+     [
+      "Zahlenschloss",
+      2,
+      [
+       "Codeschloss",
+       "Tastenschloss",
+       "Elektronisches Türschloss",
+       "Keypad Lock"
+      ]
+     ],
+     [
+      "Alarmanlage",
+      2,
+      [
+       "Alarm System"
+      ]
+     ],
+     [
+      "Gegensprechanlage",
+      2,
+      [
+       "Klingelanlage",
+       "Intercom",
+       "Türsprechanlage"
+      ]
+     ],
+     [
+      "Schnurloses Telefon",
+      2,
+      [
+       "DECT-Telefon",
+       "Mobilteil",
+       "Schnurlostelefon"
+      ]
+     ],
+     [
+      "Münztelefon",
+      2,
+      [
+       "Telefonzelle",
+       "Payphone"
+      ]
+     ],
+     [
+      "Faxgerät",
+      2,
+      [
+       "Fax"
+      ]
+     ],
+     [
+      "Drucker",
+      2,
+      [
+       "Kopierer",
+       "Kopiergerät",
+       "Multifunktionsdrucker",
+       "Printer"
+      ]
+     ],
+     [
+      "Laptop",
+      2,
+      [
+       "Notebook"
+      ]
+     ],
+     [
+      "Parkscheinautomat",
+      2,
+      [
+       "Parkautomat",
+       "Parkuhr"
+      ]
+     ],
+     [
+      "Schreibmaschine",
+      3,
+      [
+       "Typewriter"
+      ]
+     ],
+     [
+      "Grafiktaschenrechner",
+      3,
+      [
+       "TI-84",
+       "Grafikrechner",
+       "Graphing Calculator"
+      ]
+     ],
+     [
+      "Rechenmaschine",
+      3,
+      [
+       "Addiermaschine",
+       "Adding Machine"
+      ]
+     ],
+     [
+      "Autoradio",
+      3,
+      [
+       "Car Radio",
+       "Radio mit Senderspeicher"
+      ]
+     ],
+     [
+      "Backofen",
+      3,
+      [
+       "Ofen",
+       "Herd mit Timer"
+      ]
+     ],
+     [
+      "Jukebox",
+      3,
+      [
+       "Musikbox"
+      ]
+     ],
+     [
+      "Laufband",
+      3,
+      [
+       "Treadmill"
+      ]
+     ],
+     [
+      "Garagentor-Codetastatur",
+      3,
+      [
+       "Garagentoröffner mit Code"
+      ]
+     ],
+     [
+      "Schließfach",
+      3,
+      [
+       "Spind mit Zahlencode",
+       "Gepäckschließfach"
+      ]
+     ],
+     [
+      "Satellitentelefon",
+      3,
+      [
+       "Satphone",
+       "Sat-Telefon"
+      ]
+     ],
+     [
+      "Walkie-Talkie",
+      3,
+      [
+       "Funkgerät"
+      ]
+     ],
+     [
+      "Pager",
+      3,
+      [
+       "Piepser"
+      ]
+     ],
+     [
+      "Blackberry",
+      3
+     ],
+     [
+      "Ladenwaage",
+      3,
+      [
+       "Waage",
+       "Obstwaage"
+      ]
+     ],
+     [
+      "Telefonanlage",
+      3,
+      [
+       "Konferenztelefon"
+      ]
+     ],
+     [
+      "TAN-Generator",
+      4,
+      [
+       "ChipTAN",
+       "TAN-Gerät"
+      ]
+     ],
+     [
+      "Sicherheitstoken",
+      4,
+      [
+       "Security Token",
+       "RSA-Token"
+      ]
+     ],
+     [
+      "Glücksspielautomat",
+      4,
+      [
+       "Spielautomat",
+       "Slot Machine",
+       "Daddelautomat"
+      ]
+     ],
+     [
+      "Taxameter",
+      4
+     ],
+     [
+      "Barcode-Scanner mit Tastatur",
+      4,
+      [
+       "MDE-Gerät",
+       "Handscanner",
+       "Mobiles Datenerfassungsgerät"
+      ]
+     ],
+     [
+      "Lottoterminal",
+      4,
+      [
+       "Lotto-Annahmegerät"
+      ]
+     ],
+     [
+      "Paketautomat",
+      4,
+      [
+       "Packstation"
+      ]
+     ],
+     [
+      "Waffenschrank",
+      4,
+      [
+       "Gun Safe"
+      ]
+     ],
+     [
+      "Rechneruhr",
+      4,
+      [
+       "Taschenrechneruhr",
+       "Calculator Watch",
+       "Casio Databank"
+      ]
+     ],
+     [
+      "Babyphone mit Tasten",
+      5,
+      [
+       "Kindertelefon"
+      ]
+     ],
+     [
+      "Kombinationsschloss für Türen",
+      5,
+      [
+       "Simplex-Schloss",
+       "mechanisches Drückerschloss"
+      ]
+     ],
+     [
+      "Apollo Guidance Computer",
+      5,
+      [
+       "DSKY",
+       "AGC"
+      ]
+     ],
+     [
+      "Flight Management Computer",
+      5,
+      [
+       "FMC",
+       "CDU",
+       "Flugmanagement-Computer"
+      ]
+     ],
+     [
+      "Wahlcomputer",
+      5,
+      [
+       "Voting Machine",
+       "Wahlgerät"
+      ]
+     ],
+     [
+      "Funkuhr-Wecker mit Zifferntasten",
+      5,
+      [
+       "Radiowecker"
+      ]
+     ],
+     [
+      "Bingo-Konsole",
+      5,
+      [
+       "Bingo-Terminal"
+      ]
+     ],
+     [
+      "Elektronisches Wörterbuch",
+      5,
+      [
+       "Electronic Dictionary"
+      ]
+     ],
+     [
+      "Spielzeughandy",
+      4,
+      [
+       "Spielzeugtelefon",
+       "Toy Phone"
+      ]
+     ],
+     [
+      "Stempeluhr",
+      5,
+      [
+       "Zeiterfassungsterminal",
+       "Zeiterfassung"
+      ]
+     ],
+     [
+      "Kassensystem",
+      3,
+      [
+       "POS-Terminal",
+       "Kassenterminal"
+      ]
+     ],
+     [
+      "Fernbedienung für Klimaanlage",
+      4,
+      [
+       "Klimaanlagenfernbedienung"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",
+    "de": "Nenne einen Film, der außerhalb der USA spielt, aber auf unserem Planeten (mindestens 1.000 Bewertungen auf IMDb)",
+    "answers": [
+     [
+      "Titanic",
+      0
+     ],
+     [
+      "Slumdog Millionär",
+      0,
+      [
+       "Slumdog Millionaire"
+      ]
+     ],
+     [
+      "Die fabelhafte Welt der Amélie",
+      0,
+      [
+       "Amélie",
+       "Amelie"
+      ]
+     ],
+     [
+      "Der Untergang",
+      0,
+      [
+       "Downfall"
+      ]
+     ],
+     [
+      "Schindlers Liste",
+      0,
+      [
+       "Schindler's List"
+      ]
+     ],
+     [
+      "Harry Potter und der Stein der Weisen",
+      0,
+      [
+       "Harry Potter",
+       "Harry Potter and the Philosopher's Stone",
+       "Harry Potter and the Sorcerer's Stone"
+      ]
+     ],
+     [
+      "Notting Hill",
+      2
+     ],
+     [
+      "Tatsächlich… Liebe",
+      2,
+      [
+       "Love Actually"
+      ]
+     ],
+     [
+      "Paddington",
+      2
+     ],
+     [
+      "Casablanca",
+      2
+     ],
+     [
+      "Lawrence von Arabien",
+      2,
+      [
+       "Lawrence of Arabia"
+      ]
+     ],
+     [
+      "Die Brücke am Kwai",
+      2,
+      [
+       "The Bridge on the River Kwai"
+      ]
+     ],
+     [
+      "Das Boot",
+      2
+     ],
+     [
+      "Lola rennt",
+      2,
+      [
+       "Run Lola Run"
+      ]
+     ],
+     [
+      "Good Bye, Lenin!",
+      2,
+      [
+       "Good Bye Lenin"
+      ]
+     ],
+     [
+      "Das Leben der Anderen",
+      2,
+      [
+       "The Lives of Others"
+      ]
+     ],
+     [
+      "Trainspotting",
+      2
+     ],
+     [
+      "Braveheart",
+      2
+     ],
+     [
+      "Gladiator",
+      2
+     ],
+     [
+      "Der Pianist",
+      2,
+      [
+       "The Pianist"
+      ]
+     ],
+     [
+      "Der Soldat James Ryan",
+      2,
+      [
+       "Saving Private Ryan"
+      ]
+     ],
+     [
+      "Dunkirk",
+      2,
+      [
+       "Dünkirchen"
+      ]
+     ],
+     [
+      "1917",
+      2
+     ],
+     [
+      "Inglourious Basterds",
+      2
+     ],
+     [
+      "Parasite",
+      2,
+      [
+       "Gisaengchung"
+      ]
+     ],
+     [
+      "Mamma Mia!",
+      2,
+      [
+       "Mamma Mia"
+      ]
+     ],
+     [
+      "Ratatouille",
+      2
+     ],
+     [
+      "Der König der Löwen",
+      2,
+      [
+       "The Lion King",
+       "König der Löwen"
+      ]
+     ],
+     [
+      "Findet Nemo",
+      2,
+      [
+       "Finding Nemo"
+      ]
+     ],
+     [
+      "Mulan",
+      2
+     ],
+     [
+      "Ziemlich beste Freunde",
+      2,
+      [
+       "The Intouchables",
+       "Intouchables"
+      ]
+     ],
+     [
+      "Das Leben ist schön",
+      2,
+      [
+       "Life Is Beautiful",
+       "La vita è bella"
+      ]
+     ],
+     [
+      "96 Hours",
+      2,
+      [
+       "Taken"
+      ]
+     ],
+     [
+      "Die Bourne Identität",
+      2,
+      [
+       "The Bourne Identity"
+      ]
+     ],
+     [
+      "Casino Royale",
+      2
+     ],
+     [
+      "Skyfall",
+      2
+     ],
+     [
+      "Brügge sehen… und sterben?",
+      2,
+      [
+       "In Bruges",
+       "Brügge sehen und sterben"
+      ]
+     ],
+     [
+      "Im Westen nichts Neues",
+      2,
+      [
+       "All Quiet on the Western Front"
+      ]
+     ],
+     [
+      "Mission: Impossible – Rogue Nation",
+      3,
+      [
+       "Rogue Nation"
+      ]
+     ],
+     [
+      "Lost in Translation",
+      3
+     ],
+     [
+      "Der letzte Samurai",
+      3,
+      [
+       "The Last Samurai"
+      ]
+     ],
+     [
+      "Jenseits von Afrika",
+      3,
+      [
+       "Out of Africa"
+      ]
+     ],
+     [
+      "Hotel Ruanda",
+      3,
+      [
+       "Hotel Rwanda"
+      ]
+     ],
+     [
+      "Blood Diamond",
+      3
+     ],
+     [
+      "City of God",
+      3,
+      [
+       "Cidade de Deus"
+      ]
+     ],
+     [
+      "Roma",
+      3
+     ],
+     [
+      "Coco",
+      3,
+      [
+       "Coco – Lebendiger als das Leben"
+      ]
+     ],
+     [
+      "Pans Labyrinth",
+      3,
+      [
+       "Pan's Labyrinth",
+       "El laberinto del fauno"
+      ]
+     ],
+     [
+      "Volver",
+      3
+     ],
+     [
+      "Das Parfum",
+      3,
+      [
+       "Perfume: The Story of a Murderer"
+      ]
+     ],
+     [
+      "Die Welle",
+      3,
+      [
+       "The Wave"
+      ]
+     ],
+     [
+      "Der Name der Rose",
+      3,
+      [
+       "The Name of the Rose"
+      ]
+     ],
+     [
+      "Cinema Paradiso",
+      3
+     ],
+     [
+      "Willkommen bei den Sch'tis",
+      3,
+      [
+       "Bienvenue chez les Ch'tis"
+      ]
+     ],
+     [
+      "Midnight in Paris",
+      3
+     ],
+     [
+      "Ein Herz und eine Krone",
+      3,
+      [
+       "Roman Holiday"
+      ]
+     ],
+     [
+      "Der dritte Mann",
+      3,
+      [
+       "The Third Man"
+      ]
+     ],
+     [
+      "Before Sunrise",
+      3
+     ],
+     [
+      "Hot Fuzz",
+      3
+     ],
+     [
+      "Shaun of the Dead",
+      3
+     ],
+     [
+      "Kingsman: The Secret Service",
+      3,
+      [
+       "Kingsman"
+      ]
+     ],
+     [
+      "Bridget Jones",
+      3,
+      [
+       "Schokolade zum Frühstück",
+       "Bridget Jones's Diary"
+      ]
+     ],
+     [
+      "Billy Elliot",
+      3
+     ],
+     [
+      "The King's Speech",
+      3,
+      [
+       "Die Rede des Königs"
+      ]
+     ],
+     [
+      "Die Queen",
+      3,
+      [
+       "The Queen"
+      ]
+     ],
+     [
+      "Bohemian Rhapsody",
+      3
+     ],
+     [
+      "Rush",
+      3,
+      [
+       "Rush – Alles für den Sieg"
+      ]
+     ],
+     [
+      "Apocalypse Now",
+      3
+     ],
+     [
+      "Platoon",
+      3
+     ],
+     [
+      "Black Hawk Down",
+      3
+     ],
+     [
+      "Life of Pi",
+      3,
+      [
+       "Schiffbruch mit Tiger"
+      ]
+     ],
+     [
+      "The Impossible",
+      3
+     ],
+     [
+      "Mr. Bean macht Ferien",
+      3,
+      [
+       "Mr. Bean's Holiday"
+      ]
+     ],
+     [
+      "Stolz und Vorurteil",
+      3,
+      [
+       "Pride & Prejudice",
+       "Pride and Prejudice"
+      ]
+     ],
+     [
+      "Abbitte",
+      3,
+      [
+       "Atonement"
+      ]
+     ],
+     [
+      "Mein Nachbar Totoro",
+      3,
+      [
+       "My Neighbor Totoro",
+       "Totoro"
+      ]
+     ],
+     [
+      "Train to Busan",
+      3
+     ],
+     [
+      "Oldboy",
+      3
+     ],
+     [
+      "Tiger and Dragon",
+      3,
+      [
+       "Crouching Tiger, Hidden Dragon"
+      ]
+     ],
+     [
+      "Fack ju Göhte",
+      3,
+      [
+       "Suck Me Shakespeer"
+      ]
+     ],
+     [
+      "Victoria",
+      4
+     ],
+     [
+      "Toni Erdmann",
+      4
+     ],
+     [
+      "Das weiße Band",
+      4,
+      [
+       "The White Ribbon"
+      ]
+     ],
+     [
+      "Systemsprenger",
+      4,
+      [
+       "System Crasher"
+      ]
+     ],
+     [
+      "The Zone of Interest",
+      4
+     ],
+     [
+      "Anatomie eines Falls",
+      4,
+      [
+       "Anatomy of a Fall"
+      ]
+     ],
+     [
+      "RRR",
+      4
+     ],
+     [
+      "3 Idiots",
+      4,
+      [
+       "Three Idiots"
+      ]
+     ],
+     [
+      "Lagaan",
+      4
+     ],
+     [
+      "Monsoon Wedding",
+      4,
+      [
+       "Monsun-Hochzeit"
+      ]
+     ],
+     [
+      "Amores Perros",
+      4
+     ],
+     [
+      "Y tu mamá también",
+      4,
+      [
+       "Y Tu Mama Tambien"
+      ]
+     ],
+     [
+      "Shoplifters",
+      4,
+      [
+       "Familienbande"
+      ]
+     ],
+     [
+      "Drive My Car",
+      4
+     ],
+     [
+      "Sissi",
+      4
+     ],
+     [
+      "Der Himmel über Berlin",
+      4,
+      [
+       "Wings of Desire"
+      ]
+     ],
+     [
+      "Die Blechtrommel",
+      4,
+      [
+       "The Tin Drum"
+      ]
+     ],
+     [
+      "Fitzcarraldo",
+      4
+     ],
+     [
+      "Aguirre, der Zorn Gottes",
+      5,
+      [
+       "Aguirre",
+       "Aguirre, the Wrath of God"
+      ]
+     ],
+     [
+      "Hostel",
+      4
+     ],
+     [
+      "Ganz oder gar nicht",
+      4,
+      [
+       "The Full Monty"
+      ]
+     ],
+     [
+      "Ein Fisch namens Wanda",
+      4,
+      [
+       "A Fish Called Wanda"
+      ]
+     ],
+     [
+      "Der ewige Gärtner",
+      4,
+      [
+       "The Constant Gardener"
+      ]
+     ],
+     [
+      "Das Cabinet des Dr. Caligari",
+      5,
+      [
+       "The Cabinet of Dr. Caligari"
+      ]
+     ],
+     [
+      "M – Eine Stadt sucht einen Mörder",
+      5,
+      [
+       "M"
+      ]
+     ],
+     [
+      "Ladri di biciclette",
+      5,
+      [
+       "Fahrraddiebe",
+       "Bicycle Thieves"
+      ]
+     ],
+     [
+      "Die sieben Samurai",
+      5,
+      [
+       "Seven Samurai"
+      ]
+     ],
+     [
+      "Tokyo Story",
+      5,
+      [
+       "Die Reise nach Tokio",
+       "Tokyo monogatari"
+      ]
+     ],
+     [
+      "Wadjda",
+      5,
+      [
+       "Das Mädchen Wadjda"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a job that only exists because of computers or the internet",
+    "de": "Nenne einen Beruf, den es nur dank Computern oder des Internets gibt",
+    "answers": [
+     [
+      "Programmierer",
+      0,
+      [
+       "Softwareentwickler",
+       "Entwickler",
+       "Coder",
+       "Programmer",
+       "Software Developer",
+       "Software Engineer",
+       "Softwareingenieur"
+      ]
+     ],
+     [
+      "Influencer",
+      0,
+      [
+       "Influencerin",
+       "Content Creator"
+      ]
+     ],
+     [
+      "YouTuber",
+      0,
+      [
+       "YouTuberin"
+      ]
+     ],
+     [
+      "Webdesigner",
+      0,
+      [
+       "Web Designer",
+       "Webdesignerin"
+      ]
+     ],
+     [
+      "Social-Media-Manager",
+      0,
+      [
+       "Social Media Manager",
+       "Social-Media-Managerin"
+      ]
+     ],
+     [
+      "IT-Administrator",
+      0,
+      [
+       "Systemadministrator",
+       "Sysadmin",
+       "Admin",
+       "IT-Admin"
+      ]
+     ],
+     [
+      "Webentwickler",
+      2,
+      [
+       "Web Developer",
+       "Frontend-Entwickler",
+       "Backend-Entwickler",
+       "Full-Stack-Entwickler",
+       "Frontend Developer",
+       "Backend Developer",
+       "Fullstack Developer"
+      ]
+     ],
+     [
+      "App-Entwickler",
+      2,
+      [
+       "App Developer",
+       "Mobile Developer"
+      ]
+     ],
+     [
+      "Streamer",
+      2,
+      [
+       "Twitch-Streamer",
+       "Streamerin"
+      ]
+     ],
+     [
+      "E-Sportler",
+      2,
+      [
+       "Profi-Gamer",
+       "Pro Gamer",
+       "Esports-Profi",
+       "E-Sport-Profi"
+      ]
+     ],
+     [
+      "Blogger",
+      2,
+      [
+       "Bloggerin"
+      ]
+     ],
+     [
+      "Spieleentwickler",
+      2,
+      [
+       "Game Developer",
+       "Videospielentwickler"
+      ]
+     ],
+     [
+      "Hacker",
+      2
+     ],
+     [
+      "IT-Sicherheitsexperte",
+      2,
+      [
+       "Cybersecurity-Experte",
+       "Cybersecurity Analyst",
+       "IT-Security",
+       "Security Engineer"
+      ]
+     ],
+     [
+      "Data Scientist",
+      2,
+      [
+       "Datenwissenschaftler"
+      ]
+     ],
+     [
+      "SEO-Spezialist",
+      2,
+      [
+       "SEO",
+       "SEO-Manager",
+       "Suchmaschinenoptimierer"
+      ]
+     ],
+     [
+      "Online-Marketing-Manager",
+      2,
+      [
+       "Digital Marketing Manager",
+       "Online-Marketer",
+       "Digitalmarketing"
+      ]
+     ],
+     [
+      "IT-Support",
+      2,
+      [
+       "Helpdesk",
+       "Help Desk",
+       "IT-Supporter",
+       "First-Level-Support"
+      ]
+     ],
+     [
+      "Webmaster",
+      2
+     ],
+     [
+      "Informatiker",
+      2,
+      [
+       "Computer Scientist"
+      ]
+     ],
+     [
+      "Netzwerkadministrator",
+      2,
+      [
+       "Netzwerktechniker",
+       "Network Engineer"
+      ]
+     ],
+     [
+      "Datenbankadministrator",
+      2,
+      [
+       "DBA",
+       "Database Administrator"
+      ]
+     ],
+     [
+      "Content-Moderator",
+      2,
+      [
+       "Content Moderator",
+       "Moderator für soziale Netzwerke"
+      ]
+     ],
+     [
+      "Podcaster",
+      2,
+      [
+       "Podcasterin"
+      ]
+     ],
+     [
+      "TikToker",
+      2,
+      [
+       "TikTokerin"
+      ]
+     ],
+     [
+      "Instagrammer",
+      2,
+      [
+       "Instagram-Influencer"
+      ]
+     ],
+     [
+      "UX-Designer",
+      2,
+      [
+       "UX Designer",
+       "User Experience Designer"
+      ]
+     ],
+     [
+      "UI-Designer",
+      2,
+      [
+       "UI Designer",
+       "Interface Designer"
+      ]
+     ],
+     [
+      "Game-Tester",
+      2,
+      [
+       "Spieletester",
+       "Game Tester",
+       "Videospieltester"
+      ]
+     ],
+     [
+      "Software-Tester",
+      2,
+      [
+       "QA-Tester",
+       "Softwaretester",
+       "QA Engineer"
+      ]
+     ],
+     [
+      "Prompt Engineer",
+      2,
+      [
+       "Prompt-Ingenieur"
+      ]
+     ],
+     [
+      "Community-Manager",
+      2,
+      [
+       "Community Manager"
+      ]
+     ],
+     [
+      "Let's Player",
+      3,
+      [
+       "Let's-Player"
+      ]
+     ],
+     [
+      "Vlogger",
+      3,
+      [
+       "Vloggerin"
+      ]
+     ],
+     [
+      "DevOps-Engineer",
+      3,
+      [
+       "DevOps"
+      ]
+     ],
+     [
+      "Cloud-Architekt",
+      3,
+      [
+       "Cloud Architect",
+       "Cloud-Engineer"
+      ]
+     ],
+     [
+      "Machine-Learning-Engineer",
+      3,
+      [
+       "ML Engineer",
+       "KI-Entwickler",
+       "KI-Ingenieur",
+       "AI Engineer"
+      ]
+     ],
+     [
+      "Data Engineer",
+      3,
+      [
+       "Dateningenieur"
+      ]
+     ],
+     [
+      "Datenanalyst",
+      3,
+      [
+       "Data Analyst"
+      ]
+     ],
+     [
+      "Scrum Master",
+      3
+     ],
+     [
+      "Penetrationstester",
+      3,
+      [
+       "Pentester",
+       "Penetration Tester"
+      ]
+     ],
+     [
+      "Ethical Hacker",
+      3,
+      [
+       "White-Hat-Hacker",
+       "Ethischer Hacker"
+      ]
+     ],
+     [
+      "Blockchain-Entwickler",
+      3,
+      [
+       "Blockchain Developer"
+      ]
+     ],
+     [
+      "Krypto-Trader",
+      3,
+      [
+       "Crypto Trader",
+       "Kryptohändler"
+      ]
+     ],
+     [
+      "Bitcoin-Miner",
+      3,
+      [
+       "Krypto-Miner",
+       "Crypto Miner"
+      ]
+     ],
+     [
+      "Dropshipper",
+      3,
+      [
+       "Dropshipping"
+      ]
+     ],
+     [
+      "E-Commerce-Manager",
+      3,
+      [
+       "E-Commerce Manager"
+      ]
+     ],
+     [
+      "Affiliate-Marketer",
+      3,
+      [
+       "Affiliate Marketer"
+      ]
+     ],
+     [
+      "3D-Artist",
+      3,
+      [
+       "3D-Animator",
+       "CGI-Artist",
+       "3D-Designer"
+      ]
+     ],
+     [
+      "VFX-Artist",
+      3,
+      [
+       "VFX-Künstler",
+       "Visual Effects Artist"
+      ]
+     ],
+     [
+      "Online-Redakteur",
+      3,
+      [
+       "Social-Media-Redakteur",
+       "Onlineredakteur"
+      ]
+     ],
+     [
+      "IT-Forensiker",
+      3,
+      [
+       "Digital-Forensiker",
+       "Computerforensiker"
+      ]
+     ],
+     [
+      "Webanalyst",
+      3,
+      [
+       "Web Analyst",
+       "Web-Analytics-Manager"
+      ]
+     ],
+     [
+      "Performance-Marketing-Manager",
+      3,
+      [
+       "SEA-Manager",
+       "Performance Marketer"
+      ]
+     ],
+     [
+      "Clickworker",
+      3,
+      [
+       "Crowdworker",
+       "Mechanical-Turk-Arbeiter",
+       "MTurker"
+      ]
+     ],
+     [
+      "KI-Trainer",
+      3,
+      [
+       "AI Trainer",
+       "Daten-Annotator",
+       "Data Labeler"
+      ]
+     ],
+     [
+      "Esports-Kommentator",
+      4,
+      [
+       "Shoutcaster",
+       "Caster"
+      ]
+     ],
+     [
+      "Esports-Coach",
+      4,
+      [
+       "E-Sport-Trainer"
+      ]
+     ],
+     [
+      "Growth Hacker",
+      4
+     ],
+     [
+      "Site Reliability Engineer",
+      4,
+      [
+       "SRE"
+      ]
+     ],
+     [
+      "Bug-Bounty-Jäger",
+      4,
+      [
+       "Bug Bounty Hunter"
+      ]
+     ],
+     [
+      "Chief Digital Officer",
+      4,
+      [
+       "CDO"
+      ]
+     ],
+     [
+      "Chief Information Officer",
+      4,
+      [
+       "CIO"
+      ]
+     ],
+     [
+      "Domainhändler",
+      4,
+      [
+       "Domainer",
+       "Domain-Investor"
+      ]
+     ],
+     [
+      "Webhoster",
+      4,
+      [
+       "Hosting-Anbieter"
+      ]
+     ],
+     [
+      "NFT-Künstler",
+      4,
+      [
+       "NFT Artist"
+      ]
+     ],
+     [
+      "Gold Farmer",
+      4,
+      [
+       "Goldfarmer"
+      ]
+     ],
+     [
+      "Twitch-Moderator",
+      4,
+      [
+       "Chat-Moderator"
+      ]
+     ],
+     [
+      "Virtuelle Assistenz",
+      4,
+      [
+       "Virtual Assistant",
+       "Virtueller Assistent"
+      ]
+     ],
+     [
+      "Chipdesigner",
+      4,
+      [
+       "Chip Designer",
+       "Halbleiterdesigner"
+      ]
+     ],
+     [
+      "Computertechniker",
+      4,
+      [
+       "PC-Techniker",
+       "Computer Technician"
+      ]
+     ],
+     [
+      "Smart-Contract-Auditor",
+      5,
+      [
+       "Smart Contract Auditor"
+      ]
+     ],
+     [
+      "Data Steward",
+      5
+     ],
+     [
+      "Algorithmischer Händler",
+      5,
+      [
+       "Algo-Trader",
+       "Quant-Entwickler",
+       "Hochfrequenzhändler"
+      ]
+     ],
+     [
+      "Sysop",
+      5,
+      [
+       "Mailbox-Betreiber",
+       "BBS-Betreiber"
+      ]
+     ],
+     [
+      "Speedrun-Streamer",
+      5,
+      [
+       "Speedrunner"
+      ]
+     ],
+     [
+      "Motion Designer",
+      4,
+      [
+       "Motion-Grafiker"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a desert or mountain range",
+    "de": "Nenne eine Wüste oder ein Gebirge",
+    "answers": [
+     [
+      "Sahara",
+      0,
+      [
+       "Sahara-Wüste"
+      ]
+     ],
+     [
+      "Alpen",
+      0,
+      [
+       "Alps"
+      ]
+     ],
+     [
+      "Himalaya",
+      0,
+      [
+       "Himalaja"
+      ]
+     ],
+     [
+      "Rocky Mountains",
+      0,
+      [
+       "Rockies"
+      ]
+     ],
+     [
+      "Anden",
+      0,
+      [
+       "Andes"
+      ]
+     ],
+     [
+      "Gobi",
+      0,
+      [
+       "Wüste Gobi",
+       "Gobi Desert"
+      ]
+     ],
+     [
+      "Atacama",
+      2,
+      [
+       "Atacama-Wüste"
+      ]
+     ],
+     [
+      "Kalahari",
+      2
+     ],
+     [
+      "Namib",
+      2
+     ],
+     [
+      "Mojave",
+      2,
+      [
+       "Mojave-Wüste",
+       "Mojave Desert"
+      ]
+     ],
+     [
+      "Sonora-Wüste",
+      2,
+      [
+       "Sonora",
+       "Sonoran Desert"
+      ]
+     ],
+     [
+      "Arabische Wüste",
+      2,
+      [
+       "Arabian Desert"
+      ]
+     ],
+     [
+      "Rub al-Chali",
+      3,
+      [
+       "Rub al Khali",
+       "Empty Quarter",
+       "Leeres Viertel"
+      ]
+     ],
+     [
+      "Thar",
+      3,
+      [
+       "Thar-Wüste",
+       "Große Indische Wüste"
+      ]
+     ],
+     [
+      "Taklamakan",
+      3,
+      [
+       "Taklamakan-Wüste"
+      ]
+     ],
+     [
+      "Antarktis",
+      3,
+      [
+       "Antarktische Wüste",
+       "Antarctica",
+       "Antarctic Desert"
+      ]
+     ],
+     [
+      "Negev",
+      3,
+      [
+       "Negev-Wüste"
+      ]
+     ],
+     [
+      "Sinai",
+      3,
+      [
+       "Sinai-Wüste"
+      ]
+     ],
+     [
+      "Great Victoria Desert",
+      4,
+      [
+       "Große Victoria-Wüste"
+      ]
+     ],
+     [
+      "Simpsonwüste",
+      4,
+      [
+       "Simpson Desert"
+      ]
+     ],
+     [
+      "Great Sandy Desert",
+      4,
+      [
+       "Große Sandwüste"
+      ]
+     ],
+     [
+      "Gibsonwüste",
+      4,
+      [
+       "Gibson Desert"
+      ]
+     ],
+     [
+      "Tanami",
+      4,
+      [
+       "Tanami-Wüste"
+      ]
+     ],
+     [
+      "Danakil",
+      4,
+      [
+       "Danakil-Wüste"
+      ]
+     ],
+     [
+      "Karakum",
+      4,
+      [
+       "Karakum-Wüste",
+       "Kara-Kum"
+      ]
+     ],
+     [
+      "Kysylkum",
+      4,
+      [
+       "Kyzylkum",
+       "Kisilkum"
+      ]
+     ],
+     [
+      "Dascht-e Kawir",
+      4,
+      [
+       "Dasht-e Kavir",
+       "Große Salzwüste"
+      ]
+     ],
+     [
+      "Dascht-e Lut",
+      4,
+      [
+       "Dasht-e Lut",
+       "Lut"
+      ]
+     ],
+     [
+      "Chihuahua-Wüste",
+      4,
+      [
+       "Chihuahuan Desert"
+      ]
+     ],
+     [
+      "Great Basin Desert",
+      4,
+      [
+       "Great Basin"
+      ]
+     ],
+     [
+      "Patagonische Wüste",
+      4,
+      [
+       "Patagonian Desert"
+      ]
+     ],
+     [
+      "Libysche Wüste",
+      4,
+      [
+       "Libyan Desert",
+       "Westliche Wüste"
+      ]
+     ],
+     [
+      "Nubische Wüste",
+      4,
+      [
+       "Nubian Desert"
+      ]
+     ],
+     [
+      "Syrische Wüste",
+      4,
+      [
+       "Syrian Desert"
+      ]
+     ],
+     [
+      "Ténéré",
+      5,
+      [
+       "Tenere"
+      ]
+     ],
+     [
+      "Badain Jaran",
+      5,
+      [
+       "Badain-Jaran-Wüste"
+      ]
+     ],
+     [
+      "Painted Desert",
+      5,
+      [
+       "Bemalte Wüste"
+      ]
+     ],
+     [
+      "Black Rock Desert",
+      5
+     ],
+     [
+      "Sturt Stony Desert",
+      5
+     ],
+     [
+      "Ural",
+      0,
+      [
+       "Uralgebirge",
+       "Ural Mountains"
+      ]
+     ],
+     [
+      "Pyrenäen",
+      2,
+      [
+       "Pyrenees"
+      ]
+     ],
+     [
+      "Karpaten",
+      2,
+      [
+       "Carpathians"
+      ]
+     ],
+     [
+      "Kaukasus",
+      2,
+      [
+       "Caucasus"
+      ]
+     ],
+     [
+      "Appalachen",
+      2,
+      [
+       "Appalachian Mountains",
+       "Appalachians"
+      ]
+     ],
+     [
+      "Atlas",
+      2,
+      [
+       "Atlasgebirge",
+       "Atlas Mountains"
+      ]
+     ],
+     [
+      "Apennin",
+      2,
+      [
+       "Apenninen",
+       "Apennines"
+      ]
+     ],
+     [
+      "Dolomiten",
+      2,
+      [
+       "Dolomites"
+      ]
+     ],
+     [
+      "Harz",
+      2
+     ],
+     [
+      "Schwarzwald",
+      2,
+      [
+       "Black Forest"
+      ]
+     ],
+     [
+      "Erzgebirge",
+      2,
+      [
+       "Ore Mountains"
+      ]
+     ],
+     [
+      "Bayerischer Wald",
+      2
+     ],
+     [
+      "Thüringer Wald",
+      2
+     ],
+     [
+      "Sierra Nevada",
+      2
+     ],
+     [
+      "Riesengebirge",
+      2,
+      [
+       "Krkonoše",
+       "Karkonosze"
+      ]
+     ],
+     [
+      "Tatra",
+      2,
+      [
+       "Hohe Tatra",
+       "Tatras"
+      ]
+     ],
+     [
+      "Jura",
+      3,
+      [
+       "Juragebirge"
+      ]
+     ],
+     [
+      "Vogesen",
+      3,
+      [
+       "Vosges"
+      ]
+     ],
+     [
+      "Taunus",
+      3
+     ],
+     [
+      "Eifel",
+      3
+     ],
+     [
+      "Rhön",
+      3
+     ],
+     [
+      "Fichtelgebirge",
+      3
+     ],
+     [
+      "Sauerland",
+      3,
+      [
+       "Rothaargebirge"
+      ]
+     ],
+     [
+      "Schwäbische Alb",
+      3
+     ],
+     [
+      "Odenwald",
+      3
+     ],
+     [
+      "Allgäuer Alpen",
+      3
+     ],
+     [
+      "Karwendel",
+      3
+     ],
+     [
+      "Kaskadenkette",
+      3,
+      [
+       "Cascade Range",
+       "Cascades"
+      ]
+     ],
+     [
+      "Karakorum",
+      3,
+      [
+       "Karakoram"
+      ]
+     ],
+     [
+      "Hindukusch",
+      3,
+      [
+       "Hindu Kush"
+      ]
+     ],
+     [
+      "Pamir",
+      3
+     ],
+     [
+      "Tian Shan",
+      3,
+      [
+       "Tianshan"
+      ]
+     ],
+     [
+      "Altai",
+      3,
+      [
+       "Altai-Gebirge"
+      ]
+     ],
+     [
+      "Zagros",
+      3,
+      [
+       "Zagrosgebirge"
+      ]
+     ],
+     [
+      "Skanden",
+      3,
+      [
+       "Skandinavisches Gebirge",
+       "Kjølen"
+      ]
+     ],
+     [
+      "Drakensberge",
+      3,
+      [
+       "Drakensberg"
+      ]
+     ],
+     [
+      "Great Dividing Range",
+      3,
+      [
+       "Australische Kordilleren"
+      ]
+     ],
+     [
+      "Sierra Madre",
+      3,
+      [
+       "Sierra Madre Occidental",
+       "Sierra Madre Oriental"
+      ]
+     ],
+     [
+      "Balkangebirge",
+      3,
+      [
+       "Balkan",
+       "Stara Planina"
+      ]
+     ],
+     [
+      "Dinarisches Gebirge",
+      3,
+      [
+       "Dinariden",
+       "Dinarische Alpen"
+      ]
+     ],
+     [
+      "Sudeten",
+      3
+     ],
+     [
+      "Bayerische Alpen",
+      3
+     ],
+     [
+      "Elbsandsteingebirge",
+      3,
+      [
+       "Sächsische Schweiz"
+      ]
+     ],
+     [
+      "Elburs",
+      4,
+      [
+       "Alborz"
+      ]
+     ],
+     [
+      "Taurus",
+      4,
+      [
+       "Taurusgebirge"
+      ]
+     ],
+     [
+      "Pindos",
+      4,
+      [
+       "Pindus"
+      ]
+     ],
+     [
+      "Ruwenzori",
+      4,
+      [
+       "Rwenzori",
+       "Mondberge"
+      ]
+     ],
+     [
+      "Brooks Range",
+      4,
+      [
+       "Brookskette"
+      ]
+     ],
+     [
+      "Alaskakette",
+      4,
+      [
+       "Alaska Range"
+      ]
+     ],
+     [
+      "Südalpen",
+      4,
+      [
+       "Southern Alps"
+      ]
+     ],
+     [
+      "Adirondacks",
+      4,
+      [
+       "Adirondack Mountains"
+      ]
+     ],
+     [
+      "Sierra Morena",
+      4
+     ],
+     [
+      "Kantabrisches Gebirge",
+      4,
+      [
+       "Picos de Europa",
+       "Cantabrian Mountains"
+      ]
+     ],
+     [
+      "Hunsrück",
+      4
+     ],
+     [
+      "Westerwald",
+      4
+     ],
+     [
+      "Spessart",
+      4
+     ],
+     [
+      "Wettersteingebirge",
+      4,
+      [
+       "Wetterstein"
+      ]
+     ],
+     [
+      "Hohe Tauern",
+      4
+     ],
+     [
+      "Rhodopen",
+      4,
+      [
+       "Rhodope"
+      ]
+     ],
+     [
+      "Kunlun",
+      4,
+      [
+       "Kunlun Shan"
+      ]
+     ],
+     [
+      "Transantarktisches Gebirge",
+      5,
+      [
+       "Transantarctic Mountains"
+      ]
+     ],
+     [
+      "Tibesti",
+      5,
+      [
+       "Tibesti-Gebirge"
+      ]
+     ],
+     [
+      "Hoggar",
+      5,
+      [
+       "Ahaggar"
+      ]
+     ],
+     [
+      "Sajan",
+      5,
+      [
+       "Sajangebirge",
+       "Sayan"
+      ]
+     ],
+     [
+      "Werchojansker Gebirge",
+      5,
+      [
+       "Verkhoyansk Range"
+      ]
+     ],
+     [
+      "Mackenzie Mountains",
+      5
+     ],
+     [
+      "Simien",
+      5,
+      [
+       "Simien-Gebirge",
+       "Semien"
+      ]
+     ],
+     [
+      "Ouachita Mountains",
+      5,
+      [
+       "Ouachitas"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+    "de": "Nenne einen Musik-Act, der im Jahr 2000 oder später geboren wurde und auf Spotify über 500.000 monatliche Hörer hat",
+    "answers": [
+     [
+      "Billie Eilish",
+      0
+     ],
+     [
+      "Olivia Rodrigo",
+      0
+     ],
+     [
+      "Tate McRae",
+      0
+     ],
+     [
+      "Benson Boone",
+      0
+     ],
+     [
+      "Ice Spice",
+      0
+     ],
+     [
+      "Sombr",
+      2
+     ],
+     [
+      "Alex Warren",
+      2
+     ],
+     [
+      "The Kid LAROI",
+      2,
+      [
+       "Kid Laroi"
+      ]
+     ],
+     [
+      "PinkPantheress",
+      2,
+      [
+       "Pink Pantheress"
+      ]
+     ],
+     [
+      "Lola Young",
+      2
+     ],
+     [
+      "Addison Rae",
+      2
+     ],
+     [
+      "Ado",
+      2
+     ],
+     [
+      "Rema",
+      2
+     ],
+     [
+      "Tyla",
+      2
+     ],
+     [
+      "Ayra Starr",
+      2
+     ],
+     [
+      "NLE Choppa",
+      2
+     ],
+     [
+      "Lil Tecca",
+      2
+     ],
+     [
+      "Yeat",
+      2
+     ],
+     [
+      "Ken Carson",
+      2
+     ],
+     [
+      "Quevedo",
+      2
+     ],
+     [
+      "Nicki Nicole",
+      2
+     ],
+     [
+      "María Becerra",
+      2,
+      [
+       "Maria Becerra"
+      ]
+     ],
+     [
+      "Natanael Cano",
+      2
+     ],
+     [
+      "Junior H",
+      2
+     ],
+     [
+      "Xavi",
+      2
+     ],
+     [
+      "d4vd",
+      2,
+      [
+       "David"
+      ]
+     ],
+     [
+      "Jessie Murph",
+      2
+     ],
+     [
+      "Reneé Rapp",
+      2,
+      [
+       "Renee Rapp"
+      ]
+     ],
+     [
+      "Bailey Zimmerman",
+      2
+     ],
+     [
+      "Anna",
+      2,
+      [
+       "Anna Pepe"
+      ]
+     ],
+     [
+      "Geolier",
+      2
+     ],
+     [
+      "Pashanim",
+      3
+     ],
+     [
+      "Badmómzjay",
+      3,
+      [
+       "Badmomzjay"
+      ]
+     ],
+     [
+      "Paula Hartmann",
+      3
+     ],
+     [
+      "Destroy Lonely",
+      3
+     ],
+     [
+      "Lil Tjay",
+      3
+     ],
+     [
+      "Lil Mosey",
+      3
+     ],
+     [
+      "Luh Tyler",
+      3
+     ],
+     [
+      "Kay Flock",
+      3
+     ],
+     [
+      "Flo Milli",
+      3
+     ],
+     [
+      "Babytron",
+      3
+     ],
+     [
+      "Bktherula",
+      3
+     ],
+     [
+      "SoFaygo",
+      3
+     ],
+     [
+      "Nettspend",
+      3
+     ],
+     [
+      "Lil Mabu",
+      3
+     ],
+     [
+      "Digga D",
+      3
+     ],
+     [
+      "ArrDee",
+      3
+     ],
+     [
+      "Cat Burns",
+      3
+     ],
+     [
+      "Mimi Webb",
+      3
+     ],
+     [
+      "Griff",
+      3
+     ],
+     [
+      "Holly Humberstone",
+      3
+     ],
+     [
+      "beabadoobee",
+      3
+     ],
+     [
+      "mxmtoon",
+      3
+     ],
+     [
+      "Joshua Bassett",
+      3
+     ],
+     [
+      "Ruel",
+      3
+     ],
+     [
+      "Stephen Sanchez",
+      3
+     ],
+     [
+      "Nessa Barrett",
+      3
+     ],
+     [
+      "GAYLE",
+      3
+     ],
+     [
+      "JVKE",
+      3
+     ],
+     [
+      "Lauren Spencer Smith",
+      3
+     ],
+     [
+      "Gigi Perez",
+      3
+     ],
+     [
+      "Isabel LaRosa",
+      3
+     ],
+     [
+      "Ivan Cornejo",
+      3,
+      [
+       "Iván Cornejo"
+      ]
+     ],
+     [
+      "Chino Pacas",
+      3
+     ],
+     [
+      "DannyLux",
+      3
+     ],
+     [
+      "Trueno",
+      3
+     ],
+     [
+      "Tiago PZK",
+      3
+     ],
+     [
+      "Rusherking",
+      3
+     ],
+     [
+      "KHEA",
+      3
+     ],
+     [
+      "Blessd",
+      3
+     ],
+     [
+      "Blanco",
+      3
+     ],
+     [
+      "Olly",
+      3
+     ],
+     [
+      "Angelina Mango",
+      3
+     ],
+     [
+      "Sangiovanni",
+      4
+     ],
+     [
+      "Madame",
+      4
+     ],
+     [
+      "Ariete",
+      4
+     ],
+     [
+      "Pierre Garnier",
+      4
+     ],
+     [
+      "Theodora",
+      4
+     ],
+     [
+      "Vaundy",
+      4
+     ],
+     [
+      "imase",
+      4
+     ],
+     [
+      "Jeon Somi",
+      4,
+      [
+       "Somi"
+      ]
+     ],
+     [
+      "Charlotte Lawrence",
+      4
+     ],
+     [
+      "Uncle Waffles",
+      4
+     ],
+     [
+      "JoJo Siwa",
+      4
+     ]
+    ]
+   },
+   {
+    "en": "Name something designed to be mounted on a wall or ceiling",
+    "de": "Nenne etwas, das dafür gemacht ist, an Wand oder Decke montiert zu werden",
+    "answers": [
+     [
+      "Lampe",
+      0,
+      [
+       "Deckenlampe",
+       "Deckenleuchte",
+       "Lamp",
+       "Light",
+       "Licht"
+      ]
+     ],
+     [
+      "Rauchmelder",
+      0,
+      [
+       "Smoke Detector",
+       "Feuermelder"
+      ]
+     ],
+     [
+      "Deckenventilator",
+      0,
+      [
+       "Ceiling Fan",
+       "Ventilator"
+      ]
+     ],
+     [
+      "Regal",
+      0,
+      [
+       "Wandregal",
+       "Shelf",
+       "Hängeregal"
+      ]
+     ],
+     [
+      "Spiegel",
+      0,
+      [
+       "Mirror",
+       "Wandspiegel"
+      ]
+     ],
+     [
+      "Wanduhr",
+      0,
+      [
+       "Uhr",
+       "Clock"
+      ]
+     ],
+     [
+      "Bild",
+      0,
+      [
+       "Gemälde",
+       "Bilderrahmen",
+       "Picture",
+       "Painting"
+      ]
+     ],
+     [
+      "Fernseher",
+      2,
+      [
+       "TV",
+       "Wandfernseher",
+       "Flachbildfernseher"
+      ]
+     ],
+     [
+      "Klimaanlage",
+      2,
+      [
+       "Split-Klimagerät",
+       "Air Conditioner"
+      ]
+     ],
+     [
+      "Kronleuchter",
+      2,
+      [
+       "Lüster",
+       "Chandelier"
+      ]
+     ],
+     [
+      "Steckdose",
+      2,
+      [
+       "Outlet",
+       "Socket"
+      ]
+     ],
+     [
+      "Lichtschalter",
+      2,
+      [
+       "Schalter",
+       "Light Switch"
+      ]
+     ],
+     [
+      "Heizkörper",
+      2,
+      [
+       "Heizung",
+       "Radiator"
+      ]
+     ],
+     [
+      "Handtuchhalter",
+      2,
+      [
+       "Handtuchstange",
+       "Towel Rack"
+      ]
+     ],
+     [
+      "Toilettenpapierhalter",
+      2,
+      [
+       "Klopapierhalter",
+       "Toilet Paper Holder"
+      ]
+     ],
+     [
+      "Kleiderhaken",
+      2,
+      [
+       "Haken",
+       "Hook"
+      ]
+     ],
+     [
+      "Garderobe",
+      2,
+      [
+       "Wandgarderobe",
+       "Coat Rack"
+      ]
+     ],
+     [
+      "Hängeschrank",
+      2,
+      [
+       "Wandschrank",
+       "Küchenoberschrank",
+       "Oberschrank"
+      ]
+     ],
+     [
+      "Spiegelschrank",
+      2,
+      [
+       "Medizinschrank",
+       "Medicine Cabinet"
+      ]
+     ],
+     [
+      "Briefkasten",
+      2,
+      [
+       "Mailbox"
+      ]
+     ],
+     [
+      "Hausnummer",
+      2,
+      [
+       "Hausnummernschild"
+      ]
+     ],
+     [
+      "Türklingel",
+      2,
+      [
+       "Klingel",
+       "Doorbell"
+      ]
+     ],
+     [
+      "Überwachungskamera",
+      2,
+      [
+       "Sicherheitskamera",
+       "Kamera",
+       "CCTV",
+       "Security Camera"
+      ]
+     ],
+     [
+      "Bewegungsmelder",
+      2,
+      [
+       "Motion Sensor"
+      ]
+     ],
+     [
+      "Sprinkler",
+      2,
+      [
+       "Sprinkleranlage",
+       "Feuersprinkler"
+      ]
+     ],
+     [
+      "Beamer",
+      2,
+      [
+       "Projektor",
+       "Projector"
+      ]
+     ],
+     [
+      "Dartscheibe",
+      2,
+      [
+       "Dartboard"
+      ]
+     ],
+     [
+      "Basketballkorb",
+      2,
+      [
+       "Basketball Hoop"
+      ]
+     ],
+     [
+      "Poster",
+      2
+     ],
+     [
+      "Kalender",
+      2,
+      [
+       "Wandkalender",
+       "Calendar"
+      ]
+     ],
+     [
+      "Whiteboard",
+      2
+     ],
+     [
+      "Tafel",
+      2,
+      [
+       "Kreidetafel",
+       "Schultafel",
+       "Chalkboard"
+      ]
+     ],
+     [
+      "Pinnwand",
+      2,
+      [
+       "Korkwand",
+       "Bulletin Board"
+      ]
+     ],
+     [
+      "Gardinenstange",
+      2,
+      [
+       "Vorhangstange",
+       "Curtain Rod"
+      ]
+     ],
+     [
+      "Rollo",
+      2,
+      [
+       "Jalousie",
+       "Rollladen",
+       "Blinds"
+      ]
+     ],
+     [
+      "Wandleuchte",
+      2,
+      [
+       "Wandlampe",
+       "Sconce"
+      ]
+     ],
+     [
+      "Waschbecken",
+      2,
+      [
+       "Sink",
+       "Handwaschbecken"
+      ]
+     ],
+     [
+      "Duschkopf",
+      2,
+      [
+       "Regendusche",
+       "Brause",
+       "Shower Head"
+      ]
+     ],
+     [
+      "Schlüsselbrett",
+      2,
+      [
+       "Schlüsselkasten",
+       "Key Holder"
+      ]
+     ],
+     [
+      "Dunstabzugshaube",
+      2,
+      [
+       "Abzugshaube",
+       "Range Hood"
+      ]
+     ],
+     [
+      "Lautsprecher",
+      3,
+      [
+       "Deckenlautsprecher",
+       "Wandlautsprecher",
+       "Speaker"
+      ]
+     ],
+     [
+      "Feuerlöscher",
+      3,
+      [
+       "Fire Extinguisher"
+      ]
+     ],
+     [
+      "Erste-Hilfe-Kasten",
+      3,
+      [
+       "Verbandskasten",
+       "First Aid Kit"
+      ]
+     ],
+     [
+      "Defibrillator",
+      3,
+      [
+       "AED",
+       "Defi"
+      ]
+     ],
+     [
+      "Notausgangsschild",
+      3,
+      [
+       "Exit-Schild",
+       "Fluchtwegschild",
+       "Exit Sign"
+      ]
+     ],
+     [
+      "Thermostat",
+      3,
+      [
+       "Raumthermostat"
+      ]
+     ],
+     [
+      "Seifenspender",
+      3,
+      [
+       "Soap Dispenser"
+      ]
+     ],
+     [
+      "Händetrockner",
+      3,
+      [
+       "Hand Dryer"
+      ]
+     ],
+     [
+      "Papierhandtuchspender",
+      3,
+      [
+       "Handtuchspender"
+      ]
+     ],
+     [
+      "Urinal",
+      3,
+      [
+       "Pissoir"
+      ]
+     ],
+     [
+      "Hänge-WC",
+      3,
+      [
+       "Wand-WC"
+      ]
+     ],
+     [
+      "Durchlauferhitzer",
+      3,
+      [
+       "Boiler",
+       "Warmwasserspeicher",
+       "Therme"
+      ]
+     ],
+     [
+      "Sicherungskasten",
+      3,
+      [
+       "Verteilerkasten",
+       "Fuse Box"
+      ]
+     ],
+     [
+      "Markise",
+      3,
+      [
+       "Awning"
+      ]
+     ],
+     [
+      "Wandteppich",
+      3,
+      [
+       "Tapestry"
+      ]
+     ],
+     [
+      "Kuckucksuhr",
+      3,
+      [
+       "Cuckoo Clock"
+      ]
+     ],
+     [
+      "Geweih",
+      3,
+      [
+       "Jagdtrophäe",
+       "Hirschgeweih",
+       "Trophäe"
+      ]
+     ],
+     [
+      "Gewürzregal",
+      3,
+      [
+       "Spice Rack"
+      ]
+     ],
+     [
+      "Messerleiste",
+      3,
+      [
+       "Magnetleiste",
+       "Knife Strip"
+      ]
+     ],
+     [
+      "Fahrradhalterung",
+      3,
+      [
+       "Fahrrad-Wandhalterung",
+       "Bike Rack"
+      ]
+     ],
+     [
+      "Strahler",
+      3,
+      [
+       "Spot",
+       "Deckenspot",
+       "Einbaustrahler",
+       "Spotlight"
+      ]
+     ],
+     [
+      "Leuchtstoffröhre",
+      3,
+      [
+       "Neonröhre",
+       "Fluorescent Light"
+      ]
+     ],
+     [
+      "Discokugel",
+      3,
+      [
+       "Spiegelkugel",
+       "Disco Ball"
+      ]
+     ],
+     [
+      "Hängesessel",
+      3,
+      [
+       "Hanging Chair"
+      ]
+     ],
+     [
+      "Blumenampel",
+      3,
+      [
+       "Hängepflanze",
+       "Hängetopf",
+       "Hanging Planter"
+      ]
+     ],
+     [
+      "Satellitenschüssel",
+      3,
+      [
+       "Satellite Dish",
+       "Sat-Schüssel"
+      ]
+     ],
+     [
+      "Sprossenwand",
+      4,
+      [
+       "Wall Bars"
+      ]
+     ],
+     [
+      "Klimmzugstange",
+      4,
+      [
+       "Pull-up Bar"
+      ]
+     ],
+     [
+      "WLAN-Access-Point",
+      4,
+      [
+       "Access Point",
+       "WLAN-Router"
+      ]
+     ],
+     [
+      "Stromzähler",
+      4,
+      [
+       "Zähler",
+       "Electricity Meter"
+      ]
+     ],
+     [
+      "Wandtresor",
+      4,
+      [
+       "Wall Safe"
+      ]
+     ],
+     [
+      "Mistelzweig",
+      4,
+      [
+       "Mistel",
+       "Mistletoe"
+      ]
+     ],
+     [
+      "Kruzifix",
+      4,
+      [
+       "Herrgottswinkel",
+       "Kreuz",
+       "Crucifix"
+      ]
+     ],
+     [
+      "Fahnenhalter",
+      4,
+      [
+       "Flaggenhalter",
+       "Flag Holder"
+      ]
+     ],
+     [
+      "Akustikpaneel",
+      4,
+      [
+       "Schallabsorber",
+       "Acoustic Panel"
+      ]
+     ],
+     [
+      "Wäscheaufzug",
+      4,
+      [
+       "Deckenwäschetrockner",
+       "Wäscheleine an der Decke"
+      ]
+     ],
+     [
+      "Deckenrosette",
+      5,
+      [
+       "Stuckrosette",
+       "Ceiling Rose"
+      ]
+     ],
+     [
+      "Patientenlifter",
+      5,
+      [
+       "Deckenlifter",
+       "Ceiling Lift"
+      ]
+     ],
+     [
+      "Wandbrunnen",
+      5,
+      [
+       "Wall Fountain"
+      ]
+     ],
+     [
+      "Weihwasserbecken",
+      5,
+      [
+       "Weihwasserkessel",
+       "Holy Water Font"
+      ]
+     ],
+     [
+      "Feuermelder-Druckknopf",
+      5,
+      [
+       "Handfeuermelder",
+       "Fire Alarm Pull Station"
       ]
      ]
     ]
@@ -3772,25 +3937,25 @@
  "fermi": {
   "questions": [
    {
-    "q": "Wenn der Rapper 50 Cent sein eigenes Körpergewicht in 50-Cent-Euromünzen ausgezahlt bekäme: Wie viel Geld wäre das?",
-    "unit": "Euro",
-    "answer": 6100,
-    "lead": "Fang beim Mann selbst an: ein großer, muskulöser Typ, sagen wir rund 90 Kilogramm. Wie viele Münzen ergeben ein Kilo? Eine 50-Cent-Münze wiegt knapp 8 Gramm, also rechne mit etwa 130 Stück pro Kilogramm.",
-    "source": "European Commission; 50 Cent (Jan 2024)"
+    "q": "Wie viele Dwayne „The Rock“ Johnsons bräuchte man, damit sie zusammen so viel wiegen wie der größte Stein von Stonehenge?",
+    "unit": "Dwayne Johnsons",
+    "answer": 305,
+    "lead": "Stell dir zuerst den Stein vor: vielleicht 6 Meter lang, 2,5 Meter breit und 1 Meter dick, also etwa 15 Kubikmeter. Wie schwer ist Gestein? Rund zweieinhalbmal so schwer wie Wasser, also etwa 2.500 Kilogramm pro Kubikmeter. The Rock selbst wiegt vielleicht 120 Kilogramm.",
+    "source": "English Heritage, WWE"
    },
    {
-    "q": "Wie viele Exemplare des größten Kreuzfahrtschiffs der Welt, der „Icon of the Seas“, bräuchte man, um die gesamte Bevölkerung Islands an Bord zu nehmen?",
-    "unit": "Schiffe",
-    "answer": 53,
-    "lead": "Beginne mit Islands Einwohnerzahl: ein ganzes Land, aber kleiner als viele Großstädte, vielleicht 400.000 Menschen. Wie viele Passagiere passen auf eines der größten Kreuzfahrtschiffe, die je gebaut wurden? Wenn jedes Bett belegt ist, sagen wir 7.000.",
-    "source": "Statistics Iceland; CruiseMapper"
+    "q": "Wie oft müsste Rocky die berühmte Treppe in Philadelphia hinauflaufen, bis er die Höhe des Mount Everest geschafft hat?",
+    "unit": "Mal",
+    "answer": 810,
+    "lead": "Der Everest ist der leichte Teil: fast 9.000 Meter. Wie hoch bringt ihn die Treppe? Es sieht aus wie der Aufstieg bis aufs Dach eines dreistöckigen Hauses. Bei rund 3 Metern pro Stockwerk sind das etwa 9 Meter.",
+    "source": "USGS-Höhendaten"
    },
    {
-    "q": "In der letzten Staffel der US-Sitcom „Friends“ bekamen die sechs Hauptdarsteller je 1 Million US-Dollar pro Folge. Wie viel verdienten sie zusammen pro gesprochenem Wort?",
-    "unit": "US-Dollar",
-    "answer": 2500,
-    "lead": "Nimm eine Folge, also 6 Millionen Dollar für alle sechs zusammen. Wie viele Wörter sagen sie? Eine Folge dauert etwa 22 Minuten, und Menschen sprechen vielleicht 150 Wörter pro Minute. Zieht man Lacher und Gaststars ab, bleiben eher 100 Wörter pro Minute.",
-    "source": "Emory NLP Friends transcripts, season 10"
+    "q": "Mike Tyson gewann 22 Kämpfe durch K. o. in der ersten Runde. Wie viele Minuten stand er in seiner gesamten Profikarriere boxend im Ring?",
+    "unit": "Minuten",
+    "answer": 610,
+    "lead": "Tyson bestritt rund 60 Profikämpfe. Die etwa 20 K.-o.-Siege in der ersten Runde gingen schnell, vielleicht 2 Minuten pro Kampf. Wie lange dauerten die übrigen 40? Manche gingen über die volle Distanz, viele endeten früher. Sagen wir 5 Runden à 3 Minuten, also 15 Minuten pro Kampf.",
+    "source": "ESPN, Kampfbilanz"
    }
   ]
  },
@@ -3798,87 +3963,87 @@
   "rounds": [
    {
     "t": {
-     "n": "Chrysler Building (New York)",
-     "e": "🏙️",
-     "i": "pinhead:skyscraper",
-     "f": "Der Art-déco-Wolkenkratzer in Manhattan ist mit Turmspitze 318,9 m hoch.",
+     "n": "Blauwal (durchschnittliches erwachsenes Weibchen, Draufsicht)",
+     "e": "🐋",
+     "i": "noto:whale",
      "h": 0,
-     "m": 318.9
+     "m": 28.481012658227847,
+     "f": "Länge von der Schnauzenspitze bis zur Kerbe der Schwanzflosse: 27 m."
     },
     "r": {
-     "n": "Flatiron Building (New York)",
-     "e": "🏢",
-     "i": "iconoven:skyscraper",
+     "n": "Schiefer Turm von Pisa",
+     "e": "🗼",
+     "i": "mingcute:pisa-tower-fill",
      "h": 0,
-     "m": 93.57360481616838
+     "m": 56.7
     }
    },
    {
     "t": {
-     "n": "Ei des Elefantenvogels (Durchschnitt)",
-     "e": "🥚",
-     "i": "mdi:egg",
-     "f": "Der ausgestorbene Elefantenvogel aus Madagaskar legte die größten bekannten Vogeleier: Längsachse rund 30 cm.",
+     "n": "DIN-A4-Blatt",
+     "e": "📄",
+     "i": "mingcute:paper-fill",
      "h": 0,
-     "m": 0.3027
+     "m": 0.297,
+     "f": "Höhe eines A4-Blatts: 29,7 cm."
     },
     "r": {
-     "n": "Hühnerei (Durchschnitt)",
-     "e": "🥚",
-     "i": "mdi:egg",
+     "n": "Cornhole-Brett (offizielle Spielfläche)",
+     "e": "🎯",
+     "i": "uix-solid:cornhole",
      "h": 0,
-     "m": 0.05609
+     "m": 1.2192
     }
    },
    {
     "t": {
-     "n": "Diskette (3,5 Zoll, HD)",
-     "e": "💾",
-     "i": "mdi:floppy",
-     "f": "Die Hülle einer HD-Diskette ist 9,4 cm hoch, gespeichert passen darauf 1,44 MB.",
-     "h": 0,
-     "m": 0.094
-    },
-    "r": {
-     "n": "Vinyl-Langspielplatte (LP)",
-     "e": "💿",
-     "i": "mdi:circle",
-     "h": 0,
-     "m": 0.3
-    }
-   },
-   {
-    "t": {
-     "n": "Konzertflügel (Steinway Model D)",
-     "e": "🎹",
-     "i": "game-icons:grand-piano",
-     "f": "Der große Konzertflügel von Steinway ist insgesamt 2,74 m lang.",
+     "n": "Flusspferd (durchschnittliches erwachsenes Tier)",
+     "e": "🦛",
+     "i": "iconoven:hippo",
      "h": 1,
-     "m": 2.74
+     "m": 3.792,
+     "f": "Rund 3,8 m lang, aber nur etwa 1,58 m hoch."
     },
     "r": {
-     "n": "Geige (Stradivari von 1693)",
-     "e": "🎻",
-     "i": "mdi:violin",
-     "h": 0,
-     "m": 0.59
+     "n": "Merinoschaf (durchschnittliches Mutterschaf)",
+     "e": "🐑",
+     "i": "game-icons:sheep",
+     "h": 1,
+     "m": 1.106096
     }
    },
    {
     "t": {
-     "n": "Amerikanischer Bison (ausgewachsener Bulle)",
-     "e": "🦬",
-     "i": "game-icons:bison",
-     "f": "Ein ausgewachsener Bisonbulle hat eine Schulterhöhe von rund 1,75 m.",
+     "n": "Pfotenabdruck einer Löwin (Vorderpfote)",
+     "e": "🐾",
+     "i": "mdi:paw",
      "h": 0,
-     "m": 1.75
+     "m": 0.127,
+     "f": "Der Abdruck der Vorderpfote einer afrikanischen Löwin zeigt vier Zehenballen und einen dreilappigen Hauptballen."
     },
     "r": {
-     "n": "Asiatischer Elefant (ausgewachsener Bulle)",
-     "e": "🐘",
-     "i": "game-icons:elephant",
+     "n": "Nintendo-DS-Spielmodul",
+     "e": "🎮",
+     "i": "mdi:sd-card",
      "h": 0,
-     "m": 2.895
+     "m": 0.035
+    }
+   },
+   {
+    "t": {
+     "n": "US-amerikanische King-Size-Matratze (Nennmaß)",
+     "e": "🛏️",
+     "i": "uix-solid:mattress",
+     "h": 0,
+     "m": 2.032,
+     "f": "Länge der Matratze in der Draufsicht: 2,03 m."
+    },
+    "r": {
+     "n": "Samsung-Fernseher N5300 (32 Zoll)",
+     "e": "📺",
+     "i": "mdi:television",
+     "h": 1,
+     "m": 0.7340599999999999
     }
    }
   ]
