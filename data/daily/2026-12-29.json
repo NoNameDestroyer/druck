@@ -1,0 +1,3481 @@
+{
+ "date": "2026-12-29",
+ "wordle": {
+  "word": "imply",
+  "lang": "en",
+  "de": "andeuten",
+  "hint": "Etwas zu verstehen geben, ohne es offen auszusprechen"
+ },
+ "travle": {
+  "from": "South Africa",
+  "to": "Somalia",
+  "de_from": "Südafrika",
+  "de_to": "Somalia"
+ },
+ "krillion": {
+  "day": 167,
+  "prompts": [
+   {
+    "en": "Name something that gives off light without electricity",
+    "de": "Nenne etwas, das ohne Strom Licht abgibt",
+    "answers": [
+     [
+      "Sonne",
+      0,
+      [
+       "Sun"
+      ]
+     ],
+     [
+      "Kerze",
+      0,
+      [
+       "Candle",
+       "Teelicht",
+       "Tealight"
+      ]
+     ],
+     [
+      "Feuer",
+      0,
+      [
+       "Fire",
+       "Flamme",
+       "Flame"
+      ]
+     ],
+     [
+      "Glühwürmchen",
+      0,
+      [
+       "Firefly",
+       "Leuchtkäfer",
+       "Lightning bug",
+       "Glühwurm"
+      ]
+     ],
+     [
+      "Lagerfeuer",
+      0,
+      [
+       "Campfire",
+       "Bonfire"
+      ]
+     ],
+     [
+      "Fackel",
+      0,
+      [
+       "Torch"
+      ]
+     ],
+     [
+      "Streichholz",
+      0,
+      [
+       "Match",
+       "Zündholz"
+      ]
+     ],
+     [
+      "Blitz",
+      2,
+      [
+       "Lightning",
+       "Gewitterblitz"
+      ]
+     ],
+     [
+      "Sterne",
+      2,
+      [
+       "Star",
+       "Stern",
+       "Stars"
+      ]
+     ],
+     [
+      "Öllampe",
+      2,
+      [
+       "Oil lamp",
+       "Petroleumlampe",
+       "Kerosene lamp"
+      ]
+     ],
+     [
+      "Kamin",
+      2,
+      [
+       "Fireplace",
+       "Kaminfeuer"
+      ]
+     ],
+     [
+      "Lava",
+      2,
+      [
+       "Magma",
+       "Vulkan",
+       "Volcano"
+      ]
+     ],
+     [
+      "Knicklicht",
+      2,
+      [
+       "Glow stick",
+       "Leuchtstab",
+       "Lightstick"
+      ]
+     ],
+     [
+      "Feuerwerk",
+      2,
+      [
+       "Fireworks",
+       "Rakete"
+      ]
+     ],
+     [
+      "Wunderkerze",
+      2,
+      [
+       "Sparkler"
+      ]
+     ],
+     [
+      "Leuchtfarbe",
+      2,
+      [
+       "Glow-in-the-dark paint",
+       "Nachleuchtende Farbe",
+       "Glow in the dark"
+      ]
+     ],
+     [
+      "Gaslaterne",
+      2,
+      [
+       "Gas lamp",
+       "Gaslampe",
+       "Gas lantern"
+      ]
+     ],
+     [
+      "Feuerzeug",
+      2,
+      [
+       "Lighter"
+      ]
+     ],
+     [
+      "Polarlicht",
+      2,
+      [
+       "Aurora",
+       "Nordlicht",
+       "Northern lights",
+       "Aurora borealis"
+      ]
+     ],
+     [
+      "Glut",
+      2,
+      [
+       "Embers",
+       "Kohlenglut",
+       "Glowing coals"
+      ]
+     ],
+     [
+      "Leuchtrakete",
+      2,
+      [
+       "Flare",
+       "Signalfackel",
+       "Seenotfackel"
+      ]
+     ],
+     [
+      "Meteor",
+      2,
+      [
+       "Sternschnuppe",
+       "Shooting star"
+      ]
+     ],
+     [
+      "Tiefseeanglerfisch",
+      3,
+      [
+       "Anglerfish",
+       "Anglerfisch"
+      ]
+     ],
+     [
+      "Quallen",
+      3,
+      [
+       "Jellyfish",
+       "Qualle"
+      ]
+     ],
+     [
+      "Komet",
+      3,
+      [
+       "Comet"
+      ]
+     ],
+     [
+      "Petroleumlampe",
+      3,
+      [
+       "Paraffin lamp"
+      ]
+     ],
+     [
+      "Laterne",
+      3,
+      [
+       "Lantern",
+       "Sturmlaterne",
+       "Hurricane lamp"
+      ]
+     ],
+     [
+      "Himmelslaterne",
+      3,
+      [
+       "Sky lantern",
+       "Kongming-Laterne",
+       "Kongming lantern"
+      ]
+     ],
+     [
+      "Tritium-Leuchtmarker",
+      4,
+      [
+       "Tritium",
+       "Tritiumlicht",
+       "Betalight",
+       "Tritium vial"
+      ]
+     ],
+     [
+      "Biolumineszenzalgen",
+      3,
+      [
+       "Bioluminescent plankton",
+       "Meeresleuchten",
+       "Dinoflagellaten",
+       "Dinoflagellates",
+       "Sea sparkle"
+      ]
+     ],
+     [
+      "Leuchtpilze",
+      3,
+      [
+       "Glowing mushroom",
+       "Foxfire",
+       "Hallimasch",
+       "Bioluminescent fungi"
+      ]
+     ],
+     [
+      "Glühwürmchenlarve",
+      4,
+      [
+       "Glowworm",
+       "Glühwurmlarve",
+       "Arachnocampa"
+      ]
+     ],
+     [
+      "Phosphor",
+      3,
+      [
+       "Phosphorus",
+       "Weißer Phosphor",
+       "White phosphorus"
+      ]
+     ],
+     [
+      "Radium",
+      4,
+      [
+       "Radiumleuchtfarbe",
+       "Radium paint"
+      ]
+     ],
+     [
+      "Hochofen",
+      3,
+      [
+       "Blast furnace",
+       "Schmiedefeuer",
+       "Forge",
+       "Esse"
+      ]
+     ],
+     [
+      "Glühendes Metall",
+      3,
+      [
+       "Red-hot metal",
+       "Glühendes Eisen",
+       "Molten metal"
+      ]
+     ],
+     [
+      "Waldbrand",
+      3,
+      [
+       "Wildfire",
+       "Forest fire",
+       "Buschfeuer"
+      ]
+     ],
+     [
+      "Kerosinbrenner",
+      4,
+      [
+       "Primus",
+       "Spirituskocher",
+       "Camping stove"
+      ]
+     ],
+     [
+      "Gaskocher",
+      3,
+      [
+       "Gas stove",
+       "Gasherd",
+       "Bunsenbrenner",
+       "Bunsen burner"
+      ]
+     ],
+     [
+      "Grill",
+      3,
+      [
+       "Grillkohle",
+       "Charcoal grill",
+       "Barbecue",
+       "BBQ"
+      ]
+     ],
+     [
+      "Neutronenstern",
+      4,
+      [
+       "Neutron star",
+       "Pulsar"
+      ]
+     ],
+     [
+      "Supernova",
+      4
+     ],
+     [
+      "Kugelblitz",
+      4,
+      [
+       "Ball lightning"
+      ]
+     ],
+     [
+      "Elmsfeuer",
+      4,
+      [
+       "St. Elmo's fire",
+       "Saint Elmo's fire"
+      ]
+     ],
+     [
+      "Tribolumineszenz",
+      5,
+      [
+       "Triboluminescence",
+       "Wint-O-Green",
+       "Zerbissene Pfefferminzbonbons"
+      ]
+     ],
+     [
+      "Sonolumineszenz",
+      5,
+      [
+       "Sonoluminescence",
+       "Pistolenkrebs",
+       "Pistol shrimp"
+      ]
+     ],
+     [
+      "Kalklicht",
+      4,
+      [
+       "Limelight",
+       "Drummondsches Licht",
+       "Drummond light"
+      ]
+     ],
+     [
+      "Gasglühstrumpf",
+      4,
+      [
+       "Gas mantle",
+       "Auerlicht",
+       "Welsbach mantle"
+      ]
+     ],
+     [
+      "Laternenfisch",
+      4,
+      [
+       "Lanternfish",
+       "Myctophidae"
+      ]
+     ],
+     [
+      "Cucujo-Käfer",
+      5,
+      [
+       "Cucujo",
+       "Pyrophorus",
+       "Click beetle",
+       "Schnellkäfer"
+      ]
+     ],
+     [
+      "Tscherenkow-Strahlung",
+      5,
+      [
+       "Cherenkov radiation",
+       "Cherenkov",
+       "Tscherenkow-Licht"
+      ]
+     ],
+     [
+      "Vulkanblitz",
+      5,
+      [
+       "Volcanic lightning",
+       "Dirty thunderstorm"
+      ]
+     ],
+     [
+      "Talglicht",
+      5,
+      [
+       "Tallow candle",
+       "Rush light",
+       "Binsenlicht",
+       "Tranlampe"
+      ]
+     ],
+     [
+      "Fackellicht",
+      3,
+      [
+       "Tiki torch",
+       "Gartenfackel"
+      ]
+     ],
+     [
+      "Weihnachtskerzen",
+      3,
+      [
+       "Adventskranz",
+       "Advent wreath"
+      ]
+     ],
+     [
+      "Mond",
+      2,
+      [
+       "Moon",
+       "Vollmond",
+       "Full moon"
+      ]
+     ],
+     [
+      "Leuchtkalmar",
+      4,
+      [
+       "Firefly squid",
+       "Hotaru-ika",
+       "Watasenia"
+      ]
+     ],
+     [
+      "Feuerspucken",
+      4,
+      [
+       "Fire breathing",
+       "Feuerschlucker",
+       "Fire eater"
+      ]
+     ],
+     [
+      "Karbidlampe",
+      5,
+      [
+       "Carbide lamp",
+       "Acetylenlampe",
+       "Acetylene lamp",
+       "Grubenlampe"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name an international brand based in Europe",
+    "de": "Nenne eine internationale Marke mit Sitz in Europa",
+    "answers": [
+     [
+      "IKEA",
+      0
+     ],
+     [
+      "Volkswagen",
+      0,
+      [
+       "VW"
+      ]
+     ],
+     [
+      "Adidas",
+      0
+     ],
+     [
+      "Nestlé",
+      0,
+      [
+       "Nestle"
+      ]
+     ],
+     [
+      "BMW",
+      0
+     ],
+     [
+      "Mercedes-Benz",
+      0,
+      [
+       "Mercedes",
+       "Daimler"
+      ]
+     ],
+     [
+      "H&M",
+      0,
+      [
+       "Hennes & Mauritz",
+       "H and M"
+      ]
+     ],
+     [
+      "Lego",
+      0
+     ],
+     [
+      "Zara",
+      2,
+      [
+       "Inditex"
+      ]
+     ],
+     [
+      "Puma",
+      2
+     ],
+     [
+      "Siemens",
+      2
+     ],
+     [
+      "Bosch",
+      2
+     ],
+     [
+      "Nivea",
+      2,
+      [
+       "Beiersdorf"
+      ]
+     ],
+     [
+      "Haribo",
+      2
+     ],
+     [
+      "Audi",
+      2
+     ],
+     [
+      "Porsche",
+      2
+     ],
+     [
+      "Ferrari",
+      2
+     ],
+     [
+      "Spotify",
+      2
+     ],
+     [
+      "Nokia",
+      2
+     ],
+     [
+      "Philips",
+      2
+     ],
+     [
+      "Heineken",
+      2
+     ],
+     [
+      "Red Bull",
+      2
+     ],
+     [
+      "Rolex",
+      2
+     ],
+     [
+      "Chanel",
+      2
+     ],
+     [
+      "Louis Vuitton",
+      2,
+      [
+       "LV",
+       "LVMH"
+      ]
+     ],
+     [
+      "Gucci",
+      2
+     ],
+     [
+      "Prada",
+      2
+     ],
+     [
+      "Shell",
+      2
+     ],
+     [
+      "Unilever",
+      2
+     ],
+     [
+      "L'Oréal",
+      2,
+      [
+       "LOreal",
+       "L'Oreal"
+      ]
+     ],
+     [
+      "SAP",
+      2
+     ],
+     [
+      "Lidl",
+      2
+     ],
+     [
+      "Aldi",
+      2
+     ],
+     [
+      "Airbus",
+      2
+     ],
+     [
+      "Fiat",
+      2
+     ],
+     [
+      "Renault",
+      2
+     ],
+     [
+      "Peugeot",
+      2,
+      [
+       "Stellantis"
+      ]
+     ],
+     [
+      "Danone",
+      2
+     ],
+     [
+      "Michelin",
+      2
+     ],
+     [
+      "Dr. Oetker",
+      2,
+      [
+       "Oetker"
+      ]
+     ],
+     [
+      "Milka",
+      3
+     ],
+     [
+      "Ritter Sport",
+      3
+     ],
+     [
+      "Lindt",
+      2,
+      [
+       "Lindt & Sprüngli"
+      ]
+     ],
+     [
+      "Nutella",
+      2,
+      [
+       "Ferrero"
+      ]
+     ],
+     [
+      "Volvo",
+      2
+     ],
+     [
+      "Ericsson",
+      3
+     ],
+     [
+      "Carlsberg",
+      3
+     ],
+     [
+      "Guinness",
+      3,
+      [
+       "Diageo"
+      ]
+     ],
+     [
+      "Burberry",
+      3
+     ],
+     [
+      "Hermès",
+      3,
+      [
+       "Hermes"
+      ]
+     ],
+     [
+      "Dior",
+      3,
+      [
+       "Christian Dior"
+      ]
+     ],
+     [
+      "Lamborghini",
+      3
+     ],
+     [
+      "Barilla",
+      3
+     ],
+     [
+      "Lufthansa",
+      3
+     ],
+     [
+      "Ryanair",
+      3
+     ],
+     [
+      "DHL",
+      3,
+      [
+       "Deutsche Post"
+      ]
+     ],
+     [
+      "Allianz",
+      3
+     ],
+     [
+      "Deutsche Telekom",
+      3,
+      [
+       "Telekom",
+       "T-Mobile"
+      ]
+     ],
+     [
+      "Vodafone",
+      3
+     ],
+     [
+      "Tesco",
+      3
+     ],
+     [
+      "Primark",
+      3
+     ],
+     [
+      "Benetton",
+      3,
+      [
+       "United Colors of Benetton"
+      ]
+     ],
+     [
+      "Swatch",
+      3
+     ],
+     [
+      "Nespresso",
+      3
+     ],
+     [
+      "Bic",
+      3
+     ],
+     [
+      "Electrolux",
+      3
+     ],
+     [
+      "Miele",
+      3
+     ],
+     [
+      "Braun",
+      3
+     ],
+     [
+      "Rimowa",
+      4
+     ],
+     [
+      "Faber-Castell",
+      4
+     ],
+     [
+      "Stabilo",
+      4
+     ],
+     [
+      "Montblanc",
+      4,
+      [
+       "Mont Blanc"
+      ]
+     ],
+     [
+      "Vorwerk",
+      4,
+      [
+       "Thermomix"
+      ]
+     ],
+     [
+      "Kärcher",
+      4,
+      [
+       "Karcher"
+      ]
+     ],
+     [
+      "Tchibo",
+      4
+     ],
+     [
+      "Jägermeister",
+      4,
+      [
+       "Jagermeister"
+      ]
+     ],
+     [
+      "Absolut",
+      4,
+      [
+       "Absolut Vodka"
+      ]
+     ],
+     [
+      "Bacardi",
+      4
+     ],
+     [
+      "Bang & Olufsen",
+      4,
+      [
+       "B&O"
+      ]
+     ],
+     [
+      "Husqvarna",
+      4
+     ],
+     [
+      "Rituals",
+      4
+     ],
+     [
+      "Zalando",
+      4
+     ],
+     [
+      "Booking.com",
+      4,
+      [
+       "Booking"
+      ]
+     ],
+     [
+      "Skype",
+      4
+     ],
+     [
+      "Arm",
+      4,
+      [
+       "ARM Holdings"
+      ]
+     ],
+     [
+      "ASML",
+      4
+     ],
+     [
+      "Novo Nordisk",
+      4
+     ],
+     [
+      "Bayer",
+      3
+     ],
+     [
+      "BASF",
+      3
+     ],
+     [
+      "Pandora",
+      4
+     ],
+     [
+      "Moleskine",
+      5
+     ],
+     [
+      "Bialetti",
+      5
+     ],
+     [
+      "Fjällräven",
+      5,
+      [
+       "Fjallraven"
+      ]
+     ],
+     [
+      "Victorinox",
+      5,
+      [
+       "Schweizer Taschenmesser",
+       "Swiss Army Knife"
+      ]
+     ],
+     [
+      "Playmobil",
+      4
+     ],
+     [
+      "Schwarzkopf",
+      4,
+      [
+       "Henkel"
+      ]
+     ],
+     [
+      "Würth",
+      5,
+      [
+       "Wurth"
+      ]
+     ],
+     [
+      "Stihl",
+      5
+     ],
+     [
+      "Zeiss",
+      5,
+      [
+       "Carl Zeiss"
+      ]
+     ],
+     [
+      "Leica",
+      4
+     ],
+     [
+      "Sennheiser",
+      4
+     ],
+     [
+      "Revolut",
+      5
+     ]
+    ]
+   },
+   {
+    "en": "Name a mental health condition",
+    "de": "Nenne eine psychische Erkrankung",
+    "answers": [
+     [
+      "Depression",
+      0,
+      [
+       "Major depression",
+       "Depressive Störung"
+      ]
+     ],
+     [
+      "Angststörung",
+      0,
+      [
+       "Anxiety",
+       "Anxiety disorder",
+       "Generalisierte Angststörung",
+       "GAD"
+      ]
+     ],
+     [
+      "ADHS",
+      0,
+      [
+       "ADHD",
+       "ADS",
+       "ADD"
+      ]
+     ],
+     [
+      "Schizophrenie",
+      0,
+      [
+       "Schizophrenia"
+      ]
+     ],
+     [
+      "Bipolare Störung",
+      0,
+      [
+       "Bipolar disorder",
+       "Bipolar",
+       "Manische Depression",
+       "Manic depression"
+      ]
+     ],
+     [
+      "Zwangsstörung",
+      0,
+      [
+       "OCD",
+       "Zwangserkrankung",
+       "Obsessive-compulsive disorder"
+      ]
+     ],
+     [
+      "PTBS",
+      0,
+      [
+       "PTSD",
+       "Posttraumatische Belastungsstörung",
+       "Post-traumatic stress disorder"
+      ]
+     ],
+     [
+      "Essstörung",
+      2,
+      [
+       "Eating disorder"
+      ]
+     ],
+     [
+      "Magersucht",
+      2,
+      [
+       "Anorexie",
+       "Anorexia",
+       "Anorexia nervosa"
+      ]
+     ],
+     [
+      "Bulimie",
+      2,
+      [
+       "Bulimia",
+       "Bulimia nervosa"
+      ]
+     ],
+     [
+      "Binge-Eating-Störung",
+      2,
+      [
+       "Binge eating disorder",
+       "BED"
+      ]
+     ],
+     [
+      "Panikstörung",
+      2,
+      [
+       "Panic disorder",
+       "Panikattacken"
+      ]
+     ],
+     [
+      "Soziale Phobie",
+      2,
+      [
+       "Social anxiety",
+       "Soziale Angststörung",
+       "Social phobia"
+      ]
+     ],
+     [
+      "Phobie",
+      2,
+      [
+       "Phobia",
+       "Spezifische Phobie"
+      ]
+     ],
+     [
+      "Borderline",
+      2,
+      [
+       "Borderline-Persönlichkeitsstörung",
+       "BPD",
+       "Emotional instabile Persönlichkeitsstörung"
+      ]
+     ],
+     [
+      "Burn-out",
+      2,
+      [
+       "Burnout",
+       "Erschöpfungssyndrom"
+      ]
+     ],
+     [
+      "Sucht",
+      2,
+      [
+       "Addiction",
+       "Abhängigkeit",
+       "Suchterkrankung",
+       "Alkoholismus",
+       "Alcoholism"
+      ]
+     ],
+     [
+      "Autismus",
+      2,
+      [
+       "Autism",
+       "Autismus-Spektrum-Störung",
+       "ASD",
+       "Asperger"
+      ]
+     ],
+     [
+      "Demenz",
+      2,
+      [
+       "Dementia",
+       "Alzheimer"
+      ]
+     ],
+     [
+      "Winterdepression",
+      2,
+      [
+       "SAD",
+       "Saisonal abhängige Depression",
+       "Seasonal affective disorder"
+      ]
+     ],
+     [
+      "Wochenbettdepression",
+      2,
+      [
+       "Postpartale Depression",
+       "Postpartum depression",
+       "PPD"
+      ]
+     ],
+     [
+      "Narzisstische Persönlichkeitsstörung",
+      2,
+      [
+       "NPD",
+       "Narcissistic personality disorder",
+       "Narzissmus"
+      ]
+     ],
+     [
+      "Dissoziative Identitätsstörung",
+      2,
+      [
+       "DID",
+       "Multiple Persönlichkeit",
+       "Multiple personality disorder"
+      ]
+     ],
+     [
+      "Agoraphobie",
+      3,
+      [
+       "Agoraphobia",
+       "Platzangst"
+      ]
+     ],
+     [
+      "Klaustrophobie",
+      3,
+      [
+       "Claustrophobia"
+      ]
+     ],
+     [
+      "Hypochondrie",
+      3,
+      [
+       "Hypochondria",
+       "Krankheitsangststörung",
+       "Illness anxiety disorder"
+      ]
+     ],
+     [
+      "Psychose",
+      2,
+      [
+       "Psychosis"
+      ]
+     ],
+     [
+      "Dysthymie",
+      3,
+      [
+       "Dysthymia",
+       "Persistierende depressive Störung",
+       "Persistent depressive disorder"
+      ]
+     ],
+     [
+      "Antisoziale Persönlichkeitsstörung",
+      3,
+      [
+       "ASPD",
+       "Soziopathie",
+       "Psychopathie",
+       "Sociopathy"
+      ]
+     ],
+     [
+      "Tourette-Syndrom",
+      3,
+      [
+       "Tourette",
+       "Tourette's"
+      ]
+     ],
+     [
+      "Trichotillomanie",
+      3,
+      [
+       "Trichotillomania"
+      ]
+     ],
+     [
+      "Dermatillomanie",
+      4,
+      [
+       "Skin picking",
+       "Excoriation disorder"
+      ]
+     ],
+     [
+      "Körperdysmorphe Störung",
+      3,
+      [
+       "Body dysmorphia",
+       "BDD",
+       "Dysmorphophobie"
+      ]
+     ],
+     [
+      "Pica",
+      4
+     ],
+     [
+      "Spielsucht",
+      3,
+      [
+       "Gambling addiction",
+       "Pathologisches Spielen",
+       "Gambling disorder"
+      ]
+     ],
+     [
+      "Insomnie",
+      3,
+      [
+       "Insomnia",
+       "Schlafstörung",
+       "Schlaflosigkeit"
+      ]
+     ],
+     [
+      "Schizoaffektive Störung",
+      3,
+      [
+       "Schizoaffective disorder"
+      ]
+     ],
+     [
+      "Depersonalisation",
+      3,
+      [
+       "Derealisation",
+       "Depersonalization disorder",
+       "Derealization"
+      ]
+     ],
+     [
+      "Anpassungsstörung",
+      3,
+      [
+       "Adjustment disorder"
+      ]
+     ],
+     [
+      "Paranoide Persönlichkeitsstörung",
+      3,
+      [
+       "Paranoid personality disorder",
+       "Paranoia"
+      ]
+     ],
+     [
+      "Messie-Syndrom",
+      3,
+      [
+       "Hoarding",
+       "Hoarding disorder",
+       "Pathologisches Horten"
+      ]
+     ],
+     [
+      "Kleptomanie",
+      3,
+      [
+       "Kleptomania"
+      ]
+     ],
+     [
+      "Pyromanie",
+      3,
+      [
+       "Pyromania"
+      ]
+     ],
+     [
+      "Selektiver Mutismus",
+      4,
+      [
+       "Selective mutism"
+      ]
+     ],
+     [
+      "Ängstlich-vermeidende Persönlichkeitsstörung",
+      4,
+      [
+       "Avoidant personality disorder",
+       "AvPD"
+      ]
+     ],
+     [
+      "Histrionische Persönlichkeitsstörung",
+      4,
+      [
+       "Histrionic personality disorder",
+       "HPD"
+      ]
+     ],
+     [
+      "Dependente Persönlichkeitsstörung",
+      4,
+      [
+       "Dependent personality disorder",
+       "DPD"
+      ]
+     ],
+     [
+      "Schizoide Persönlichkeitsstörung",
+      4,
+      [
+       "Schizoid personality disorder"
+      ]
+     ],
+     [
+      "Schizotype Störung",
+      4,
+      [
+       "Schizotypal personality disorder"
+      ]
+     ],
+     [
+      "Zyklothymie",
+      4,
+      [
+       "Cyclothymia"
+      ]
+     ],
+     [
+      "Prämenstruelle dysphorische Störung",
+      4,
+      [
+       "PMDD"
+      ]
+     ],
+     [
+      "ARFID",
+      4,
+      [
+       "Vermeidend-restriktive Ernährungsstörung",
+       "Avoidant/restrictive food intake disorder"
+      ]
+     ],
+     [
+      "Somatisierungsstörung",
+      4,
+      [
+       "Somatic symptom disorder",
+       "Somatoforme Störung"
+      ]
+     ],
+     [
+      "Konversionsstörung",
+      4,
+      [
+       "Conversion disorder",
+       "Dissoziative Bewegungsstörung",
+       "Functional neurological disorder"
+      ]
+     ],
+     [
+      "Akute Belastungsreaktion",
+      4,
+      [
+       "Acute stress disorder"
+      ]
+     ],
+     [
+      "Komplexe PTBS",
+      4,
+      [
+       "C-PTSD",
+       "CPTSD",
+       "Complex PTSD"
+      ]
+     ],
+     [
+      "Bindungsstörung",
+      4,
+      [
+       "Reactive attachment disorder",
+       "RAD"
+      ]
+     ],
+     [
+      "Oppositionelles Trotzverhalten",
+      4,
+      [
+       "ODD",
+       "Oppositional defiant disorder"
+      ]
+     ],
+     [
+      "Störung des Sozialverhaltens",
+      4,
+      [
+       "Conduct disorder"
+      ]
+     ],
+     [
+      "Intermittierende explosible Störung",
+      5,
+      [
+       "Intermittent explosive disorder",
+       "IED"
+      ]
+     ],
+     [
+      "Capgras-Syndrom",
+      5,
+      [
+       "Capgras delusion"
+      ]
+     ],
+     [
+      "Cotard-Syndrom",
+      5,
+      [
+       "Cotard's syndrome",
+       "Cotard delusion"
+      ]
+     ],
+     [
+      "Münchhausen-Syndrom",
+      4,
+      [
+       "Munchausen syndrome",
+       "Artifizielle Störung",
+       "Factitious disorder"
+      ]
+     ],
+     [
+      "Münchhausen-Stellvertretersyndrom",
+      5,
+      [
+       "Munchausen by proxy",
+       "Factitious disorder imposed on another"
+      ]
+     ],
+     [
+      "Folie à deux",
+      5,
+      [
+       "Induzierte wahnhafte Störung",
+       "Shared psychotic disorder"
+      ]
+     ],
+     [
+      "Wahnhafte Störung",
+      4,
+      [
+       "Delusional disorder"
+      ]
+     ],
+     [
+      "Katatonie",
+      4,
+      [
+       "Catatonia"
+      ]
+     ],
+     [
+      "Delir",
+      4,
+      [
+       "Delirium"
+      ]
+     ],
+     [
+      "Körperintegritätsidentitätsstörung",
+      5,
+      [
+       "BIID",
+       "Body integrity dysphoria"
+      ]
+     ],
+     [
+      "Ekbom-Syndrom",
+      5,
+      [
+       "Dermatozoenwahn",
+       "Delusional parasitosis"
+      ]
+     ],
+     [
+      "Rumination-Störung",
+      5,
+      [
+       "Rumination disorder",
+       "Ruminationsstörung"
+      ]
+     ],
+     [
+      "Diogenes-Syndrom",
+      5,
+      [
+       "Diogenes syndrome"
+      ]
+     ],
+     [
+      "Prolonged Grief Disorder",
+      5,
+      [
+       "Anhaltende Trauerstörung",
+       "Komplizierte Trauer",
+       "Complicated grief"
+      ]
+     ],
+     [
+      "Internetsucht",
+      3,
+      [
+       "Internet addiction",
+       "Gaming disorder",
+       "Computerspielsucht"
+      ]
+     ],
+     [
+      "Trennungsangststörung",
+      4,
+      [
+       "Separation anxiety disorder",
+       "Trennungsangst"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a pro sports team with yellow in its logo",
+    "de": "Nenne ein Profisportteam mit Gelb im Logo",
+    "answers": [
+     [
+      "Borussia Dortmund",
+      0,
+      [
+       "BVB",
+       "Dortmund"
+      ]
+     ],
+     [
+      "Pittsburgh Steelers",
+      0,
+      [
+       "Steelers"
+      ]
+     ],
+     [
+      "Los Angeles Lakers",
+      0,
+      [
+       "Lakers",
+       "LA Lakers"
+      ]
+     ],
+     [
+      "Green Bay Packers",
+      0,
+      [
+       "Packers"
+      ]
+     ],
+     [
+      "Golden State Warriors",
+      0,
+      [
+       "Warriors"
+      ]
+     ],
+     [
+      "FC Barcelona",
+      0,
+      [
+       "Barcelona",
+       "Barça",
+       "Barca"
+      ]
+     ],
+     [
+      "Boca Juniors",
+      2,
+      [
+       "Boca"
+      ]
+     ],
+     [
+      "Villarreal",
+      2,
+      [
+       "Villarreal CF",
+       "Gelbes U-Boot"
+      ]
+     ],
+     [
+      "Pittsburgh Penguins",
+      2,
+      [
+       "Penguins"
+      ]
+     ],
+     [
+      "Pittsburgh Pirates",
+      2,
+      [
+       "Pirates"
+      ]
+     ],
+     [
+      "Boston Bruins",
+      2,
+      [
+       "Bruins"
+      ]
+     ],
+     [
+      "Indiana Pacers",
+      2,
+      [
+       "Pacers"
+      ]
+     ],
+     [
+      "Denver Nuggets",
+      2,
+      [
+       "Nuggets"
+      ]
+     ],
+     [
+      "Utah Jazz",
+      2,
+      [
+       "Jazz"
+      ]
+     ],
+     [
+      "Minnesota Vikings",
+      2,
+      [
+       "Vikings"
+      ]
+     ],
+     [
+      "Los Angeles Rams",
+      2,
+      [
+       "Rams",
+       "LA Rams"
+      ]
+     ],
+     [
+      "Los Angeles Chargers",
+      2,
+      [
+       "Chargers",
+       "LA Chargers"
+      ]
+     ],
+     [
+      "New Orleans Saints",
+      2,
+      [
+       "Saints"
+      ]
+     ],
+     [
+      "Washington Commanders",
+      2,
+      [
+       "Commanders"
+      ]
+     ],
+     [
+      "Jacksonville Jaguars",
+      3,
+      [
+       "Jaguars",
+       "Jags"
+      ]
+     ],
+     [
+      "Arizona Cardinals",
+      3,
+      [
+       "Cardinals"
+      ]
+     ],
+     [
+      "Fenerbahçe",
+      2,
+      [
+       "Fenerbahce"
+      ]
+     ],
+     [
+      "Galatasaray",
+      2
+     ],
+     [
+      "AS Rom",
+      2,
+      [
+       "AS Roma",
+       "Roma"
+      ]
+     ],
+     [
+      "Real Madrid",
+      2
+     ],
+     [
+      "Watford",
+      3,
+      [
+       "Watford FC"
+      ]
+     ],
+     [
+      "Norwich City",
+      3,
+      [
+       "Norwich"
+      ]
+     ],
+     [
+      "Wolverhampton Wanderers",
+      3,
+      [
+       "Wolves",
+       "Wolverhampton"
+      ]
+     ],
+     [
+      "Leeds United",
+      3,
+      [
+       "Leeds"
+      ]
+     ],
+     [
+      "Dynamo Dresden",
+      3,
+      [
+       "Dresden"
+      ]
+     ],
+     [
+      "Eintracht Braunschweig",
+      3,
+      [
+       "Braunschweig"
+      ]
+     ],
+     [
+      "Alemannia Aachen",
+      4,
+      [
+       "Aachen"
+      ]
+     ],
+     [
+      "BSC Young Boys",
+      3,
+      [
+       "Young Boys",
+       "YB"
+      ]
+     ],
+     [
+      "Club América",
+      3,
+      [
+       "América",
+       "Club America"
+      ]
+     ],
+     [
+      "Peñarol",
+      4,
+      [
+       "Penarol"
+      ]
+     ],
+     [
+      "FC Nantes",
+      4,
+      [
+       "Nantes"
+      ]
+     ],
+     [
+      "AEK Athen",
+      4,
+      [
+       "AEK Athens",
+       "AEK"
+      ]
+     ],
+     [
+      "Brøndby IF",
+      4,
+      [
+       "Brondby",
+       "Brøndby"
+      ]
+     ],
+     [
+      "IF Elfsborg",
+      5,
+      [
+       "Elfsborg"
+      ]
+     ],
+     [
+      "Al-Nassr",
+      3,
+      [
+       "Al Nassr"
+      ]
+     ],
+     [
+      "Al-Ittihad",
+      4,
+      [
+       "Al Ittihad"
+      ]
+     ],
+     [
+      "Maccabi Tel Aviv",
+      4,
+      [
+       "Maccabi"
+      ]
+     ],
+     [
+      "Columbus Crew",
+      3,
+      [
+       "Crew"
+      ]
+     ],
+     [
+      "Nashville SC",
+      4
+     ],
+     [
+      "LA Galaxy",
+      3,
+      [
+       "Galaxy",
+       "Los Angeles Galaxy"
+      ]
+     ],
+     [
+      "Los Angeles FC",
+      4,
+      [
+       "LAFC"
+      ]
+     ],
+     [
+      "Milwaukee Brewers",
+      3,
+      [
+       "Brewers"
+      ]
+     ],
+     [
+      "Athletics",
+      3,
+      [
+       "Oakland Athletics",
+       "Oakland A's",
+       "A's",
+       "Sacramento Athletics"
+      ]
+     ],
+     [
+      "San Diego Padres",
+      4,
+      [
+       "Padres"
+      ]
+     ],
+     [
+      "Buffalo Sabres",
+      3,
+      [
+       "Sabres"
+      ]
+     ],
+     [
+      "St. Louis Blues",
+      3,
+      [
+       "Blues",
+       "St Louis Blues"
+      ]
+     ],
+     [
+      "Nashville Predators",
+      3,
+      [
+       "Predators",
+       "Preds"
+      ]
+     ],
+     [
+      "Vegas Golden Knights",
+      3,
+      [
+       "Golden Knights",
+       "Vegas"
+      ]
+     ],
+     [
+      "Seattle Storm",
+      4,
+      [
+       "Storm"
+      ]
+     ],
+     [
+      "Connecticut Sun",
+      4,
+      [
+       "Sun"
+      ]
+     ],
+     [
+      "Indiana Fever",
+      4,
+      [
+       "Fever"
+      ]
+     ],
+     [
+      "Los Angeles Sparks",
+      4,
+      [
+       "Sparks",
+       "LA Sparks"
+      ]
+     ],
+     [
+      "Chennai Super Kings",
+      4,
+      [
+       "CSK",
+       "Chennai"
+      ]
+     ],
+     [
+      "Hull City",
+      4,
+      [
+       "Hull"
+      ]
+     ],
+     [
+      "Oxford United",
+      4,
+      [
+       "Oxford"
+      ]
+     ],
+     [
+      "Cambridge United",
+      5,
+      [
+       "Cambridge"
+      ]
+     ],
+     [
+      "Las Palmas",
+      5,
+      [
+       "UD Las Palmas"
+      ]
+     ],
+     [
+      "Cádiz",
+      5,
+      [
+       "Cadiz",
+       "Cádiz CF"
+      ]
+     ],
+     [
+      "Hellas Verona",
+      5,
+      [
+       "Verona"
+      ]
+     ],
+     [
+      "Parma",
+      5,
+      [
+       "Parma Calcio"
+      ]
+     ],
+     [
+      "Hamilton Tiger-Cats",
+      5,
+      [
+       "Tiger-Cats",
+       "Ticats"
+      ]
+     ],
+     [
+      "Edmonton Elks",
+      5,
+      [
+       "Elks",
+       "Edmonton Eskimos"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a restaurant chain that serves burgers",
+    "de": "Nenne eine Restaurantkette, die Burger verkauft",
+    "answers": [
+     [
+      "McDonald's",
+      0,
+      [
+       "McDonalds",
+       "Mäcces",
+       "Mecces",
+       "McD"
+      ]
+     ],
+     [
+      "Burger King",
+      0,
+      [
+       "BK"
+      ]
+     ],
+     [
+      "Five Guys",
+      0
+     ],
+     [
+      "Wendy's",
+      0,
+      [
+       "Wendys"
+      ]
+     ],
+     [
+      "KFC",
+      0,
+      [
+       "Kentucky Fried Chicken"
+      ]
+     ],
+     [
+      "Hans im Glück",
+      0,
+      [
+       "Hans im Glueck"
+      ]
+     ],
+     [
+      "Shake Shack",
+      2
+     ],
+     [
+      "In-N-Out",
+      2,
+      [
+       "In-N-Out Burger",
+       "In n Out"
+      ]
+     ],
+     [
+      "Carl's Jr.",
+      2,
+      [
+       "Carls Jr",
+       "Hardee's",
+       "Hardees"
+      ]
+     ],
+     [
+      "Jack in the Box",
+      2
+     ],
+     [
+      "Sonic",
+      2,
+      [
+       "Sonic Drive-In"
+      ]
+     ],
+     [
+      "Peter Pane",
+      2
+     ],
+     [
+      "BurgerMe",
+      2,
+      [
+       "Burger Me"
+      ]
+     ],
+     [
+      "Burgerheart",
+      3
+     ],
+     [
+      "Jim Block",
+      3
+     ],
+     [
+      "Whataburger",
+      2
+     ],
+     [
+      "Red Robin",
+      2
+     ],
+     [
+      "Fatburger",
+      3
+     ],
+     [
+      "Smashburger",
+      3
+     ],
+     [
+      "White Castle",
+      2
+     ],
+     [
+      "Culver's",
+      3,
+      [
+       "Culvers"
+      ]
+     ],
+     [
+      "Steak 'n Shake",
+      3,
+      [
+       "Steak n Shake"
+      ]
+     ],
+     [
+      "Johnny Rockets",
+      3
+     ],
+     [
+      "Hard Rock Cafe",
+      3,
+      [
+       "Hard Rock Café"
+      ]
+     ],
+     [
+      "Hooters",
+      3
+     ],
+     [
+      "TGI Fridays",
+      3,
+      [
+       "Fridays",
+       "TGI Friday's"
+      ]
+     ],
+     [
+      "Applebee's",
+      3,
+      [
+       "Applebees"
+      ]
+     ],
+     [
+      "Chili's",
+      3,
+      [
+       "Chilis"
+      ]
+     ],
+     [
+      "Denny's",
+      3,
+      [
+       "Dennys"
+      ]
+     ],
+     [
+      "Dairy Queen",
+      3,
+      [
+       "DQ"
+      ]
+     ],
+     [
+      "Arby's",
+      3,
+      [
+       "Arbys"
+      ]
+     ],
+     [
+      "Checkers",
+      3,
+      [
+       "Rally's",
+       "Rallys"
+      ]
+     ],
+     [
+      "Krystal",
+      4
+     ],
+     [
+      "A&W",
+      3,
+      [
+       "A and W"
+      ]
+     ],
+     [
+      "Habit Burger",
+      4,
+      [
+       "The Habit"
+      ]
+     ],
+     [
+      "Wahlburgers",
+      4
+     ],
+     [
+      "Umami Burger",
+      4
+     ],
+     [
+      "Burgerfi",
+      4,
+      [
+       "BurgerFi"
+      ]
+     ],
+     [
+      "Freddy's",
+      4,
+      [
+       "Freddy's Frozen Custard"
+      ]
+     ],
+     [
+      "Back Yard Burgers",
+      5
+     ],
+     [
+      "Hesburger",
+      4
+     ],
+     [
+      "Max Burgers",
+      4,
+      [
+       "Max Hamburgare",
+       "Max"
+      ]
+     ],
+     [
+      "Quick",
+      4
+     ],
+     [
+      "Big Smoke Burger",
+      5
+     ],
+     [
+      "Burger & Lobster",
+      4,
+      [
+       "Burger and Lobster"
+      ]
+     ],
+     [
+      "Byron",
+      4,
+      [
+       "Byron Burger"
+      ]
+     ],
+     [
+      "Honest Burgers",
+      4,
+      [
+       "Honest"
+      ]
+     ],
+     [
+      "Gourmet Burger Kitchen",
+      4,
+      [
+       "GBK"
+      ]
+     ],
+     [
+      "Ottos Burger",
+      3,
+      [
+       "Otto's Burger"
+      ]
+     ],
+     [
+      "The Ash",
+      4
+     ],
+     [
+      "Block House",
+      3,
+      [
+       "Blockhouse"
+      ]
+     ],
+     [
+      "Lotteria",
+      4
+     ],
+     [
+      "MOS Burger",
+      4,
+      [
+       "Mos"
+      ]
+     ],
+     [
+      "Jollibee",
+      3
+     ],
+     [
+      "Hungry Jack's",
+      3,
+      [
+       "Hungry Jacks"
+      ]
+     ],
+     [
+      "Red Rooster",
+      5
+     ],
+     [
+      "Harvey's",
+      4,
+      [
+       "Harveys"
+      ]
+     ],
+     [
+      "Burgerista",
+      3
+     ],
+     [
+      "Fuddruckers",
+      4
+     ],
+     [
+      "Wimpy",
+      3
+     ],
+     [
+      "Bareburger",
+      5
+     ],
+     [
+      "Good Times",
+      5,
+      [
+       "Good Times Burgers"
+      ]
+     ],
+     [
+      "Farmer Boys",
+      5
+     ],
+     [
+      "Wayback Burgers",
+      5
+     ],
+     [
+      "Bob's Big Boy",
+      4,
+      [
+       "Big Boy"
+      ]
+     ],
+     [
+      "Ruby Tuesday",
+      4
+     ],
+     [
+      "Le Burger",
+      4
+     ],
+     [
+      "Goldies",
+      4
+     ],
+     [
+      "Teddy's Bigger Burgers",
+      5
+     ],
+     [
+      "Cook Out",
+      4,
+      [
+       "Cookout"
+      ]
+     ],
+     [
+      "Zaxby's",
+      5,
+      [
+       "Zaxbys"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a chemical element with 7 or more letters",
+    "de": "Nenne ein chemisches Element, dessen englischer Name mindestens 7 Buchstaben hat (z. B. Nitrogen für Stickstoff)",
+    "answers": [
+     [
+      "Wasserstoff",
+      0,
+      [
+       "Hydrogen"
+      ]
+     ],
+     [
+      "Lithium",
+      2
+     ],
+     [
+      "Beryllium",
+      2
+     ],
+     [
+      "Stickstoff",
+      0,
+      [
+       "Nitrogen"
+      ]
+     ],
+     [
+      "Fluor",
+      2,
+      [
+       "Fluorine"
+      ]
+     ],
+     [
+      "Magnesium",
+      2
+     ],
+     [
+      "Aluminium",
+      2,
+      [
+       "Aluminum"
+      ]
+     ],
+     [
+      "Silizium",
+      2,
+      [
+       "Silicon"
+      ]
+     ],
+     [
+      "Phosphor",
+      2,
+      [
+       "Phosphorus"
+      ]
+     ],
+     [
+      "Chlor",
+      0,
+      [
+       "Chlorine"
+      ]
+     ],
+     [
+      "Kalium",
+      0,
+      [
+       "Potassium"
+      ]
+     ],
+     [
+      "Calcium",
+      2,
+      [
+       "Kalzium"
+      ]
+     ],
+     [
+      "Scandium",
+      3
+     ],
+     [
+      "Titan",
+      0,
+      [
+       "Titanium"
+      ]
+     ],
+     [
+      "Vanadium",
+      3
+     ],
+     [
+      "Chrom",
+      2,
+      [
+       "Chromium"
+      ]
+     ],
+     [
+      "Mangan",
+      2,
+      [
+       "Manganese"
+      ]
+     ],
+     [
+      "Gallium",
+      3
+     ],
+     [
+      "Germanium",
+      2
+     ],
+     [
+      "Arsen",
+      4,
+      [
+       "Arsenic"
+      ]
+     ],
+     [
+      "Selen",
+      2,
+      [
+       "Selenium"
+      ]
+     ],
+     [
+      "Brom",
+      4,
+      [
+       "Bromine"
+      ]
+     ],
+     [
+      "Krypton",
+      2
+     ],
+     [
+      "Rubidium",
+      3
+     ],
+     [
+      "Strontium",
+      2
+     ],
+     [
+      "Yttrium",
+      4
+     ],
+     [
+      "Zirconium",
+      3,
+      [
+       "Zirkonium"
+      ]
+     ],
+     [
+      "Niob",
+      4,
+      [
+       "Niobium"
+      ]
+     ],
+     [
+      "Molybdän",
+      3,
+      [
+       "Molybdenum"
+      ]
+     ],
+     [
+      "Technetium",
+      5
+     ],
+     [
+      "Ruthenium",
+      4
+     ],
+     [
+      "Rhodium",
+      3
+     ],
+     [
+      "Palladium",
+      2
+     ],
+     [
+      "Cadmium",
+      3
+     ],
+     [
+      "Antimon",
+      3,
+      [
+       "Antimony"
+      ]
+     ],
+     [
+      "Tellur",
+      3,
+      [
+       "Tellurium"
+      ]
+     ],
+     [
+      "Caesium",
+      3,
+      [
+       "Cesium",
+       "Cäsium"
+      ]
+     ],
+     [
+      "Lanthan",
+      4,
+      [
+       "Lanthanum"
+      ]
+     ],
+     [
+      "Praseodym",
+      5,
+      [
+       "Praseodymium"
+      ]
+     ],
+     [
+      "Neodym",
+      3,
+      [
+       "Neodymium"
+      ]
+     ],
+     [
+      "Promethium",
+      5
+     ],
+     [
+      "Samarium",
+      4
+     ],
+     [
+      "Europium",
+      3
+     ],
+     [
+      "Gadolinium",
+      4
+     ],
+     [
+      "Terbium",
+      4
+     ],
+     [
+      "Dysprosium",
+      4
+     ],
+     [
+      "Holmium",
+      4
+     ],
+     [
+      "Thulium",
+      5
+     ],
+     [
+      "Ytterbium",
+      5
+     ],
+     [
+      "Lutetium",
+      5
+     ],
+     [
+      "Hafnium",
+      4
+     ],
+     [
+      "Tantal",
+      3,
+      [
+       "Tantalum"
+      ]
+     ],
+     [
+      "Wolfram",
+      2,
+      [
+       "Tungsten"
+      ]
+     ],
+     [
+      "Rhenium",
+      4
+     ],
+     [
+      "Iridium",
+      2
+     ],
+     [
+      "Platin",
+      0,
+      [
+       "Platinum"
+      ]
+     ],
+     [
+      "Quecksilber",
+      2,
+      [
+       "Mercury"
+      ]
+     ],
+     [
+      "Thallium",
+      3
+     ],
+     [
+      "Bismut",
+      3,
+      [
+       "Bismuth"
+      ]
+     ],
+     [
+      "Polonium",
+      2
+     ],
+     [
+      "Astat",
+      3,
+      [
+       "Astatine"
+      ]
+     ],
+     [
+      "Francium",
+      3
+     ],
+     [
+      "Actinium",
+      4
+     ],
+     [
+      "Thorium",
+      3
+     ],
+     [
+      "Protactinium",
+      5
+     ],
+     [
+      "Uran",
+      0,
+      [
+       "Uranium"
+      ]
+     ],
+     [
+      "Neptunium",
+      2
+     ],
+     [
+      "Plutonium",
+      0
+     ],
+     [
+      "Americium",
+      2
+     ],
+     [
+      "Berkelium",
+      5
+     ],
+     [
+      "Californium",
+      2
+     ],
+     [
+      "Einsteinium",
+      2
+     ],
+     [
+      "Fermium",
+      3
+     ],
+     [
+      "Mendelevium",
+      3
+     ],
+     [
+      "Nobelium",
+      3
+     ],
+     [
+      "Lawrencium",
+      5
+     ],
+     [
+      "Rutherfordium",
+      5
+     ],
+     [
+      "Dubnium",
+      5
+     ],
+     [
+      "Seaborgium",
+      5
+     ],
+     [
+      "Bohrium",
+      5
+     ],
+     [
+      "Hassium",
+      5
+     ],
+     [
+      "Meitnerium",
+      5
+     ],
+     [
+      "Darmstadtium",
+      3
+     ],
+     [
+      "Roentgenium",
+      5
+     ],
+     [
+      "Copernicium",
+      3
+     ],
+     [
+      "Nihonium",
+      3
+     ],
+     [
+      "Flerovium",
+      3
+     ],
+     [
+      "Moscovium",
+      3
+     ],
+     [
+      "Livermorium",
+      3
+     ],
+     [
+      "Tenness",
+      3,
+      [
+       "Tennessine"
+      ]
+     ],
+     [
+      "Oganesson",
+      3
+     ]
+    ]
+   },
+   {
+    "en": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+    "de": "Nenne ein Land, das an Russland, China, Brasilien, Deutschland oder die DR Kongo grenzt",
+    "answers": [
+     [
+      "Russland",
+      0,
+      [
+       "Russia"
+      ]
+     ],
+     [
+      "China",
+      0,
+      [
+       "Volksrepublik China"
+      ]
+     ],
+     [
+      "Frankreich",
+      0,
+      [
+       "France",
+       "Französisch-Guayana",
+       "French Guiana"
+      ]
+     ],
+     [
+      "Polen",
+      0,
+      [
+       "Poland"
+      ]
+     ],
+     [
+      "Argentinien",
+      0,
+      [
+       "Argentina"
+      ]
+     ],
+     [
+      "Indien",
+      0,
+      [
+       "India"
+      ]
+     ],
+     [
+      "Österreich",
+      0,
+      [
+       "Austria",
+       "Oesterreich"
+      ]
+     ],
+     [
+      "Ukraine",
+      0
+     ],
+     [
+      "Schweiz",
+      2,
+      [
+       "Switzerland"
+      ]
+     ],
+     [
+      "Niederlande",
+      2,
+      [
+       "Netherlands",
+       "Holland"
+      ]
+     ],
+     [
+      "Belgien",
+      2,
+      [
+       "Belgium"
+      ]
+     ],
+     [
+      "Dänemark",
+      2,
+      [
+       "Denmark"
+      ]
+     ],
+     [
+      "Tschechien",
+      2,
+      [
+       "Czechia",
+       "Czech Republic",
+       "Tschechische Republik"
+      ]
+     ],
+     [
+      "Luxemburg",
+      2,
+      [
+       "Luxembourg"
+      ]
+     ],
+     [
+      "Norwegen",
+      2,
+      [
+       "Norway"
+      ]
+     ],
+     [
+      "Finnland",
+      2,
+      [
+       "Finland"
+      ]
+     ],
+     [
+      "Estland",
+      2,
+      [
+       "Estonia"
+      ]
+     ],
+     [
+      "Lettland",
+      2,
+      [
+       "Latvia"
+      ]
+     ],
+     [
+      "Litauen",
+      2,
+      [
+       "Lithuania"
+      ]
+     ],
+     [
+      "Belarus",
+      2,
+      [
+       "Weißrussland",
+       "Byelorussia"
+      ]
+     ],
+     [
+      "Georgien",
+      2,
+      [
+       "Georgia"
+      ]
+     ],
+     [
+      "Kasachstan",
+      2,
+      [
+       "Kazakhstan"
+      ]
+     ],
+     [
+      "Mongolei",
+      2,
+      [
+       "Mongolia"
+      ]
+     ],
+     [
+      "Nordkorea",
+      2,
+      [
+       "North Korea",
+       "DPRK"
+      ]
+     ],
+     [
+      "Pakistan",
+      2
+     ],
+     [
+      "Afghanistan",
+      2
+     ],
+     [
+      "Vietnam",
+      2,
+      [
+       "Viet Nam"
+      ]
+     ],
+     [
+      "Nepal",
+      2
+     ],
+     [
+      "Kolumbien",
+      2,
+      [
+       "Colombia"
+      ]
+     ],
+     [
+      "Peru",
+      2
+     ],
+     [
+      "Bolivien",
+      2,
+      [
+       "Bolivia"
+      ]
+     ],
+     [
+      "Paraguay",
+      2
+     ],
+     [
+      "Uruguay",
+      2
+     ],
+     [
+      "Venezuela",
+      2
+     ],
+     [
+      "Angola",
+      2
+     ],
+     [
+      "Aserbaidschan",
+      3,
+      [
+       "Azerbaijan"
+      ]
+     ],
+     [
+      "Kirgisistan",
+      3,
+      [
+       "Kyrgyzstan",
+       "Kirgisien"
+      ]
+     ],
+     [
+      "Tadschikistan",
+      3,
+      [
+       "Tajikistan"
+      ]
+     ],
+     [
+      "Laos",
+      3
+     ],
+     [
+      "Myanmar",
+      3,
+      [
+       "Burma",
+       "Birma"
+      ]
+     ],
+     [
+      "Bhutan",
+      3
+     ],
+     [
+      "Guyana",
+      3
+     ],
+     [
+      "Suriname",
+      3,
+      [
+       "Surinam"
+      ]
+     ],
+     [
+      "Sambia",
+      3,
+      [
+       "Zambia"
+      ]
+     ],
+     [
+      "Tansania",
+      3,
+      [
+       "Tanzania"
+      ]
+     ],
+     [
+      "Uganda",
+      3
+     ],
+     [
+      "Ruanda",
+      3,
+      [
+       "Rwanda"
+      ]
+     ],
+     [
+      "Republik Kongo",
+      3,
+      [
+       "Republic of the Congo",
+       "Kongo-Brazzaville",
+       "Congo-Brazzaville",
+       "Kongo"
+      ]
+     ],
+     [
+      "Burundi",
+      4
+     ],
+     [
+      "Südsudan",
+      4,
+      [
+       "South Sudan"
+      ]
+     ],
+     [
+      "Zentralafrikanische Republik",
+      4,
+      [
+       "Central African Republic",
+       "CAR",
+       "ZAR"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "fermi": {
+  "questions": [
+   {
+    "q": "Wie viele Bäume stehen im Amazonas-Regenwald pro Person, die für den Konzern Amazon arbeitet?",
+    "unit": "Bäume",
+    "answer": 240000,
+    "lead": "Der Regenwald ist etwa so groß wie das US-Festland, also rund 8 Millionen Quadratkilometer. Wie dicht stehen die Bäume? Vielleicht alle 5 Meter einer, das sind 40.000 pro Quadratkilometer. Amazon, das Unternehmen, ist riesig: Rechnen wir mit 1,5 Millionen Beschäftigten.",
+    "source": "Field Museum; Amazon-Quartalszahlen Q3 2026"
+   },
+   {
+    "q": "Wie viele einzelne Saiten haben alle Instrumente bei einem typischen Konzert der Wiener Philharmoniker in voller Besetzung zusammen?",
+    "unit": "Saiten",
+    "answer": 287,
+    "lead": "Ein volles Orchester auf der Bühne hat etwa 100 Musikerinnen und Musiker. Wie viele davon spielen mit Bogen? Es wirkt wie die halbe Bühne, also 50. Eine Geige hat 4 Saiten, ihre größeren Verwandten auch. Dazu kommt eine Harfe, die allein vielleicht 50 hat.",
+    "source": "Übliche volle Streicherbesetzung (16-14-12-10-8)"
+   },
+   {
+    "q": "Ein männlicher Erpel heißt auf Englisch „drake“. Wie viele Stockenten-Erpel bräuchte man, damit sie zusammen so viel wiegen wie der Rapper Drake?",
+    "unit": "Erpel",
+    "answer": 73,
+    "lead": "Fang mit Drake an: Er ist etwa 1,83 Meter groß und trainiert, sagen wir also rund 90 Kilogramm. Was wiegt eine Stockente? Sie ist kleiner als ein Brathähnchen aus dem Supermarkt, und vieles davon sind Federn. Vielleicht 1,3 Kilogramm.",
+    "source": "Ducks Unlimited, StarsUnfolded"
+   }
+  ]
+ },
+ "magnitudle": {
+  "rounds": [
+   {
+    "t": {
+     "n": "Feuerlöscher (Pulverlöscher)",
+     "e": "🧯",
+     "i": "material-symbols:fire-extinguisher",
+     "h": 0,
+     "m": 0.38735,
+     "f": "Tragbarer Pulverlöscher für feste Brennstoffe, brennbare Flüssigkeiten und Elektrogeräte. Vorbild ist das Modell Amerex B500 mit gut 2 kg Löschpulver, der Schlauch liegt am Behälter an. Höhe: rund 39 cm."
+    },
+    "r": {
+     "n": "Londoner Telefonzelle (K6)",
+     "e": "☎️",
+     "i": "uix-solid:phone-booth",
+     "h": 0,
+     "m": 2.54
+    }
+   },
+   {
+    "t": {
+     "n": "Hühnerei (Durchschnittsgröße)",
+     "e": "🥚",
+     "i": "mingcute:egg-fill",
+     "h": 0,
+     "m": 0.05609,
+     "f": "Länge entlang der Längsachse: etwa 5,6 cm."
+    },
+    "r": {
+     "n": "Straußenküken (frisch geschlüpft)",
+     "e": "🐣",
+     "i": "game-icons:ostrich",
+     "h": 0,
+     "m": 0.279999754006185
+    }
+   },
+   {
+    "t": {
+     "n": "Nintendo Wii (RVL-001, hochkant, ohne Standfuß)",
+     "e": "🎮",
+     "i": "mdi:nintendo-wii",
+     "h": 0,
+     "m": 0.157,
+     "f": "Höhe der aufrecht stehenden Konsole ohne Standfuß: 15,7 cm."
+    },
+    "r": {
+     "n": "Tony-Hawk-Skateboard von 1999",
+     "e": "🛹",
+     "i": "mingcute:skateboard-fill",
+     "h": 0,
+     "m": 0.81915
+    }
+   },
+   {
+    "t": {
+     "n": "Krockettor (Teil über dem Rasen)",
+     "e": "🥅",
+     "i": "uix-solid:croquet",
+     "h": 0,
+     "m": 0.3048,
+     "f": "Der Krocketball muss zwischen den beiden Bügelstangen hindurch. Gezeigt ist nur der Teil über dem Rasen: etwa 30 cm."
+    },
+    "r": {
+     "n": "Krocketball (Association Croquet)",
+     "e": "⚪",
+     "i": "mdi:circle",
+     "h": 1,
+     "m": 0.092075
+    }
+   },
+   {
+    "t": {
+     "n": "Triceratops (rekonstruiertes erwachsenes Tier)",
+     "e": "🦖",
+     "i": "uix-solid:triceratops",
+     "h": 1,
+     "m": 8.193642671844847,
+     "f": "Gesamtlänge des Körpers: rund 8,5 m."
+    },
+    "r": {
+     "n": "Diplodocus (rekonstruiertes erwachsenes Tier)",
+     "e": "🦕",
+     "i": "game-icons:diplodocus",
+     "h": 1,
+     "m": 25
+    }
+   }
+  ]
+ }
+}
