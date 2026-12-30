@@ -1,0 +1,4496 @@
+{
+ "date": "2026-12-30",
+ "wordle": {
+  "word": "timid",
+  "lang": "en",
+  "de": "schüchtern",
+  "hint": "Zaghaft und ängstlich, traut sich wenig zu"
+ },
+ "travle": {
+  "from": "United States of America",
+  "to": "Uruguay",
+  "de_from": "Vereinigte Staaten",
+  "de_to": "Uruguay"
+ },
+ "krillion": {
+  "day": 168,
+  "prompts": [
+   {
+    "en": "Name a movie genre",
+    "de": "Nenne ein Filmgenre",
+    "answers": [
+     [
+      "Action",
+      0,
+      [
+       "Actionfilm",
+       "Action movie"
+      ]
+     ],
+     [
+      "Komödie",
+      0,
+      [
+       "Comedy",
+       "Lustspiel"
+      ]
+     ],
+     [
+      "Horror",
+      0,
+      [
+       "Horrorfilm",
+       "Horror movie"
+      ]
+     ],
+     [
+      "Drama",
+      0,
+      [
+       "Filmdrama"
+      ]
+     ],
+     [
+      "Thriller",
+      0
+     ],
+     [
+      "Science-Fiction",
+      0,
+      [
+       "Sci-Fi",
+       "SciFi",
+       "Science Fiction"
+      ]
+     ],
+     [
+      "Fantasy",
+      0,
+      [
+       "Fantasyfilm"
+      ]
+     ],
+     [
+      "Liebesfilm",
+      2,
+      [
+       "Romanze",
+       "Romance",
+       "Liebesdrama"
+      ]
+     ],
+     [
+      "Animationsfilm",
+      2,
+      [
+       "Animation",
+       "Zeichentrick",
+       "Zeichentrickfilm",
+       "Animated"
+      ]
+     ],
+     [
+      "Dokumentarfilm",
+      2,
+      [
+       "Doku",
+       "Dokumentation",
+       "Documentary"
+      ]
+     ],
+     [
+      "Western",
+      2
+     ],
+     [
+      "Krimi",
+      2,
+      [
+       "Kriminalfilm",
+       "Crime"
+      ]
+     ],
+     [
+      "Musical",
+      2,
+      [
+       "Musicalfilm"
+      ]
+     ],
+     [
+      "Abenteuerfilm",
+      2,
+      [
+       "Abenteuer",
+       "Adventure"
+      ]
+     ],
+     [
+      "Kriegsfilm",
+      2,
+      [
+       "War movie",
+       "Antikriegsfilm"
+      ]
+     ],
+     [
+      "Historienfilm",
+      2,
+      [
+       "Historical",
+       "Historisches Drama",
+       "Geschichtsfilm"
+      ]
+     ],
+     [
+      "Biopic",
+      2,
+      [
+       "Biografie",
+       "Filmbiografie",
+       "Biography"
+      ]
+     ],
+     [
+      "Mystery",
+      2,
+      [
+       "Mysteryfilm"
+      ]
+     ],
+     [
+      "Superheldenfilm",
+      2,
+      [
+       "Superhero",
+       "Superhelden",
+       "Comicverfilmung"
+      ]
+     ],
+     [
+      "Katastrophenfilm",
+      2,
+      [
+       "Disaster movie",
+       "Disaster"
+      ]
+     ],
+     [
+      "Martial-Arts-Film",
+      2,
+      [
+       "Martial Arts",
+       "Kampfsportfilm"
+      ]
+     ],
+     [
+      "Romantische Komödie",
+      2,
+      [
+       "Romcom",
+       "Rom-Com",
+       "Romantic comedy"
+      ]
+     ],
+     [
+      "Zombiefilm",
+      2,
+      [
+       "Zombie",
+       "Zombie movie"
+      ]
+     ],
+     [
+      "Familienfilm",
+      2,
+      [
+       "Family"
+      ]
+     ],
+     [
+      "Kinderfilm",
+      2,
+      [
+       "Kinder"
+      ]
+     ],
+     [
+      "Animefilm",
+      2,
+      [
+       "Anime"
+      ]
+     ],
+     [
+      "Psychothriller",
+      2,
+      [
+       "Psychological thriller"
+      ]
+     ],
+     [
+      "Sportfilm",
+      2,
+      [
+       "Sports movie"
+      ]
+     ],
+     [
+      "Gangsterfilm",
+      2,
+      [
+       "Mafiafilm",
+       "Gangster movie"
+      ]
+     ],
+     [
+      "Spionagefilm",
+      2,
+      [
+       "Agentenfilm",
+       "Spy movie",
+       "Agententhriller"
+      ]
+     ],
+     [
+      "Weihnachtsfilm",
+      2,
+      [
+       "Christmas movie"
+      ]
+     ],
+     [
+      "Teeniefilm",
+      2,
+      [
+       "Teenie-Komödie",
+       "Teen movie",
+       "Highschool-Film"
+      ]
+     ],
+     [
+      "Tragikomödie",
+      3,
+      [
+       "Dramedy",
+       "Tragicomedy"
+      ]
+     ],
+     [
+      "Satire",
+      3,
+      [
+       "Filmsatire"
+      ]
+     ],
+     [
+      "Parodie",
+      3,
+      [
+       "Spoof",
+       "Parody"
+      ]
+     ],
+     [
+      "Slapstick",
+      3,
+      [
+       "Slapstickkomödie"
+      ]
+     ],
+     [
+      "Film noir",
+      3,
+      [
+       "Noir"
+      ]
+     ],
+     [
+      "Slasher",
+      3,
+      [
+       "Slasherfilm"
+      ]
+     ],
+     [
+      "Splatter",
+      3,
+      [
+       "Splatterfilm",
+       "Gore"
+      ]
+     ],
+     [
+      "Found Footage",
+      3,
+      [
+       "Found-Footage-Film"
+      ]
+     ],
+     [
+      "Mockumentary",
+      3,
+      [
+       "Pseudo-Doku"
+      ]
+     ],
+     [
+      "Coming-of-Age",
+      3,
+      [
+       "Coming-of-Age-Film",
+       "Jugendfilm"
+      ]
+     ],
+     [
+      "Roadmovie",
+      3,
+      [
+       "Road movie",
+       "Road Trip"
+      ]
+     ],
+     [
+      "Buddy-Movie",
+      3,
+      [
+       "Buddy-Film",
+       "Buddy comedy",
+       "Buddy cop"
+      ]
+     ],
+     [
+      "Heist-Film",
+      3,
+      [
+       "Heist",
+       "Caper",
+       "Einbruchsfilm",
+       "Coup-Film"
+      ]
+     ],
+     [
+      "Gerichtsfilm",
+      3,
+      [
+       "Courtroom drama",
+       "Justizdrama"
+      ]
+     ],
+     [
+      "Erotikfilm",
+      3,
+      [
+       "Erotik",
+       "Erotic"
+      ]
+     ],
+     [
+      "Erotikthriller",
+      3,
+      [
+       "Erotic thriller"
+      ]
+     ],
+     [
+      "Monsterfilm",
+      3,
+      [
+       "Creature Feature",
+       "Monster movie"
+      ]
+     ],
+     [
+      "Tierfilm",
+      3,
+      [
+       "Animal film"
+      ]
+     ],
+     [
+      "Stummfilm",
+      3,
+      [
+       "Silent film"
+      ]
+     ],
+     [
+      "Kurzfilm",
+      3,
+      [
+       "Short film"
+      ]
+     ],
+     [
+      "Experimentalfilm",
+      3,
+      [
+       "Experimental",
+       "Avantgardefilm"
+      ]
+     ],
+     [
+      "Arthouse",
+      3,
+      [
+       "Arthouse-Film",
+       "Autorenfilm"
+      ]
+     ],
+     [
+      "Independentfilm",
+      3,
+      [
+       "Indie",
+       "Independent"
+      ]
+     ],
+     [
+      "Dystopie",
+      3,
+      [
+       "Dystopian",
+       "Dystopischer Film"
+      ]
+     ],
+     [
+      "Endzeitfilm",
+      3,
+      [
+       "Postapokalypse",
+       "Post-apocalyptic",
+       "Apokalypsefilm"
+      ]
+     ],
+     [
+      "Space Opera",
+      3,
+      [
+       "Weltraumoper"
+      ]
+     ],
+     [
+      "Cyberpunk",
+      3
+     ],
+     [
+      "Zeitreisefilm",
+      3,
+      [
+       "Time travel"
+      ]
+     ],
+     [
+      "Spaghetti-Western",
+      3,
+      [
+       "Italowestern",
+       "Eurowestern"
+      ]
+     ],
+     [
+      "Kostümfilm",
+      3,
+      [
+       "Period drama",
+       "Kostümdrama"
+      ]
+     ],
+     [
+      "Monumentalfilm",
+      3,
+      [
+       "Epic",
+       "Epos",
+       "Historienepos"
+      ]
+     ],
+     [
+      "Heimatfilm",
+      3
+     ],
+     [
+      "Bollywood",
+      3,
+      [
+       "Bollywoodfilm",
+       "Masala"
+      ]
+     ],
+     [
+      "Stop-Motion",
+      3,
+      [
+       "Stop-Motion-Film",
+       "Claymation",
+       "Knetanimation"
+      ]
+     ],
+     [
+      "Musikfilm",
+      3,
+      [
+       "Musikerfilm",
+       "Music film"
+      ]
+     ],
+     [
+      "Tanzfilm",
+      3,
+      [
+       "Dance movie"
+      ]
+     ],
+     [
+      "Konzertfilm",
+      3,
+      [
+       "Concert film"
+      ]
+     ],
+     [
+      "Vampirfilm",
+      3,
+      [
+       "Vampire movie"
+      ]
+     ],
+     [
+      "Geisterfilm",
+      3,
+      [
+       "Ghost story",
+       "Spukhausfilm",
+       "Haunted house"
+      ]
+     ],
+     [
+      "Survivalfilm",
+      3,
+      [
+       "Survival",
+       "Überlebensdrama"
+      ]
+     ],
+     [
+      "Melodram",
+      3,
+      [
+       "Melodrama",
+       "Melodrama-Film"
+      ]
+     ],
+     [
+      "Sozialdrama",
+      3,
+      [
+       "Social drama"
+      ]
+     ],
+     [
+      "Politthriller",
+      3,
+      [
+       "Political thriller",
+       "Politikthriller"
+      ]
+     ],
+     [
+      "Polizeifilm",
+      3,
+      [
+       "Cop-Film",
+       "Cop movie",
+       "Police procedural"
+      ]
+     ],
+     [
+      "Gefängnisfilm",
+      3,
+      [
+       "Knastfilm",
+       "Prison movie"
+      ]
+     ],
+     [
+      "Piratenfilm",
+      3,
+      [
+       "Pirate movie"
+      ]
+     ],
+     [
+      "Mantel-und-Degen-Film",
+      4,
+      [
+       "Swashbuckler",
+       "Degenfilm"
+      ]
+     ],
+     [
+      "Kung-Fu-Film",
+      3,
+      [
+       "Kung Fu",
+       "Eastern"
+      ]
+     ],
+     [
+      "Werwolffilm",
+      4,
+      [
+       "Werewolf movie"
+      ]
+     ],
+     [
+      "Screwball-Komödie",
+      4,
+      [
+       "Screwball comedy",
+       "Screwball"
+      ]
+     ],
+     [
+      "Neo-Noir",
+      4,
+      [
+       "Neonoir"
+      ]
+     ],
+     [
+      "Giallo",
+      4
+     ],
+     [
+      "Exploitationfilm",
+      4,
+      [
+       "Exploitation"
+      ]
+     ],
+     [
+      "Blaxploitation",
+      4
+     ],
+     [
+      "Grindhouse",
+      4
+     ],
+     [
+      "B-Movie",
+      4,
+      [
+       "B-Film",
+       "Trashfilm",
+       "Trash"
+      ]
+     ],
+     [
+      "Sandalenfilm",
+      4,
+      [
+       "Peplum",
+       "Sword and sandal"
+      ]
+     ],
+     [
+      "Wuxia",
+      4,
+      [
+       "Wuxia-Film"
+      ]
+     ],
+     [
+      "Body-Horror",
+      4,
+      [
+       "Body horror"
+      ]
+     ],
+     [
+      "Folk-Horror",
+      4,
+      [
+       "Folk horror"
+      ]
+     ],
+     [
+      "Home-Invasion-Film",
+      4,
+      [
+       "Home invasion"
+      ]
+     ],
+     [
+      "Kaiju",
+      4,
+      [
+       "Kaiju-Film",
+       "Kaiju eiga"
+      ]
+     ],
+     [
+      "Kammerspiel",
+      4,
+      [
+       "Kammerspielfilm",
+       "Chamber piece"
+      ]
+     ],
+     [
+      "Episodenfilm",
+      4,
+      [
+       "Anthology film",
+       "Anthologiefilm"
+      ]
+     ],
+     [
+      "Neo-Western",
+      4,
+      [
+       "Neowestern"
+      ]
+     ],
+     [
+      "Steampunk",
+      4
+     ],
+     [
+      "Mumblecore",
+      5
+     ],
+     [
+      "Samuraifilm",
+      4,
+      [
+       "Jidaigeki",
+       "Chanbara"
+      ]
+     ],
+     [
+      "Yakuza-Film",
+      4,
+      [
+       "Yakuza"
+      ]
+     ],
+     [
+      "Bergfilm",
+      5
+     ],
+     [
+      "Trümmerfilm",
+      5
+     ],
+     [
+      "Tokusatsu",
+      5
+     ],
+     [
+      "Pinku eiga",
+      5,
+      [
+       "Pink film"
+      ]
+     ],
+     [
+      "Dogma-Film",
+      5,
+      [
+       "Dogma 95"
+      ]
+     ],
+     [
+      "Torture Porn",
+      4,
+      [
+       "Folterhorror"
+      ]
+     ],
+     [
+      "U-Boot-Film",
+      5,
+      [
+       "Submarine film"
+      ]
+     ],
+     [
+      "Sci-Fi-Horror",
+      3,
+      [
+       "Science-Fiction-Horror"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a fruit or vegetable that’s red or purple on the outside",
+    "de": "Nenne ein Obst oder Gemüse, das außen rot oder lila ist (die Schale zählt, nicht das Fruchtfleisch)",
+    "answers": [
+     [
+      "Apfel",
+      0,
+      [
+       "Apple",
+       "Roter Apfel"
+      ]
+     ],
+     [
+      "Erdbeere",
+      0,
+      [
+       "Strawberry"
+      ]
+     ],
+     [
+      "Kirsche",
+      0,
+      [
+       "Cherry",
+       "Süßkirsche"
+      ]
+     ],
+     [
+      "Tomate",
+      0,
+      [
+       "Tomato",
+       "Kirschtomate",
+       "Cherrytomate"
+      ]
+     ],
+     [
+      "Himbeere",
+      0,
+      [
+       "Raspberry"
+      ]
+     ],
+     [
+      "Aubergine",
+      0,
+      [
+       "Eggplant",
+       "Aubergine",
+       "Melanzani"
+      ]
+     ],
+     [
+      "Rote Bete",
+      0,
+      [
+       "Beetroot",
+       "Beet",
+       "Rote Rübe",
+       "Rande"
+      ]
+     ],
+     [
+      "Paprika",
+      2,
+      [
+       "Rote Paprika",
+       "Red pepper",
+       "Bell pepper",
+       "Peperoni"
+      ]
+     ],
+     [
+      "Radieschen",
+      2,
+      [
+       "Radish"
+      ]
+     ],
+     [
+      "Pflaume",
+      2,
+      [
+       "Plum",
+       "Zwetschge",
+       "Zwetschke"
+      ]
+     ],
+     [
+      "Weintraube",
+      2,
+      [
+       "Rote Traube",
+       "Grape",
+       "Red grape",
+       "Traube"
+      ]
+     ],
+     [
+      "Granatapfel",
+      2,
+      [
+       "Pomegranate"
+      ]
+     ],
+     [
+      "Rotkohl",
+      2,
+      [
+       "Red cabbage",
+       "Blaukraut",
+       "Rotkraut"
+      ]
+     ],
+     [
+      "Rote Zwiebel",
+      2,
+      [
+       "Red onion"
+      ]
+     ],
+     [
+      "Chili",
+      2,
+      [
+       "Chilischote",
+       "Chili pepper",
+       "Rote Chili"
+      ]
+     ],
+     [
+      "Johannisbeere",
+      2,
+      [
+       "Rote Johannisbeere",
+       "Redcurrant",
+       "Ribisel"
+      ]
+     ],
+     [
+      "Cranberry",
+      2,
+      [
+       "Moosbeere"
+      ]
+     ],
+     [
+      "Preiselbeere",
+      2,
+      [
+       "Lingonberry",
+       "Cowberry"
+      ]
+     ],
+     [
+      "Brombeere",
+      2,
+      [
+       "Blackberry"
+      ]
+     ],
+     [
+      "Rhabarber",
+      2,
+      [
+       "Rhubarb"
+      ]
+     ],
+     [
+      "Feige",
+      2,
+      [
+       "Fig"
+      ]
+     ],
+     [
+      "Litschi",
+      2,
+      [
+       "Lychee",
+       "Litchi"
+      ]
+     ],
+     [
+      "Drachenfrucht",
+      2,
+      [
+       "Dragon fruit",
+       "Pitaya",
+       "Pitahaya"
+      ]
+     ],
+     [
+      "Passionsfrucht",
+      2,
+      [
+       "Passion fruit",
+       "Maracuja"
+      ]
+     ],
+     [
+      "Sauerkirsche",
+      2,
+      [
+       "Sour cherry",
+       "Weichsel"
+      ]
+     ],
+     [
+      "Nektarine",
+      3,
+      [
+       "Nectarine"
+      ]
+     ],
+     [
+      "Pfirsich",
+      3,
+      [
+       "Peach"
+      ]
+     ],
+     [
+      "Radicchio",
+      3
+     ],
+     [
+      "Süßkartoffel",
+      3,
+      [
+       "Sweet potato",
+       "Batate"
+      ]
+     ],
+     [
+      "Rote Kartoffel",
+      3,
+      [
+       "Red potato"
+      ]
+     ],
+     [
+      "Lila Karotte",
+      3,
+      [
+       "Purple carrot",
+       "Violette Möhre",
+       "Lila Möhre"
+      ]
+     ],
+     [
+      "Lila Kartoffel",
+      4,
+      [
+       "Vitelotte",
+       "Purple potato",
+       "Trüffelkartoffel"
+      ]
+     ],
+     [
+      "Lollo Rosso",
+      3,
+      [
+       "Lollo rosso"
+      ]
+     ],
+     [
+      "Rambutan",
+      3
+     ],
+     [
+      "Kaktusfeige",
+      3,
+      [
+       "Prickly pear",
+       "Opuntie"
+      ]
+     ],
+     [
+      "Hagebutte",
+      3,
+      [
+       "Rose hip"
+      ]
+     ],
+     [
+      "Holunderbeere",
+      3,
+      [
+       "Elderberry",
+       "Holunder"
+      ]
+     ],
+     [
+      "Maulbeere",
+      3,
+      [
+       "Mulberry"
+      ]
+     ],
+     [
+      "Goji-Beere",
+      3,
+      [
+       "Goji",
+       "Wolfberry",
+       "Bocksdornfrucht"
+      ]
+     ],
+     [
+      "Schalotte",
+      3,
+      [
+       "Shallot"
+      ]
+     ],
+     [
+      "Roter Rettich",
+      3,
+      [
+       "Red radish"
+      ]
+     ],
+     [
+      "Mangold",
+      3,
+      [
+       "Roter Mangold",
+       "Rainbow chard",
+       "Swiss chard"
+      ]
+     ],
+     [
+      "Kidneybohne",
+      3,
+      [
+       "Kidney bean",
+       "Rote Bohne"
+      ]
+     ],
+     [
+      "Rote Stachelbeere",
+      4,
+      [
+       "Red gooseberry"
+      ]
+     ],
+     [
+      "Blumenkohl (lila)",
+      4,
+      [
+       "Lila Blumenkohl",
+       "Purple cauliflower"
+      ]
+     ],
+     [
+      "Lila Spargel",
+      4,
+      [
+       "Purple asparagus",
+       "Violetter Spargel"
+      ]
+     ],
+     [
+      "Kohlrabi",
+      4,
+      [
+       "Blauer Kohlrabi",
+       "Lila Kohlrabi"
+      ]
+     ],
+     [
+      "Lila Brokkoli",
+      4,
+      [
+       "Purple sprouting broccoli",
+       "Purpurbrokkoli"
+      ]
+     ],
+     [
+      "Lila Bohne",
+      4,
+      [
+       "Purple bean",
+       "Violette Bohne"
+      ]
+     ],
+     [
+      "Mangostane",
+      4,
+      [
+       "Mangosteen"
+      ]
+     ],
+     [
+      "Tamarillo",
+      4,
+      [
+       "Baumtomate",
+       "Tree tomato"
+      ]
+     ],
+     [
+      "Acerola",
+      4,
+      [
+       "Acerolakirsche",
+       "Barbados cherry"
+      ]
+     ],
+     [
+      "Jujube",
+      4,
+      [
+       "Chinesische Dattel",
+       "Brustbeere"
+      ]
+     ],
+     [
+      "Rote Banane",
+      4,
+      [
+       "Red banana"
+      ]
+     ],
+     [
+      "Lila Knoblauch",
+      4,
+      [
+       "Purple garlic",
+       "Violetter Knoblauch"
+      ]
+     ],
+     [
+      "Açaí",
+      4,
+      [
+       "Acai",
+       "Açaí-Beere"
+      ]
+     ],
+     [
+      "Kornelkirsche",
+      4,
+      [
+       "Cornelian cherry",
+       "Dirndl"
+      ]
+     ],
+     [
+      "Jabuticaba",
+      5,
+      [
+       "Jaboticaba",
+       "Brasilianische Baumtraube"
+      ]
+     ],
+     [
+      "Pitanga",
+      5,
+      [
+       "Surinamkirsche",
+       "Surinam cherry"
+      ]
+     ],
+     [
+      "Akebi",
+      5,
+      [
+       "Akebia",
+       "Schokoladenwein"
+      ]
+     ],
+     [
+      "Rote Okra",
+      5,
+      [
+       "Red okra",
+       "Burgundy okra"
+      ]
+     ],
+     [
+      "Schlehe",
+      4,
+      [
+       "Sloe",
+       "Schwarzdorn"
+      ]
+     ],
+     [
+      "Wasserapfel",
+      5,
+      [
+       "Java apple",
+       "Rosenapfel",
+       "Wax apple"
+      ]
+     ],
+     [
+      "Rote Pak Choi",
+      5,
+      [
+       "Red pak choi"
+      ]
+     ],
+     [
+      "Rote Endivie",
+      5,
+      [
+       "Rote Chicorée",
+       "Red endive",
+       "Roter Chicorée"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a city or town that starts with S (10,000+ residents)",
+    "de": "Nenne eine Stadt, deren Name mit S beginnt (mindestens 10.000 Einwohner)",
+    "answers": [
+     [
+      "Stuttgart",
+      0
+     ],
+     [
+      "San Francisco",
+      0,
+      [
+       "SF"
+      ]
+     ],
+     [
+      "Sydney",
+      0
+     ],
+     [
+      "Stockholm",
+      0
+     ],
+     [
+      "Seoul",
+      0
+     ],
+     [
+      "Singapur",
+      0,
+      [
+       "Singapore"
+      ]
+     ],
+     [
+      "Shanghai",
+      0
+     ],
+     [
+      "São Paulo",
+      0,
+      [
+       "Sao Paulo"
+      ]
+     ],
+     [
+      "Salzburg",
+      2
+     ],
+     [
+      "Saarbrücken",
+      2
+     ],
+     [
+      "Santiago de Chile",
+      2,
+      [
+       "Santiago"
+      ]
+     ],
+     [
+      "Seattle",
+      2
+     ],
+     [
+      "San Diego",
+      2
+     ],
+     [
+      "San Antonio",
+      2
+     ],
+     [
+      "San José (Kalifornien)",
+      3,
+      [
+       "San Jose"
+      ]
+     ],
+     [
+      "Sacramento",
+      3
+     ],
+     [
+      "Salt Lake City",
+      3,
+      [
+       "SLC"
+      ]
+     ],
+     [
+      "St. Louis",
+      2,
+      [
+       "Saint Louis",
+       "Sankt Louis"
+      ]
+     ],
+     [
+      "Sankt Petersburg",
+      2,
+      [
+       "Saint Petersburg",
+       "St. Petersburg",
+       "Petersburg"
+      ]
+     ],
+     [
+      "Sevilla",
+      2,
+      [
+       "Seville"
+      ]
+     ],
+     [
+      "Sofia",
+      2
+     ],
+     [
+      "Sarajevo",
+      2
+     ],
+     [
+      "Skopje",
+      3
+     ],
+     [
+      "Split",
+      3
+     ],
+     [
+      "Straßburg",
+      2,
+      [
+       "Strasbourg",
+       "Strassburg"
+      ]
+     ],
+     [
+      "Sheffield",
+      3
+     ],
+     [
+      "Southampton",
+      3
+     ],
+     [
+      "Swansea",
+      3
+     ],
+     [
+      "Sunderland",
+      3
+     ],
+     [
+      "Stirling",
+      4
+     ],
+     [
+      "Solingen",
+      2
+     ],
+     [
+      "Siegen",
+      3
+     ],
+     [
+      "Schwerin",
+      2
+     ],
+     [
+      "Speyer",
+      3
+     ],
+     [
+      "Stralsund",
+      3
+     ],
+     [
+      "Suhl",
+      4
+     ],
+     [
+      "Salzgitter",
+      3
+     ],
+     [
+      "Schweinfurt",
+      3
+     ],
+     [
+      "Sindelfingen",
+      3
+     ],
+     [
+      "Straubing",
+      3
+     ],
+     [
+      "Sankt Augustin",
+      4,
+      [
+       "St. Augustin"
+      ]
+     ],
+     [
+      "Sonneberg",
+      5
+     ],
+     [
+      "Singen",
+      4,
+      [
+       "Singen (Hohentwiel)"
+      ]
+     ],
+     [
+      "Schwäbisch Gmünd",
+      3
+     ],
+     [
+      "Schwäbisch Hall",
+      3
+     ],
+     [
+      "Sankt Gallen",
+      3,
+      [
+       "St. Gallen",
+       "St Gallen"
+      ]
+     ],
+     [
+      "Schaffhausen",
+      3
+     ],
+     [
+      "Sion",
+      4,
+      [
+       "Sitten"
+      ]
+     ],
+     [
+      "Solothurn",
+      4
+     ],
+     [
+      "Sankt Pölten",
+      3,
+      [
+       "St. Pölten"
+      ]
+     ],
+     [
+      "Steyr",
+      4
+     ],
+     [
+      "Siena",
+      3
+     ],
+     [
+      "Syrakus",
+      3,
+      [
+       "Siracusa",
+       "Syracuse (Sizilien)"
+      ]
+     ],
+     [
+      "Salerno",
+      3
+     ],
+     [
+      "Sassari",
+      4
+     ],
+     [
+      "Sanremo",
+      3,
+      [
+       "San Remo"
+      ]
+     ],
+     [
+      "Stettin",
+      3,
+      [
+       "Szczecin"
+      ]
+     ],
+     [
+      "Szeged",
+      4
+     ],
+     [
+      "Sibiu",
+      4,
+      [
+       "Hermannstadt"
+      ]
+     ],
+     [
+      "Sewastopol",
+      4,
+      [
+       "Sevastopol"
+      ]
+     ],
+     [
+      "Samara",
+      4
+     ],
+     [
+      "Saratow",
+      4,
+      [
+       "Saratov"
+      ]
+     ],
+     [
+      "Sotschi",
+      3,
+      [
+       "Sochi"
+      ]
+     ],
+     [
+      "Shenzhen",
+      2
+     ],
+     [
+      "Shenyang",
+      4
+     ],
+     [
+      "Suzhou",
+      4
+     ],
+     [
+      "Surabaya",
+      4
+     ],
+     [
+      "Semarang",
+      5
+     ],
+     [
+      "Sapporo",
+      3
+     ],
+     [
+      "Sendai",
+      4
+     ],
+     [
+      "Samarkand",
+      3
+     ],
+     [
+      "Surat",
+      4
+     ],
+     [
+      "Srinagar",
+      4
+     ],
+     [
+      "Schiras",
+      4,
+      [
+       "Shiraz"
+      ]
+     ],
+     [
+      "Sanaa",
+      3,
+      [
+       "Sana'a"
+      ]
+     ],
+     [
+      "Suva",
+      4
+     ],
+     [
+      "Santo Domingo",
+      3
+     ],
+     [
+      "San Juan",
+      3
+     ],
+     [
+      "San Salvador",
+      3
+     ],
+     [
+      "Sucre",
+      4
+     ],
+     [
+      "Salvador",
+      3,
+      [
+       "Salvador da Bahia"
+      ]
+     ],
+     [
+      "Santos",
+      4
+     ],
+     [
+      "Salta",
+      4
+     ],
+     [
+      "Saskatoon",
+      4
+     ],
+     [
+      "Sherbrooke",
+      5
+     ],
+     [
+      "Sudbury",
+      5,
+      [
+       "Greater Sudbury"
+      ]
+     ],
+     [
+      "Stavanger",
+      4
+     ],
+     [
+      "Sundsvall",
+      5
+     ],
+     [
+      "Södertälje",
+      5
+     ],
+     [
+      "Springfield",
+      3
+     ],
+     [
+      "Stockton",
+      4
+     ],
+     [
+      "Santa Barbara",
+      3
+     ],
+     [
+      "Santa Fe",
+      3
+     ],
+     [
+      "Santa Monica",
+      3
+     ],
+     [
+      "Santa Cruz",
+      3
+     ],
+     [
+      "Savannah",
+      3
+     ],
+     [
+      "Scottsdale",
+      4
+     ],
+     [
+      "Spokane",
+      4
+     ],
+     [
+      "Syracuse (New York)",
+      4,
+      [
+       "Syracuse"
+      ]
+     ],
+     [
+      "Stamford",
+      5
+     ],
+     [
+      "Spartanburg",
+      5
+     ],
+     [
+      "Salamanca",
+      3
+     ],
+     [
+      "San Sebastián",
+      3,
+      [
+       "Donostia",
+       "San Sebastian"
+      ]
+     ],
+     [
+      "Santander",
+      3
+     ],
+     [
+      "Sabadell",
+      5
+     ],
+     [
+      "Sintra",
+      5
+     ],
+     [
+      "Setúbal",
+      5,
+      [
+       "Setubal"
+      ]
+     ],
+     [
+      "Seongnam",
+      5
+     ],
+     [
+      "Sialkot",
+      5
+     ],
+     [
+      "Shymkent",
+      5,
+      [
+       "Tschimkent"
+      ]
+     ],
+     [
+      "Sumy",
+      5
+     ]
+    ]
+   },
+   {
+    "en": "Name a job where you check people’s IDs",
+    "de": "Nenne einen Beruf, in dem man Ausweise kontrolliert",
+    "answers": [
+     [
+      "Türsteher",
+      0,
+      [
+       "Bouncer",
+       "Security am Club",
+       "Einlasser"
+      ]
+     ],
+     [
+      "Polizist",
+      0,
+      [
+       "Polizei",
+       "Polizistin",
+       "Police officer",
+       "Cop"
+      ]
+     ],
+     [
+      "Grenzbeamter",
+      0,
+      [
+       "Grenzpolizist",
+       "Grenzschutz",
+       "Border agent",
+       "Passkontrolle"
+      ]
+     ],
+     [
+      "Barkeeper",
+      0,
+      [
+       "Bartender",
+       "Barkeeperin",
+       "Barmann"
+      ]
+     ],
+     [
+      "Kassierer",
+      0,
+      [
+       "Kassiererin",
+       "Supermarktkassierer",
+       "Cashier",
+       "Kassenkraft"
+      ]
+     ],
+     [
+      "Zollbeamter",
+      2,
+      [
+       "Zoll",
+       "Customs officer",
+       "Zöllner"
+      ]
+     ],
+     [
+      "Flughafensicherheit",
+      2,
+      [
+       "Luftsicherheitsassistent",
+       "TSA agent",
+       "Sicherheitskontrolle"
+      ]
+     ],
+     [
+      "Bankangestellter",
+      2,
+      [
+       "Bankkaufmann",
+       "Bank teller",
+       "Bankberater",
+       "Schalterbeamter"
+      ]
+     ],
+     [
+      "Hotelrezeptionist",
+      2,
+      [
+       "Rezeptionist",
+       "Rezeption",
+       "Hotel receptionist",
+       "Front desk clerk"
+      ]
+     ],
+     [
+      "Notar",
+      2,
+      [
+       "Notarin",
+       "Notary"
+      ]
+     ],
+     [
+      "Wahlhelfer",
+      2,
+      [
+       "Wahlvorstand",
+       "Poll worker"
+      ]
+     ],
+     [
+      "Check-in-Mitarbeiter",
+      2,
+      [
+       "Check-in",
+       "Bodenpersonal",
+       "Gate agent",
+       "Flughafenpersonal"
+      ]
+     ],
+     [
+      "Zugbegleiter",
+      2,
+      [
+       "Schaffner",
+       "Fahrkartenkontrolleur",
+       "Kontrolleur",
+       "Ticket inspector"
+      ]
+     ],
+     [
+      "Bundespolizist",
+      3,
+      [
+       "Bundespolizei"
+      ]
+     ],
+     [
+      "Securitymitarbeiter",
+      2,
+      [
+       "Sicherheitsdienst",
+       "Security guard",
+       "Wachmann",
+       "Security"
+      ]
+     ],
+     [
+      "Pförtner",
+      2,
+      [
+       "Portier",
+       "Empfang",
+       "Doorman",
+       "Wachdienst am Tor"
+      ]
+     ],
+     [
+      "Kellner",
+      3,
+      [
+       "Server",
+       "Kellnerin"
+      ]
+     ],
+     [
+      "Kinokassierer",
+      3,
+      [
+       "Kinomitarbeiter",
+       "Kino"
+      ]
+     ],
+     [
+      "Tankwart",
+      3,
+      [
+       "Tankstellenmitarbeiter",
+       "Gas station clerk"
+      ]
+     ],
+     [
+      "Kioskverkäufer",
+      3,
+      [
+       "Kioskbesitzer",
+       "Späti-Verkäufer",
+       "Spätkauf"
+      ]
+     ],
+     [
+      "Tabakwarenhändler",
+      3,
+      [
+       "Trafikant",
+       "Tabakladen"
+      ]
+     ],
+     [
+      "Casinomitarbeiter",
+      3,
+      [
+       "Croupier",
+       "Casino-Einlass",
+       "Spielbank"
+      ]
+     ],
+     [
+      "Bürgeramtsmitarbeiter",
+      3,
+      [
+       "Bürgeramt",
+       "Einwohnermeldeamt",
+       "Behördenmitarbeiter"
+      ]
+     ],
+     [
+      "Standesbeamter",
+      3,
+      [
+       "Standesamt",
+       "Registrar"
+      ]
+     ],
+     [
+      "Postangestellter",
+      3,
+      [
+       "Postfiliale",
+       "Postschalter",
+       "Postal clerk"
+      ]
+     ],
+     [
+      "Postbote",
+      3,
+      [
+       "Briefträger",
+       "Paketbote",
+       "Zusteller"
+      ]
+     ],
+     [
+      "Mietwagenverleiher",
+      3,
+      [
+       "Autovermietung",
+       "Car rental agent"
+      ]
+     ],
+     [
+      "Visabeamter",
+      3,
+      [
+       "Konsularbeamter",
+       "Konsulat",
+       "Botschaftsmitarbeiter"
+      ]
+     ],
+     [
+      "Einwanderungsbeamter",
+      3,
+      [
+       "Immigration officer",
+       "Einreisekontrolle"
+      ]
+     ],
+     [
+      "Stadionordner",
+      3,
+      [
+       "Ordner",
+       "Steward",
+       "Ordnungsdienst"
+      ]
+     ],
+     [
+      "Festival-Einlass",
+      3,
+      [
+       "Einlasskontrolle",
+       "Ticketkontrolle",
+       "Event-Security"
+      ]
+     ],
+     [
+      "Gefängniswärter",
+      3,
+      [
+       "Justizvollzugsbeamter",
+       "Wärter",
+       "Prison guard"
+      ]
+     ],
+     [
+      "Justizwachtmeister",
+      4,
+      [
+       "Gerichtswachtmeister"
+      ]
+     ],
+     [
+      "Militärpolizist",
+      4,
+      [
+       "Feldjäger",
+       "Military police"
+      ]
+     ],
+     [
+      "Wachsoldat",
+      4,
+      [
+       "Wache",
+       "Wachposten",
+       "Sentry"
+      ]
+     ],
+     [
+      "Apotheker",
+      3,
+      [
+       "Apothekerin",
+       "Pharmacist"
+      ]
+     ],
+     [
+      "Prüfungsaufsicht",
+      3,
+      [
+       "Klausuraufsicht",
+       "Proctor",
+       "Aufsicht"
+      ]
+     ],
+     [
+      "Fahrprüfer",
+      4,
+      [
+       "Prüfer",
+       "TÜV-Prüfer"
+      ]
+     ],
+     [
+      "Bibliothekar",
+      4,
+      [
+       "Bibliothek",
+       "Librarian"
+      ]
+     ],
+     [
+      "Pfandleiher",
+      4,
+      [
+       "Pfandhaus",
+       "Pawnbroker"
+      ]
+     ],
+     [
+      "Goldankäufer",
+      4,
+      [
+       "Goldankauf",
+       "Juwelier"
+      ]
+     ],
+     [
+      "Handyverkäufer",
+      4,
+      [
+       "Mobilfunkverkäufer",
+       "Handyshop"
+      ]
+     ],
+     [
+      "Immobilienmakler",
+      4,
+      [
+       "Makler",
+       "Real estate agent"
+      ]
+     ],
+     [
+      "Tätowierer",
+      3,
+      [
+       "Tattoo artist",
+       "Tätowiererin"
+      ]
+     ],
+     [
+      "Piercer",
+      3,
+      [
+       "Piercerin"
+      ]
+     ],
+     [
+      "Solariumbetreiber",
+      4,
+      [
+       "Sonnenstudio"
+      ]
+     ],
+     [
+      "Wettbüro-Mitarbeiter",
+      4,
+      [
+       "Wettbüro",
+       "Buchmacher",
+       "Bookie"
+      ]
+     ],
+     [
+      "Lottoannahmestelle",
+      4,
+      [
+       "Lottoverkäufer"
+      ]
+     ],
+     [
+      "Wechselstube",
+      4,
+      [
+       "Geldwechsler",
+       "Currency exchange"
+      ]
+     ],
+     [
+      "Geldtransferagent",
+      5,
+      [
+       "Western Union",
+       "Geldtransfer"
+      ]
+     ],
+     [
+      "Autohändler",
+      4,
+      [
+       "Gebrauchtwagenhändler",
+       "Car dealer"
+      ]
+     ],
+     [
+      "Zulassungsstelle",
+      4,
+      [
+       "Kfz-Zulassung",
+       "DMV clerk"
+      ]
+     ],
+     [
+      "Krankenhausaufnahme",
+      4,
+      [
+       "Patientenaufnahme",
+       "Klinikaufnahme"
+      ]
+     ],
+     [
+      "Arzthelferin",
+      4,
+      [
+       "Medizinische Fachangestellte",
+       "MFA",
+       "Praxisempfang"
+      ]
+     ],
+     [
+      "Blutspendedienst",
+      5,
+      [
+       "Blutspende"
+      ]
+     ],
+     [
+      "Fitnessstudio-Empfang",
+      4,
+      [
+       "Fitnesstrainer am Empfang",
+       "Gym receptionist"
+      ]
+     ],
+     [
+      "Lieferfahrer",
+      4,
+      [
+       "Alkohollieferant",
+       "Getränkelieferant",
+       "Lieferdienst"
+      ]
+     ],
+     [
+      "Waffenhändler",
+      4,
+      [
+       "Büchsenmacher",
+       "Gun dealer"
+      ]
+     ],
+     [
+      "Fährpersonal",
+      5,
+      [
+       "Fähre",
+       "Hafenpersonal"
+      ]
+     ],
+     [
+      "Concierge",
+      3
+     ],
+     [
+      "Hostelrezeptionist",
+      4,
+      [
+       "Hostel"
+      ]
+     ],
+     [
+      "Nachtportier",
+      4,
+      [
+       "Night porter"
+      ]
+     ],
+     [
+      "Getränkemarkt-Mitarbeiter",
+      4,
+      [
+       "Getränkemarkt",
+       "Liquor store clerk"
+      ]
+     ],
+     [
+      "Kreditberater",
+      4,
+      [
+       "Kreditsachbearbeiter"
+      ]
+     ],
+     [
+      "Kfz-Kontrolle (Verkehrspolizist)",
+      3,
+      [
+       "Verkehrspolizist",
+       "Traffic cop"
+      ]
+     ],
+     [
+      "Ticketkontrolleur im Fernbus",
+      4,
+      [
+       "Busfahrer",
+       "Fernbusfahrer"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a movie starring Ryan Reynolds, Ryan Gosling, Tom Cruise, Tom Holland, Jennifer Lawrence, or Jennifer Aniston",
+    "de": "Nenne einen Film mit Ryan Reynolds, Ryan Gosling, Tom Cruise, Tom Holland, Jennifer Lawrence oder Jennifer Aniston",
+    "answers": [
+     [
+      "Deadpool",
+      0
+     ],
+     [
+      "Top Gun: Maverick",
+      0,
+      [
+       "Top Gun 2",
+       "Maverick"
+      ]
+     ],
+     [
+      "La La Land",
+      0
+     ],
+     [
+      "Barbie",
+      0
+     ],
+     [
+      "Spider-Man: No Way Home",
+      0,
+      [
+       "No Way Home"
+      ]
+     ],
+     [
+      "Die Tribute von Panem",
+      0,
+      [
+       "The Hunger Games",
+       "Hunger Games",
+       "Tribute von Panem"
+      ]
+     ],
+     [
+      "Mission: Impossible",
+      0,
+      [
+       "Mission Impossible"
+      ]
+     ],
+     [
+      "Top Gun",
+      0,
+      [
+       "Top Gun – Sie fürchten weder Tod noch Teufel"
+      ]
+     ],
+     [
+      "Deadpool 2",
+      2
+     ],
+     [
+      "Deadpool & Wolverine",
+      2,
+      [
+       "Deadpool and Wolverine",
+       "Deadpool 3"
+      ]
+     ],
+     [
+      "Free Guy",
+      2
+     ],
+     [
+      "Green Lantern",
+      2
+     ],
+     [
+      "Selbst ist die Braut",
+      2,
+      [
+       "The Proposal"
+      ]
+     ],
+     [
+      "Killer's Bodyguard",
+      2,
+      [
+       "The Hitman's Bodyguard",
+       "Hitman's Bodyguard"
+      ]
+     ],
+     [
+      "Red Notice",
+      2
+     ],
+     [
+      "6 Underground",
+      3,
+      [
+       "Six Underground"
+      ]
+     ],
+     [
+      "The Adam Project",
+      2,
+      [
+       "Adam Project"
+      ]
+     ],
+     [
+      "Meisterdetektiv Pikachu",
+      2,
+      [
+       "Detective Pikachu",
+       "Pokémon Meisterdetektiv Pikachu"
+      ]
+     ],
+     [
+      "IF: Imaginäre Freunde",
+      3,
+      [
+       "IF",
+       "Imaginary Friends"
+      ]
+     ],
+     [
+      "Vielleicht, vielleicht auch nicht",
+      3,
+      [
+       "Definitely, Maybe"
+      ]
+     ],
+     [
+      "Buried – Lebend begraben",
+      3,
+      [
+       "Buried"
+      ]
+     ],
+     [
+      "Safe House",
+      3
+     ],
+     [
+      "Die Croods",
+      3,
+      [
+       "The Croods"
+      ]
+     ],
+     [
+      "Wie ausgewechselt",
+      3,
+      [
+       "The Change-Up"
+      ]
+     ],
+     [
+      "Van Wilder",
+      4,
+      [
+       "National Lampoon's Van Wilder"
+      ]
+     ],
+     [
+      "Blade: Trinity",
+      4,
+      [
+       "Blade 3"
+      ]
+     ],
+     [
+      "Die Frau in Gold",
+      4,
+      [
+       "Woman in Gold"
+      ]
+     ],
+     [
+      "Life",
+      4
+     ],
+     [
+      "X-Men Origins: Wolverine",
+      3
+     ],
+     [
+      "Drive",
+      2
+     ],
+     [
+      "Wie ein einziger Augenblick",
+      2,
+      [
+       "The Notebook",
+       "Notebook"
+      ]
+     ],
+     [
+      "Blade Runner 2049",
+      2
+     ],
+     [
+      "The Fall Guy",
+      2,
+      [
+       "Fall Guy"
+      ]
+     ],
+     [
+      "Crazy, Stupid, Love",
+      2,
+      [
+       "Crazy Stupid Love"
+      ]
+     ],
+     [
+      "The Big Short",
+      2,
+      [
+       "Big Short"
+      ]
+     ],
+     [
+      "The Nice Guys",
+      3,
+      [
+       "Nice Guys"
+      ]
+     ],
+     [
+      "Aufbruch zum Mond",
+      3,
+      [
+       "First Man"
+      ]
+     ],
+     [
+      "Der Astronaut – Project Hail Mary",
+      2,
+      [
+       "Project Hail Mary"
+      ]
+     ],
+     [
+      "The Gray Man",
+      3,
+      [
+       "Gray Man"
+      ]
+     ],
+     [
+      "Lars und die Frauen",
+      4,
+      [
+       "Lars and the Real Girl"
+      ]
+     ],
+     [
+      "Blue Valentine",
+      4
+     ],
+     [
+      "The Place Beyond the Pines",
+      4
+     ],
+     [
+      "Only God Forgives",
+      4
+     ],
+     [
+      "The Ides of March – Tage des Verrats",
+      4,
+      [
+       "The Ides of March"
+      ]
+     ],
+     [
+      "Gangster Squad",
+      3
+     ],
+     [
+      "Half Nelson",
+      5
+     ],
+     [
+      "Gegen jeden Widerstand",
+      4,
+      [
+       "Remember the Titans"
+      ]
+     ],
+     [
+      "Das perfekte Verbrechen",
+      4,
+      [
+       "Fracture"
+      ]
+     ],
+     [
+      "Jerry Maguire",
+      2,
+      [
+       "Jerry Maguire – Spiel des Lebens"
+      ]
+     ],
+     [
+      "Rain Man",
+      2
+     ],
+     [
+      "Eine Frage der Ehre",
+      2,
+      [
+       "A Few Good Men"
+      ]
+     ],
+     [
+      "Interview mit einem Vampir",
+      2,
+      [
+       "Interview with the Vampire"
+      ]
+     ],
+     [
+      "Vanilla Sky",
+      3
+     ],
+     [
+      "Minority Report",
+      2
+     ],
+     [
+      "Collateral",
+      3
+     ],
+     [
+      "Last Samurai",
+      2,
+      [
+       "The Last Samurai",
+       "Der letzte Samurai"
+      ]
+     ],
+     [
+      "Krieg der Welten",
+      2,
+      [
+       "War of the Worlds"
+      ]
+     ],
+     [
+      "Edge of Tomorrow",
+      2,
+      [
+       "Live Die Repeat"
+      ]
+     ],
+     [
+      "Oblivion",
+      3
+     ],
+     [
+      "Jack Reacher",
+      2
+     ],
+     [
+      "Magnolia",
+      4
+     ],
+     [
+      "Eyes Wide Shut",
+      3
+     ],
+     [
+      "Tage des Donners",
+      3,
+      [
+       "Days of Thunder"
+      ]
+     ],
+     [
+      "Cocktail",
+      3
+     ],
+     [
+      "Die Farbe des Geldes",
+      4,
+      [
+       "The Color of Money"
+      ]
+     ],
+     [
+      "Geboren am 4. Juli",
+      3,
+      [
+       "Born on the Fourth of July"
+      ]
+     ],
+     [
+      "Die Firma",
+      3,
+      [
+       "The Firm"
+      ]
+     ],
+     [
+      "Knight and Day",
+      3
+     ],
+     [
+      "Tropic Thunder",
+      3
+     ],
+     [
+      "Operation Walküre",
+      3,
+      [
+       "Valkyrie",
+       "Operation Walküre – Das Stauffenberg-Attentat"
+      ]
+     ],
+     [
+      "Die Mumie (2017)",
+      3,
+      [
+       "The Mummy"
+      ]
+     ],
+     [
+      "Barry Seal – Only in America",
+      3,
+      [
+       "American Made",
+       "Barry Seal"
+      ]
+     ],
+     [
+      "Lockere Geschäfte",
+      4,
+      [
+       "Risky Business"
+      ]
+     ],
+     [
+      "In einem fernen Land",
+      4,
+      [
+       "Far and Away"
+      ]
+     ],
+     [
+      "Legende",
+      5,
+      [
+       "Legend"
+      ]
+     ],
+     [
+      "Spider-Man: Homecoming",
+      2,
+      [
+       "Homecoming"
+      ]
+     ],
+     [
+      "Spider-Man: Far From Home",
+      2,
+      [
+       "Far From Home"
+      ]
+     ],
+     [
+      "The Return of the First Avenger: Civil War",
+      3,
+      [
+       "Captain America: Civil War",
+       "Civil War",
+       "The First Avenger: Civil War"
+      ]
+     ],
+     [
+      "Avengers: Infinity War",
+      2,
+      [
+       "Infinity War"
+      ]
+     ],
+     [
+      "Avengers: Endgame",
+      2,
+      [
+       "Endgame"
+      ]
+     ],
+     [
+      "Uncharted",
+      2
+     ],
+     [
+      "The Impossible",
+      3
+     ],
+     [
+      "Cherry – Das Ende aller Unschuld",
+      4,
+      [
+       "Cherry"
+      ]
+     ],
+     [
+      "Onward: Keine halben Sachen",
+      3,
+      [
+       "Onward"
+      ]
+     ],
+     [
+      "The Devil All the Time",
+      4
+     ],
+     [
+      "Im Herzen der See",
+      4,
+      [
+       "In the Heart of the Sea"
+      ]
+     ],
+     [
+      "Die versunkene Stadt Z",
+      5,
+      [
+       "The Lost City of Z"
+      ]
+     ],
+     [
+      "Chaos Walking",
+      4
+     ],
+     [
+      "Die Odyssee",
+      3,
+      [
+       "The Odyssey"
+      ]
+     ],
+     [
+      "Die Tribute von Panem – Catching Fire",
+      2,
+      [
+       "Catching Fire",
+       "Hunger Games 2"
+      ]
+     ],
+     [
+      "Die Tribute von Panem – Mockingjay",
+      3,
+      [
+       "Mockingjay"
+      ]
+     ],
+     [
+      "Silver Linings",
+      2,
+      [
+       "Silver Linings Playbook"
+      ]
+     ],
+     [
+      "American Hustle",
+      3
+     ],
+     [
+      "Joy – Alles außer gewöhnlich",
+      3,
+      [
+       "Joy"
+      ]
+     ],
+     [
+      "Passengers",
+      2
+     ],
+     [
+      "Red Sparrow",
+      3
+     ],
+     [
+      "mother!",
+      3,
+      [
+       "Mother"
+      ]
+     ],
+     [
+      "Don't Look Up",
+      2
+     ],
+     [
+      "No Hard Feelings",
+      2
+     ],
+     [
+      "X-Men: Erste Entscheidung",
+      3,
+      [
+       "X-Men: First Class"
+      ]
+     ],
+     [
+      "Winter's Bone",
+      4
+     ],
+     [
+      "Causeway",
+      5
+     ],
+     [
+      "Die My Love",
+      4
+     ],
+     [
+      "Wir sind die Millers",
+      2,
+      [
+       "We're the Millers"
+      ]
+     ],
+     [
+      "Kill the Boss",
+      2,
+      [
+       "Horrible Bosses"
+      ]
+     ],
+     [
+      "Marley & Ich",
+      2,
+      [
+       "Marley & Me",
+       "Marley und ich"
+      ]
+     ],
+     [
+      "Bruce Allmächtig",
+      2,
+      [
+       "Bruce Almighty"
+      ]
+     ],
+     [
+      "Trennung mit Hindernissen",
+      3,
+      [
+       "The Break-Up"
+      ]
+     ],
+     [
+      "Die Kautions-Cops",
+      3,
+      [
+       "The Bounty Hunter"
+      ]
+     ],
+     [
+      "Meine erfundene Frau",
+      3,
+      [
+       "Just Go with It"
+      ]
+     ],
+     [
+      "… und dann kam Polly",
+      3,
+      [
+       "Along Came Polly",
+       "Und dann kam Polly"
+      ]
+     ],
+     [
+      "Murder Mystery",
+      2
+     ],
+     [
+      "Leprechaun",
+      4
+     ],
+     [
+      "Alles Routine",
+      5,
+      [
+       "Office Space"
+      ]
+     ],
+     [
+      "Er steht einfach nicht auf Dich",
+      3,
+      [
+       "He's Just Not That Into You"
+      ]
+     ],
+     [
+      "Umständlich verliebt",
+      4,
+      [
+       "The Switch"
+      ]
+     ],
+     [
+      "Dumplin'",
+      4,
+      [
+       "Dumplin"
+      ]
+     ],
+     [
+      "Cake",
+      5
+     ],
+     [
+      "Der Gigant aus dem All",
+      5,
+      [
+       "The Iron Giant"
+      ]
+     ],
+     [
+      "Wo die Liebe hinfällt",
+      4,
+      [
+       "Rumor Has It"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name something designed for people to lie down on",
+    "de": "Nenne etwas, das dafür gemacht ist, dass Menschen darauf liegen",
+    "answers": [
+     [
+      "Bett",
+      0,
+      [
+       "Bed"
+      ]
+     ],
+     [
+      "Sofa",
+      0,
+      [
+       "Couch",
+       "Kanapee"
+      ]
+     ],
+     [
+      "Hängematte",
+      0,
+      [
+       "Hammock"
+      ]
+     ],
+     [
+      "Matratze",
+      0,
+      [
+       "Mattress"
+      ]
+     ],
+     [
+      "Liege",
+      0,
+      [
+       "Gartenliege",
+       "Liegestuhl",
+       "Lounger"
+      ]
+     ],
+     [
+      "Luftmatratze",
+      0,
+      [
+       "Air mattress",
+       "Luftbett"
+      ]
+     ],
+     [
+      "Isomatte",
+      2,
+      [
+       "Sleeping pad",
+       "Thermomatte"
+      ]
+     ],
+     [
+      "Sonnenliege",
+      2,
+      [
+       "Sun lounger",
+       "Strandliege"
+      ]
+     ],
+     [
+      "Feldbett",
+      2,
+      [
+       "Camping bed",
+       "Cot",
+       "Campingliege"
+      ]
+     ],
+     [
+      "Krankenhausbett",
+      2,
+      [
+       "Hospital bed",
+       "Klinikbett"
+      ]
+     ],
+     [
+      "Trage",
+      2,
+      [
+       "Stretcher",
+       "Krankentrage",
+       "Bahre"
+      ]
+     ],
+     [
+      "Massageliege",
+      2,
+      [
+       "Massage table",
+       "Massagetisch"
+      ]
+     ],
+     [
+      "Untersuchungsliege",
+      2,
+      [
+       "Arztliege",
+       "Behandlungsliege"
+      ]
+     ],
+     [
+      "Schlafsack",
+      2,
+      [
+       "Sleeping bag"
+      ]
+     ],
+     [
+      "Futon",
+      2
+     ],
+     [
+      "Wasserbett",
+      2,
+      [
+       "Waterbed"
+      ]
+     ],
+     [
+      "Etagenbett",
+      2,
+      [
+       "Bunk bed",
+       "Stockbett"
+      ]
+     ],
+     [
+      "Hochbett",
+      2,
+      [
+       "Loft bed"
+      ]
+     ],
+     [
+      "Kinderbett",
+      2,
+      [
+       "Gitterbett",
+       "Babybett",
+       "Crib"
+      ]
+     ],
+     [
+      "Wiege",
+      2,
+      [
+       "Cradle"
+      ]
+     ],
+     [
+      "Schlafsofa",
+      2,
+      [
+       "Sofa bed",
+       "Schlafcouch",
+       "Bettsofa"
+      ]
+     ],
+     [
+      "Yogamatte",
+      2,
+      [
+       "Yoga mat"
+      ]
+     ],
+     [
+      "Turnmatte",
+      2,
+      [
+       "Gymnastikmatte",
+       "Sportmatte"
+      ]
+     ],
+     [
+      "Strandtuch",
+      3,
+      [
+       "Badetuch",
+       "Beach towel",
+       "Handtuch"
+      ]
+     ],
+     [
+      "Picknickdecke",
+      3,
+      [
+       "Picnic blanket",
+       "Decke"
+      ]
+     ],
+     [
+      "Boxspringbett",
+      3,
+      [
+       "Boxspring"
+      ]
+     ],
+     [
+      "Himmelbett",
+      3,
+      [
+       "Canopy bed"
+      ]
+     ],
+     [
+      "Doppelbett",
+      3,
+      [
+       "Double bed",
+       "Ehebett"
+      ]
+     ],
+     [
+      "Klappbett",
+      3,
+      [
+       "Folding bed",
+       "Gästebett",
+       "Zustellbett"
+      ]
+     ],
+     [
+      "Schrankbett",
+      4,
+      [
+       "Murphy bed",
+       "Wandbett"
+      ]
+     ],
+     [
+      "Tagesbett",
+      3,
+      [
+       "Daybed"
+      ]
+     ],
+     [
+      "Chaiselongue",
+      3,
+      [
+       "Chaise longue",
+       "Fainting couch"
+      ]
+     ],
+     [
+      "Récamiere",
+      4,
+      [
+       "Recamiere"
+      ]
+     ],
+     [
+      "Diwan",
+      3,
+      [
+       "Divan"
+      ]
+     ],
+     [
+      "Ottomane",
+      4,
+      [
+       "Ottoman"
+      ]
+     ],
+     [
+      "Stubenwagen",
+      3,
+      [
+       "Bassinet",
+       "Babykorb"
+      ]
+     ],
+     [
+      "Krabbeldecke",
+      4,
+      [
+       "Spieldecke",
+       "Play mat"
+      ]
+     ],
+     [
+      "Pritsche",
+      3,
+      [
+       "Holzpritsche"
+      ]
+     ],
+     [
+      "Sarg",
+      3,
+      [
+       "Coffin",
+       "Casket"
+      ]
+     ],
+     [
+      "Operationstisch",
+      3,
+      [
+       "OP-Tisch",
+       "Operating table"
+      ]
+     ],
+     [
+      "Zahnarztstuhl",
+      4,
+      [
+       "Behandlungsstuhl"
+      ]
+     ],
+     [
+      "Sonnenbank",
+      3,
+      [
+       "Solarium",
+       "Tanning bed"
+      ]
+     ],
+     [
+      "Schlafkapsel",
+      4,
+      [
+       "Kapselhotel",
+       "Capsule",
+       "Sleeping pod"
+      ]
+     ],
+     [
+      "Koje",
+      3,
+      [
+       "Schiffskoje",
+       "Bunk",
+       "Kajüte"
+      ]
+     ],
+     [
+      "Liegewagen",
+      4,
+      [
+       "Couchette",
+       "Schlafwagen",
+       "Liegeabteil"
+      ]
+     ],
+     [
+      "Weichbodenmatte",
+      4,
+      [
+       "Crash mat",
+       "Weichboden"
+      ]
+     ],
+     [
+      "Pflegebett",
+      3,
+      [
+       "Care bed"
+      ]
+     ],
+     [
+      "Psychiater-Couch",
+      4,
+      [
+       "Therapeutencouch",
+       "Analytikercouch",
+       "Freud-Couch"
+      ]
+     ],
+     [
+      "Tattooliege",
+      4,
+      [
+       "Tätowierliege"
+      ]
+     ],
+     [
+      "Kosmetikliege",
+      4,
+      [
+       "Beauty bed"
+      ]
+     ],
+     [
+      "Physiotherapieliege",
+      4,
+      [
+       "Therapieliege"
+      ]
+     ],
+     [
+      "MRT-Liege",
+      4,
+      [
+       "MRT",
+       "Röhre",
+       "MRI table"
+      ]
+     ],
+     [
+      "Rollbrett für Mechaniker",
+      5,
+      [
+       "Montageliege",
+       "Creeper",
+       "Rollliege"
+      ]
+     ],
+     [
+      "Floating-Tank",
+      5,
+      [
+       "Schwebetank",
+       "Isolationstank",
+       "Sensory deprivation tank"
+      ]
+     ],
+     [
+      "Akupressurmatte",
+      5,
+      [
+       "Nagelmatte",
+       "Shakti-Matte"
+      ]
+     ],
+     [
+      "Nagelbrett",
+      5,
+      [
+       "Fakirbrett",
+       "Bed of nails"
+      ]
+     ],
+     [
+      "Tatami",
+      4,
+      [
+       "Tatami-Matte"
+      ]
+     ],
+     [
+      "Kang",
+      5,
+      [
+       "Kang-Bett"
+      ]
+     ],
+     [
+      "Charpai",
+      5,
+      [
+       "Khatia"
+      ]
+     ],
+     [
+      "Inkubator",
+      4,
+      [
+       "Brutkasten"
+      ]
+     ],
+     [
+      "Biwaksack",
+      5,
+      [
+       "Bivy sack"
+      ]
+     ],
+     [
+      "Saunaliege",
+      4,
+      [
+       "Relaxliege",
+       "Ruheliege"
+      ]
+     ],
+     [
+      "Kingsize-Bett",
+      3,
+      [
+       "King-size bed",
+       "Kingsize"
+      ]
+     ],
+     [
+      "Rollbahre",
+      4,
+      [
+       "Gurney",
+       "Krankenhausliege"
+      ]
+     ],
+     [
+      "Totenbahre",
+      5,
+      [
+       "Leichenbahre",
+       "Katafalk"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a landlocked country, state, province, or territory",
+    "de": "Nenne ein Land, einen Bundesstaat, eine Provinz oder ein Territorium ohne Meerzugang",
+    "answers": [
+     [
+      "Schweiz",
+      0,
+      [
+       "Switzerland"
+      ]
+     ],
+     [
+      "Österreich",
+      0,
+      [
+       "Austria"
+      ]
+     ],
+     [
+      "Ungarn",
+      0,
+      [
+       "Hungary"
+      ]
+     ],
+     [
+      "Tschechien",
+      0,
+      [
+       "Czech Republic",
+       "Czechia",
+       "Tschechische Republik"
+      ]
+     ],
+     [
+      "Mongolei",
+      0,
+      [
+       "Mongolia"
+      ]
+     ],
+     [
+      "Bolivien",
+      0,
+      [
+       "Bolivia"
+      ]
+     ],
+     [
+      "Paraguay",
+      0
+     ],
+     [
+      "Luxemburg",
+      0,
+      [
+       "Luxembourg"
+      ]
+     ],
+     [
+      "Liechtenstein",
+      2
+     ],
+     [
+      "Slowakei",
+      2,
+      [
+       "Slovakia"
+      ]
+     ],
+     [
+      "Serbien",
+      2,
+      [
+       "Serbia"
+      ]
+     ],
+     [
+      "Nordmazedonien",
+      2,
+      [
+       "North Macedonia",
+       "Mazedonien"
+      ]
+     ],
+     [
+      "Kosovo",
+      3
+     ],
+     [
+      "Moldau",
+      3,
+      [
+       "Moldova",
+       "Moldawien",
+       "Republik Moldau"
+      ]
+     ],
+     [
+      "Belarus",
+      2,
+      [
+       "Weißrussland"
+      ]
+     ],
+     [
+      "Andorra",
+      2
+     ],
+     [
+      "San Marino",
+      2
+     ],
+     [
+      "Vatikanstadt",
+      2,
+      [
+       "Vatikan",
+       "Vatican City",
+       "Vatican"
+      ]
+     ],
+     [
+      "Kasachstan",
+      2,
+      [
+       "Kazakhstan"
+      ]
+     ],
+     [
+      "Usbekistan",
+      3,
+      [
+       "Uzbekistan"
+      ]
+     ],
+     [
+      "Turkmenistan",
+      3
+     ],
+     [
+      "Kirgisistan",
+      3,
+      [
+       "Kyrgyzstan",
+       "Kirgistan"
+      ]
+     ],
+     [
+      "Tadschikistan",
+      3,
+      [
+       "Tajikistan"
+      ]
+     ],
+     [
+      "Afghanistan",
+      2
+     ],
+     [
+      "Nepal",
+      2
+     ],
+     [
+      "Bhutan",
+      3
+     ],
+     [
+      "Laos",
+      3
+     ],
+     [
+      "Armenien",
+      3,
+      [
+       "Armenia"
+      ]
+     ],
+     [
+      "Aserbaidschan",
+      4,
+      [
+       "Azerbaijan"
+      ]
+     ],
+     [
+      "Mali",
+      3
+     ],
+     [
+      "Niger",
+      3
+     ],
+     [
+      "Tschad",
+      3,
+      [
+       "Chad"
+      ]
+     ],
+     [
+      "Burkina Faso",
+      3
+     ],
+     [
+      "Zentralafrikanische Republik",
+      3,
+      [
+       "Central African Republic",
+       "ZAR"
+      ]
+     ],
+     [
+      "Südsudan",
+      3,
+      [
+       "South Sudan"
+      ]
+     ],
+     [
+      "Äthiopien",
+      3,
+      [
+       "Ethiopia"
+      ]
+     ],
+     [
+      "Uganda",
+      3
+     ],
+     [
+      "Ruanda",
+      3,
+      [
+       "Rwanda"
+      ]
+     ],
+     [
+      "Burundi",
+      4
+     ],
+     [
+      "Malawi",
+      4
+     ],
+     [
+      "Sambia",
+      3,
+      [
+       "Zambia"
+      ]
+     ],
+     [
+      "Simbabwe",
+      3,
+      [
+       "Zimbabwe"
+      ]
+     ],
+     [
+      "Botswana",
+      3
+     ],
+     [
+      "Lesotho",
+      3
+     ],
+     [
+      "Eswatini",
+      4,
+      [
+       "Swasiland",
+       "Swaziland"
+      ]
+     ],
+     [
+      "Bayern",
+      2,
+      [
+       "Bavaria"
+      ]
+     ],
+     [
+      "Baden-Württemberg",
+      2,
+      [
+       "BW"
+      ]
+     ],
+     [
+      "Hessen",
+      2,
+      [
+       "Hesse"
+      ]
+     ],
+     [
+      "Thüringen",
+      2,
+      [
+       "Thuringia"
+      ]
+     ],
+     [
+      "Sachsen",
+      2,
+      [
+       "Saxony"
+      ]
+     ],
+     [
+      "Sachsen-Anhalt",
+      3,
+      [
+       "Saxony-Anhalt"
+      ]
+     ],
+     [
+      "Brandenburg",
+      3
+     ],
+     [
+      "Saarland",
+      3
+     ],
+     [
+      "Rheinland-Pfalz",
+      3,
+      [
+       "Rhineland-Palatinate"
+      ]
+     ],
+     [
+      "Nordrhein-Westfalen",
+      3,
+      [
+       "NRW",
+       "North Rhine-Westphalia"
+      ]
+     ],
+     [
+      "Berlin",
+      3
+     ],
+     [
+      "Tirol",
+      3,
+      [
+       "Tyrol"
+      ]
+     ],
+     [
+      "Steiermark",
+      3,
+      [
+       "Styria"
+      ]
+     ],
+     [
+      "Kärnten",
+      3,
+      [
+       "Carinthia"
+      ]
+     ],
+     [
+      "Graubünden",
+      4,
+      [
+       "Grisons"
+      ]
+     ],
+     [
+      "Wallis",
+      4,
+      [
+       "Valais"
+      ]
+     ],
+     [
+      "Tessin",
+      4,
+      [
+       "Ticino"
+      ]
+     ],
+     [
+      "Colorado",
+      2
+     ],
+     [
+      "Nevada",
+      2
+     ],
+     [
+      "Arizona",
+      2
+     ],
+     [
+      "Utah",
+      2
+     ],
+     [
+      "Kansas",
+      2
+     ],
+     [
+      "Nebraska",
+      3
+     ],
+     [
+      "Oklahoma",
+      3
+     ],
+     [
+      "Montana",
+      3
+     ],
+     [
+      "Wyoming",
+      3
+     ],
+     [
+      "Idaho",
+      3
+     ],
+     [
+      "New Mexico",
+      3,
+      [
+       "Neumexiko"
+      ]
+     ],
+     [
+      "North Dakota",
+      3,
+      [
+       "Norddakota"
+      ]
+     ],
+     [
+      "South Dakota",
+      3,
+      [
+       "Süddakota"
+      ]
+     ],
+     [
+      "Missouri",
+      3
+     ],
+     [
+      "Arkansas",
+      3
+     ],
+     [
+      "Iowa",
+      3
+     ],
+     [
+      "Kentucky",
+      3
+     ],
+     [
+      "Tennessee",
+      3
+     ],
+     [
+      "West Virginia",
+      3,
+      [
+       "West-Virginia"
+      ]
+     ],
+     [
+      "Vermont",
+      3
+     ],
+     [
+      "Alberta",
+      3
+     ],
+     [
+      "Saskatchewan",
+      3
+     ],
+     [
+      "Australian Capital Territory",
+      4,
+      [
+       "ACT",
+       "Australisches Hauptstadtterritorium"
+      ]
+     ],
+     [
+      "Tibet",
+      4,
+      [
+       "Autonomes Gebiet Tibet"
+      ]
+     ],
+     [
+      "Xinjiang",
+      4,
+      [
+       "Sinkiang"
+      ]
+     ],
+     [
+      "Sichuan",
+      4,
+      [
+       "Szechuan"
+      ]
+     ],
+     [
+      "Qinghai",
+      5
+     ],
+     [
+      "Uttar Pradesh",
+      4
+     ],
+     [
+      "Madhya Pradesh",
+      4
+     ],
+     [
+      "Rajasthan",
+      4
+     ],
+     [
+      "Bihar",
+      4
+     ],
+     [
+      "Haryana",
+      5
+     ],
+     [
+      "Telangana",
+      5
+     ],
+     [
+      "Jharkhand",
+      5
+     ],
+     [
+      "Chhattisgarh",
+      5
+     ],
+     [
+      "Uttarakhand",
+      5
+     ],
+     [
+      "Himachal Pradesh",
+      5
+     ],
+     [
+      "Mato Grosso",
+      4
+     ],
+     [
+      "Goiás",
+      5,
+      [
+       "Goias"
+      ]
+     ],
+     [
+      "Minas Gerais",
+      4
+     ],
+     [
+      "Distrito Federal (Brasilien)",
+      5,
+      [
+       "Distrito Federal"
+      ]
+     ],
+     [
+      "Extremadura",
+      4,
+      [
+       "Estremadura"
+      ]
+     ],
+     [
+      "Kastilien-La Mancha",
+      4,
+      [
+       "Castilla-La Mancha"
+      ]
+     ],
+     [
+      "Madrid (Autonome Gemeinschaft)",
+      4,
+      [
+       "Comunidad de Madrid"
+      ]
+     ],
+     [
+      "Aragonien",
+      4,
+      [
+       "Aragón",
+       "Aragon"
+      ]
+     ],
+     [
+      "La Rioja",
+      5,
+      [
+       "Rioja"
+      ]
+     ],
+     [
+      "Navarra",
+      5,
+      [
+       "Navarre"
+      ]
+     ],
+     [
+      "Umbrien",
+      4,
+      [
+       "Umbria"
+      ]
+     ],
+     [
+      "Lombardei",
+      4,
+      [
+       "Lombardy",
+       "Lombardia"
+      ]
+     ],
+     [
+      "Piemont",
+      4,
+      [
+       "Piedmont",
+       "Piemonte"
+      ]
+     ],
+     [
+      "Aostatal",
+      4,
+      [
+       "Aosta Valley",
+       "Valle d'Aosta"
+      ]
+     ],
+     [
+      "Trentino-Südtirol",
+      4,
+      [
+       "Trentino-Alto Adige",
+       "Südtirol"
+      ]
+     ],
+     [
+      "Burgund",
+      5,
+      [
+       "Bourgogne-Franche-Comté",
+       "Burgundy"
+      ]
+     ],
+     [
+      "Aguascalientes",
+      5
+     ],
+     [
+      "Zacatecas",
+      5
+     ],
+     [
+      "Durango",
+      5
+     ],
+     [
+      "Chihuahua",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ "fermi": {
+  "questions": [
+   {
+    "q": "Wie viel Wasser kann ein ausgewachsener Elefant auf einmal in seinem Rüssel halten?",
+    "unit": "Liter",
+    "answer": 8,
+    "lead": "Ein Rüssel besteht aus zwei langen Röhren, eine pro Nasenloch, jede etwa 2 Meter lang. Wie weit sind sie innen? Vielleicht so breit wie eine Halbliter-Wasserflasche. Die ist rund 20 Zentimeter hoch, also passen 10 Stück hintereinander in jedes Nasenloch.",
+    "source": "Smithsonian's National Zoo"
+   },
+   {
+    "q": "Die Titanic liegt auf dem Grund des Atlantiks. Wie viele Titanics, Bug an Heck übereinandergestapelt, bräuchte man vom Wrack bis zur Wasseroberfläche?",
+    "unit": "Titanics",
+    "answer": 14,
+    "lead": "Wie tief liegt das Wrack? Mehr als drei Kilometer, sagen wir rund 3.700 Meter. Wie lang war das Schiff? Stell dir drei American-Football-Felder hintereinander vor, das sind etwa 270 Meter.",
+    "source": "NOAA Ocean Exploration"
+   },
+   {
+    "q": "Ein Eselspinguin tritt über eine 50-Meter-Bahn gegen Michael Phelps an. Wie viele Sekunden Vorsprung braucht Phelps, um zu gewinnen?",
+    "unit": "Sekunden",
+    "answer": 18,
+    "lead": "Erst Phelps: Richtig gute 100 Meter dauern etwa 50 Sekunden, eine Bahn also vielleicht 25. Wie schnell ist ein Pinguin in voller Fahrt? Sagen wir 30 km/h, so schnell wie ein flotter Radfahrer. Das sind gut 8 Meter pro Sekunde, also etwa 6 Sekunden für das Becken.",
+    "source": "World Aquatics; Guinness World Records"
+   }
+  ]
+ },
+ "magnitudle": {
+  "rounds": [
+   {
+    "t": {
+     "n": "Huhn (Weißes Leghorn, Henne)",
+     "e": "🐔",
+     "i": "game-icons:chicken",
+     "h": 0,
+     "m": 0.34835987590486034,
+     "f": "Standhöhe einer durchschnittlichen Leghorn-Henne: rund 35 cm."
+    },
+    "r": {
+     "n": "Holstein-Rind (Milchkuh)",
+     "e": "🐄",
+     "i": "uix-solid:cow",
+     "h": 1,
+     "m": 2.657985
+    }
+   },
+   {
+    "t": {
+     "n": "Kitkat (ein Riegel)",
+     "e": "🍫",
+     "i": "uix-solid:chocolate-bar",
+     "h": 1,
+     "m": 0.0889,
+     "f": "Ein einzelner Kitkat-Finger ist etwa 8,9 cm lang."
+    },
+    "r": {
+     "n": "Kaffeebohne (geröstete Arabica)",
+     "e": "☕",
+     "i": "pinhead:coffee-bean",
+     "h": 0,
+     "m": 0.01095
+    }
+   },
+   {
+    "t": {
+     "n": "Höckerschwan (ausgewachsen)",
+     "e": "🦢",
+     "i": "game-icons:swan",
+     "h": 1,
+     "m": 0.9348096962874768,
+     "f": "Ein ausgewachsener Höckerschwan misst vom Schnabel bis zum Schwanz gut 93 cm."
+    },
+    "r": {
+     "n": "Breitmaulnashorn (ausgewachsen)",
+     "e": "🦏",
+     "i": "twemoji:rhinoceros",
+     "h": 1,
+     "m": 3.7
+    }
+   },
+   {
+    "t": {
+     "n": "Schwanz eines Europäischen Bibers (Männchen)",
+     "e": "🦫",
+     "i": "game-icons:beaver",
+     "h": 1,
+     "m": 0.29,
+     "f": "Mit dem abgeflachten, etwa 29 cm langen Schwanz steuert der Europäische Biber im Wasser und warnt Artgenossen vor Gefahr."
+    },
+    "r": {
+     "n": "Maine-Coon-Katze (Kater)",
+     "e": "🐈",
+     "i": "mingcute:cat-fill",
+     "h": 0,
+     "m": 0.49637511173007093
+    }
+   },
+   {
+    "t": {
+     "n": "Samsung-Fernseher U8000F (50 Zoll)",
+     "e": "📺",
+     "i": "mdi:television",
+     "h": 1,
+     "m": 1.10998,
+     "f": "Der U8000F ist ein 4K-Fernseher von Samsung. Die beworbenen 50 Zoll (127 cm) beziehen sich auf die Diagonale, hier zählt aber die Breite des Geräts: etwa 1,11 m."
+    },
+    "r": {
+     "n": "Toyota Corolla (Limousine)",
+     "e": "🚗",
+     "i": "mdi:car-side",
+     "h": 1,
+     "m": 4.631
+    }
+   }
+  ]
+ }
+}
