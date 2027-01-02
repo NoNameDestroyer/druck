@@ -1,0 +1,4521 @@
+{
+ "date": "2027-01-02",
+ "wordle": {
+  "word": "corps",
+  "lang": "en",
+  "de": "Korps",
+  "hint": "Eine geschlossene Truppe oder Einheit, etwa beim Militär, im Ballett oder im diplomatischen Dienst"
+ },
+ "travle": {
+  "from": "Spain",
+  "to": "Armenia",
+  "de_from": "Spanien",
+  "de_to": "Armenien"
+ },
+ "krillion": {
+  "day": 171,
+  "prompts": [
+   {
+    "en": "Name something you can ride that doesn’t have a motor",
+    "de": "Nenne etwas ohne Motor, auf dem oder in dem man fahren oder reiten kann",
+    "answers": [
+     [
+      "Fahrrad",
+      0,
+      [
+       "Bike",
+       "Bicycle",
+       "Rad",
+       "Mountainbike",
+       "Rennrad",
+       "BMX",
+       "Citybike"
+      ]
+     ],
+     [
+      "Pferd",
+      0,
+      [
+       "Horse"
+      ]
+     ],
+     [
+      "Skateboard",
+      0,
+      [
+       "Skate"
+      ]
+     ],
+     [
+      "Tretroller",
+      0,
+      [
+       "Roller",
+       "Scooter",
+       "Kickscooter",
+       "Cityroller"
+      ]
+     ],
+     [
+      "Kamel",
+      0,
+      [
+       "Camel",
+       "Dromedar",
+       "Dromedary"
+      ]
+     ],
+     [
+      "Esel",
+      0,
+      [
+       "Donkey"
+      ]
+     ],
+     [
+      "Elefant",
+      0,
+      [
+       "Elephant"
+      ]
+     ],
+     [
+      "Schlitten",
+      2,
+      [
+       "Sled",
+       "Sledge",
+       "Rodel",
+       "Rodelschlitten"
+      ]
+     ],
+     [
+      "Surfbrett",
+      2,
+      [
+       "Surfboard"
+      ]
+     ],
+     [
+      "Einrad",
+      2,
+      [
+       "Unicycle"
+      ]
+     ],
+     [
+      "Tandem",
+      2,
+      [
+       "Tandem bike"
+      ]
+     ],
+     [
+      "Dreirad",
+      2,
+      [
+       "Tricycle"
+      ]
+     ],
+     [
+      "Pony",
+      2,
+      [
+       "Ponies"
+      ]
+     ],
+     [
+      "Inlineskates",
+      2,
+      [
+       "Inliner",
+       "Rollerblades",
+       "Inline skates"
+      ]
+     ],
+     [
+      "Rollschuhe",
+      2,
+      [
+       "Roller skates",
+       "Rollschuh"
+      ]
+     ],
+     [
+      "Snowboard",
+      2
+     ],
+     [
+      "Ski",
+      2,
+      [
+       "Skier",
+       "Skis"
+      ]
+     ],
+     [
+      "Kanu",
+      2,
+      [
+       "Canoe",
+       "Kanadier"
+      ]
+     ],
+     [
+      "Kajak",
+      2,
+      [
+       "Kayak"
+      ]
+     ],
+     [
+      "Ruderboot",
+      2,
+      [
+       "Rowboat",
+       "Rowing boat",
+       "Ruderer"
+      ]
+     ],
+     [
+      "Segelboot",
+      2,
+      [
+       "Sailboat",
+       "Sailing boat",
+       "Segelyacht",
+       "Jolle"
+      ]
+     ],
+     [
+      "Kutsche",
+      2,
+      [
+       "Pferdekutsche",
+       "Carriage",
+       "Horse carriage",
+       "Horse and carriage"
+      ]
+     ],
+     [
+      "Longboard",
+      2
+     ],
+     [
+      "Laufrad",
+      2,
+      [
+       "Balance bike",
+       "Kinderlaufrad"
+      ]
+     ],
+     [
+      "Schaukel",
+      2,
+      [
+       "Swing"
+      ]
+     ],
+     [
+      "Wippe",
+      3,
+      [
+       "Seesaw",
+       "Teeter-totter"
+      ]
+     ],
+     [
+      "Rutsche",
+      3,
+      [
+       "Slide",
+       "Wasserrutsche",
+       "Water slide"
+      ]
+     ],
+     [
+      "Schaukelpferd",
+      2,
+      [
+       "Rocking horse"
+      ]
+     ],
+     [
+      "Heißluftballon",
+      3,
+      [
+       "Hot air balloon",
+       "Ballon",
+       "Balloon"
+      ]
+     ],
+     [
+      "Segelflugzeug",
+      3,
+      [
+       "Glider",
+       "Sailplane",
+       "Segelflieger"
+      ]
+     ],
+     [
+      "Gleitschirm",
+      3,
+      [
+       "Paraglider",
+       "Paragliding"
+      ]
+     ],
+     [
+      "Drachenflieger",
+      3,
+      [
+       "Hängegleiter",
+       "Hang glider",
+       "Deltadrachen"
+      ]
+     ],
+     [
+      "Seilrutsche",
+      3,
+      [
+       "Zipline",
+       "Zip line",
+       "Flying Fox"
+      ]
+     ],
+     [
+      "Maultier",
+      3,
+      [
+       "Mule",
+       "Muli"
+      ]
+     ],
+     [
+      "Rikscha",
+      3,
+      [
+       "Fahrradrikscha",
+       "Rickshaw",
+       "Velotaxi",
+       "Pedicab"
+      ]
+     ],
+     [
+      "Floß",
+      3,
+      [
+       "Raft",
+       "Rafting"
+      ]
+     ],
+     [
+      "Tretboot",
+      3,
+      [
+       "Pedalo",
+       "Paddle boat",
+       "Pedal boat"
+      ]
+     ],
+     [
+      "Stand-up-Paddle",
+      3,
+      [
+       "SUP",
+       "Paddleboard",
+       "Paddle board",
+       "Stand up paddle"
+      ]
+     ],
+     [
+      "Bodyboard",
+      3,
+      [
+       "Boogie board"
+      ]
+     ],
+     [
+      "Windsurfbrett",
+      3,
+      [
+       "Windsurfer",
+       "Windsurfing",
+       "Windsurfboard"
+      ]
+     ],
+     [
+      "Bob",
+      3,
+      [
+       "Bobsleigh",
+       "Bobsled",
+       "Bobschlitten"
+      ]
+     ],
+     [
+      "Hundeschlitten",
+      3,
+      [
+       "Dog sled",
+       "Dogsled"
+      ]
+     ],
+     [
+      "Welle",
+      3,
+      [
+       "Wave",
+       "Wellenreiten"
+      ]
+     ],
+     [
+      "Stier",
+      3,
+      [
+       "Bull",
+       "Bulle",
+       "Rodeo bull"
+      ]
+     ],
+     [
+      "Bobbycar",
+      3,
+      [
+       "Bobby-Car"
+      ]
+     ],
+     [
+      "Kettcar",
+      3,
+      [
+       "Tretauto",
+       "Pedal car",
+       "Go-Kart ohne Motor"
+      ]
+     ],
+     [
+      "Seifenkiste",
+      3,
+      [
+       "Soapbox car",
+       "Soap box cart"
+      ]
+     ],
+     [
+      "Hochrad",
+      3,
+      [
+       "Penny-farthing",
+       "Penny farthing"
+      ]
+     ],
+     [
+      "Strauß",
+      3,
+      [
+       "Ostrich"
+      ]
+     ],
+     [
+      "Yak",
+      4,
+      [
+       "Yaks"
+      ]
+     ],
+     [
+      "Rentier",
+      4,
+      [
+       "Reindeer",
+       "Karibu"
+      ]
+     ],
+     [
+      "Wasserbüffel",
+      4,
+      [
+       "Water buffalo",
+       "Büffel"
+      ]
+     ],
+     [
+      "Ochsenkarren",
+      4,
+      [
+       "Ochse",
+       "Ox",
+       "Oxcart",
+       "Ox cart"
+      ]
+     ],
+     [
+      "Gondel",
+      4,
+      [
+       "Venezianische Gondel",
+       "Gondola"
+      ]
+     ],
+     [
+      "Drachenboot",
+      4,
+      [
+       "Dragon boat"
+      ]
+     ],
+     [
+      "Einbaum",
+      4,
+      [
+       "Dugout canoe"
+      ]
+     ],
+     [
+      "Auslegerkanu",
+      4,
+      [
+       "Outrigger canoe",
+       "Outrigger"
+      ]
+     ],
+     [
+      "Katamaran",
+      3,
+      [
+       "Catamaran"
+      ]
+     ],
+     [
+      "Rennrodel",
+      4,
+      [
+       "Luge",
+       "Rodel (Rennrodel)"
+      ]
+     ],
+     [
+      "Skeleton",
+      4,
+      [
+       "Skeleton sled"
+      ]
+     ],
+     [
+      "Kitesurfboard",
+      4,
+      [
+       "Kiteboard",
+       "Kitesurfen",
+       "Kitesurfing"
+      ]
+     ],
+     [
+      "Velomobil",
+      4,
+      [
+       "Velomobile"
+      ]
+     ],
+     [
+      "Liegerad",
+      4,
+      [
+       "Recumbent",
+       "Recumbent bike"
+      ]
+     ],
+     [
+      "Lastenrad",
+      4,
+      [
+       "Cargo bike",
+       "Bakfiets"
+      ]
+     ],
+     [
+      "Bierbike",
+      4,
+      [
+       "Beer bike",
+       "Partybike"
+      ]
+     ],
+     [
+      "Steckenpferd",
+      4,
+      [
+       "Hobby horse"
+      ]
+     ],
+     [
+      "Draisine",
+      4,
+      [
+       "Laufmaschine",
+       "Handcar",
+       "Fahrraddraisine",
+       "Dandy horse"
+      ]
+     ],
+     [
+      "Strandsegler",
+      4,
+      [
+       "Land yacht",
+       "Sandsegler",
+       "Blokart"
+      ]
+     ],
+     [
+      "Eissegler",
+      4,
+      [
+       "Ice yacht",
+       "Iceboat"
+      ]
+     ],
+     [
+      "Handbike",
+      4,
+      [
+       "Handcycle"
+      ]
+     ],
+     [
+      "Snowtube",
+      4,
+      [
+       "Snow tube",
+       "Tubing",
+       "Schlauchreifen"
+      ]
+     ],
+     [
+      "Rollstuhl",
+      4,
+      [
+       "Wheelchair"
+      ]
+     ],
+     [
+      "Pogo-Stick",
+      4,
+      [
+       "Pogo stick",
+       "Springstock"
+      ]
+     ],
+     [
+      "Pferdestraßenbahn",
+      5,
+      [
+       "Horse tram",
+       "Pferdebahn"
+      ]
+     ],
+     [
+      "Zorb",
+      5,
+      [
+       "Zorbing",
+       "Zorbball"
+      ]
+     ],
+     [
+      "Riesenschildkröte",
+      5,
+      [
+       "Giant tortoise",
+       "Galápagos-Riesenschildkröte"
+      ]
+     ],
+     [
+      "Sänfte",
+      5,
+      [
+       "Sedan chair",
+       "Palanquin"
+      ]
+     ],
+     [
+      "Surfski",
+      5,
+      [
+       "Surf ski"
+      ]
+     ],
+     [
+      "Waveboard",
+      4,
+      [
+       "Caster board",
+       "Casterboard"
+      ]
+     ],
+     [
+      "Tretkarussell",
+      5,
+      [
+       "Handkarussell",
+       "Merry-go-round (hand)",
+       "Drehscheibe"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a problem people have with their hair or skin",
+    "de": "Nenne ein Problem, das Menschen mit ihren Haaren oder ihrer Haut haben",
+    "answers": [
+     [
+      "Schuppen",
+      0,
+      [
+       "Dandruff",
+       "Kopfschuppen"
+      ]
+     ],
+     [
+      "Pickel",
+      0,
+      [
+       "Akne",
+       "Acne",
+       "Pimples",
+       "Pimple",
+       "Zit",
+       "Zits"
+      ]
+     ],
+     [
+      "Haarausfall",
+      0,
+      [
+       "Hair loss",
+       "Glatze",
+       "Baldness",
+       "Balding"
+      ]
+     ],
+     [
+      "Spliss",
+      0,
+      [
+       "Split ends",
+       "Gespaltene Spitzen"
+      ]
+     ],
+     [
+      "Sonnenbrand",
+      0,
+      [
+       "Sunburn"
+      ]
+     ],
+     [
+      "Falten",
+      0,
+      [
+       "Wrinkles",
+       "Falte",
+       "Fältchen"
+      ]
+     ],
+     [
+      "Trockene Haut",
+      0,
+      [
+       "Dry skin",
+       "Rissige Haut"
+      ]
+     ],
+     [
+      "Fettige Haare",
+      2,
+      [
+       "Greasy hair",
+       "Oily hair"
+      ]
+     ],
+     [
+      "Fettige Haut",
+      2,
+      [
+       "Oily skin",
+       "Glänzende Haut"
+      ]
+     ],
+     [
+      "Mitesser",
+      2,
+      [
+       "Blackheads",
+       "Blackhead",
+       "Komedonen"
+      ]
+     ],
+     [
+      "Neurodermitis",
+      2,
+      [
+       "Ekzem",
+       "Eczema",
+       "Atopische Dermatitis",
+       "Dermatitis"
+      ]
+     ],
+     [
+      "Schuppenflechte",
+      2,
+      [
+       "Psoriasis"
+      ]
+     ],
+     [
+      "Warzen",
+      2,
+      [
+       "Warts",
+       "Warze"
+      ]
+     ],
+     [
+      "Lippenherpes",
+      2,
+      [
+       "Herpes",
+       "Cold sore",
+       "Fieberbläschen"
+      ]
+     ],
+     [
+      "Cellulite",
+      2,
+      [
+       "Orangenhaut",
+       "Cellulitis"
+      ]
+     ],
+     [
+      "Dehnungsstreifen",
+      2,
+      [
+       "Stretch marks",
+       "Schwangerschaftsstreifen"
+      ]
+     ],
+     [
+      "Narben",
+      2,
+      [
+       "Scars",
+       "Aknenarben",
+       "Scar"
+      ]
+     ],
+     [
+      "Graue Haare",
+      2,
+      [
+       "Grey hair",
+       "Gray hair",
+       "Ergrauen"
+      ]
+     ],
+     [
+      "Kopfläuse",
+      2,
+      [
+       "Läuse",
+       "Lice",
+       "Head lice"
+      ]
+     ],
+     [
+      "Altersflecken",
+      2,
+      [
+       "Pigmentflecken",
+       "Age spots",
+       "Sun spots",
+       "Hyperpigmentierung"
+      ]
+     ],
+     [
+      "Juckreiz",
+      2,
+      [
+       "Itching",
+       "Itchy skin",
+       "Jucken"
+      ]
+     ],
+     [
+      "Hautausschlag",
+      2,
+      [
+       "Ausschlag",
+       "Rash"
+      ]
+     ],
+     [
+      "Krause Haare",
+      2,
+      [
+       "Frizz",
+       "Frizzy hair",
+       "Kraus"
+      ]
+     ],
+     [
+      "Haarbruch",
+      2,
+      [
+       "Brüchige Haare",
+       "Breakage",
+       "Brittle hair"
+      ]
+     ],
+     [
+      "Augenringe",
+      2,
+      [
+       "Dark circles",
+       "Dunkle Augenringe"
+      ]
+     ],
+     [
+      "Eingewachsene Haare",
+      2,
+      [
+       "Ingrown hair",
+       "Ingrown hairs"
+      ]
+     ],
+     [
+      "Dünnes Haar",
+      2,
+      [
+       "Thin hair",
+       "Thinning hair",
+       "Feines Haar",
+       "Plattes Haar"
+      ]
+     ],
+     [
+      "Rosazea",
+      3,
+      [
+       "Rosacea"
+      ]
+     ],
+     [
+      "Große Poren",
+      3,
+      [
+       "Large pores",
+       "Enlarged pores",
+       "Poren"
+      ]
+     ],
+     [
+      "Tränensäcke",
+      3,
+      [
+       "Eye bags",
+       "Puffy eyes",
+       "Geschwollene Augen"
+      ]
+     ],
+     [
+      "Hornhaut",
+      3,
+      [
+       "Calluses",
+       "Schwielen",
+       "Callus"
+      ]
+     ],
+     [
+      "Hühneraugen",
+      3,
+      [
+       "Corns",
+       "Corn"
+      ]
+     ],
+     [
+      "Blasen",
+      3,
+      [
+       "Blisters",
+       "Blase"
+      ]
+     ],
+     [
+      "Rötungen",
+      3,
+      [
+       "Redness",
+       "Rote Haut"
+      ]
+     ],
+     [
+      "Nesselsucht",
+      3,
+      [
+       "Urtikaria",
+       "Hives",
+       "Quaddeln"
+      ]
+     ],
+     [
+      "Fußpilz",
+      3,
+      [
+       "Athlete's foot",
+       "Hautpilz"
+      ]
+     ],
+     [
+      "Rasurbrand",
+      3,
+      [
+       "Razor burn",
+       "Rasierbrand",
+       "Razor bumps"
+      ]
+     ],
+     [
+      "Geheimratsecken",
+      3,
+      [
+       "Receding hairline"
+      ]
+     ],
+     [
+      "Leberflecken",
+      3,
+      [
+       "Muttermale",
+       "Moles",
+       "Mole"
+      ]
+     ],
+     [
+      "Sommersprossen",
+      3,
+      [
+       "Freckles"
+      ]
+     ],
+     [
+      "Hautkrebs",
+      3,
+      [
+       "Melanom",
+       "Skin cancer",
+       "Melanoma",
+       "Schwarzer Hautkrebs"
+      ]
+     ],
+     [
+      "Krätze",
+      3,
+      [
+       "Scabies"
+      ]
+     ],
+     [
+      "Gürtelrose",
+      3,
+      [
+       "Shingles",
+       "Herpes Zoster"
+      ]
+     ],
+     [
+      "Sonnenallergie",
+      3,
+      [
+       "Sun allergy",
+       "Polymorphe Lichtdermatose"
+      ]
+     ],
+     [
+      "Besenreiser",
+      3,
+      [
+       "Spider veins"
+      ]
+     ],
+     [
+      "Kontaktallergie",
+      3,
+      [
+       "Allergie",
+       "Allergic reaction",
+       "Kontaktekzem"
+      ]
+     ],
+     [
+      "Blaue Flecken",
+      3,
+      [
+       "Bluterguss",
+       "Bruise",
+       "Bruises",
+       "Hämatom"
+      ]
+     ],
+     [
+      "Rissige Lippen",
+      3,
+      [
+       "Chapped lips",
+       "Spröde Lippen"
+      ]
+     ],
+     [
+      "Verfilzte Haare",
+      3,
+      [
+       "Knoten",
+       "Tangles",
+       "Matted hair",
+       "Verknotete Haare"
+      ]
+     ],
+     [
+      "Haarverlust nach der Geburt",
+      5,
+      [
+       "Postpartum hair loss",
+       "Postpartaler Haarausfall"
+      ]
+     ],
+     [
+      "Vitiligo",
+      4,
+      [
+       "Weißfleckenkrankheit"
+      ]
+     ],
+     [
+      "Kreisrunder Haarausfall",
+      4,
+      [
+       "Alopecia areata",
+       "Alopezie"
+      ]
+     ],
+     [
+      "Aktinische Keratose",
+      4,
+      [
+       "Actinic keratosis"
+      ]
+     ],
+     [
+      "Follikulitis",
+      4,
+      [
+       "Folliculitis",
+       "Haarbalgentzündung"
+      ]
+     ],
+     [
+      "Keloid",
+      4,
+      [
+       "Keloide",
+       "Wulstnarbe"
+      ]
+     ],
+     [
+      "Milien",
+      4,
+      [
+       "Hautgrieß",
+       "Milia"
+      ]
+     ],
+     [
+      "Seborrhoische Dermatitis",
+      4,
+      [
+       "Seborrheic dermatitis",
+       "Seborrhoisches Ekzem"
+      ]
+     ],
+     [
+      "Impetigo",
+      4,
+      [
+       "Borkenflechte"
+      ]
+     ],
+     [
+      "Couperose",
+      4,
+      [
+       "Geplatzte Äderchen",
+       "Broken capillaries"
+      ]
+     ],
+     [
+      "Hyperhidrose",
+      4,
+      [
+       "Starkes Schwitzen",
+       "Hyperhidrosis",
+       "Excessive sweating"
+      ]
+     ],
+     [
+      "Hirsutismus",
+      4,
+      [
+       "Damenbart",
+       "Hirsutism",
+       "Unerwünschte Haare"
+      ]
+     ],
+     [
+      "Reibeisenhaut",
+      4,
+      [
+       "Keratosis pilaris",
+       "Chicken skin"
+      ]
+     ],
+     [
+      "Melasma",
+      4,
+      [
+       "Chloasma",
+       "Schwangerschaftsmaske"
+      ]
+     ],
+     [
+      "Stielwarzen",
+      4,
+      [
+       "Skin tags",
+       "Fibrome",
+       "Hautanhängsel"
+      ]
+     ],
+     [
+      "Furunkel",
+      4,
+      [
+       "Boil",
+       "Abszess",
+       "Abscess"
+      ]
+     ],
+     [
+      "Milchschorf",
+      4,
+      [
+       "Cradle cap",
+       "Kopfgneis"
+      ]
+     ],
+     [
+      "Windeldermatitis",
+      4,
+      [
+       "Diaper rash",
+       "Windelausschlag"
+      ]
+     ],
+     [
+      "Hitzepickel",
+      4,
+      [
+       "Miliaria",
+       "Heat rash",
+       "Hitzeausschlag"
+      ]
+     ],
+     [
+      "Frostbeulen",
+      4,
+      [
+       "Chilblains"
+      ]
+     ],
+     [
+      "Eingerissene Mundwinkel",
+      4,
+      [
+       "Mundwinkelrhagaden",
+       "Angular cheilitis",
+       "Faulecken"
+      ]
+     ],
+     [
+      "Elektrisierte Haare",
+      4,
+      [
+       "Static hair",
+       "Fliegende Haare",
+       "Statisch aufgeladene Haare"
+      ]
+     ],
+     [
+      "Lichen ruber",
+      5,
+      [
+       "Lichen planus",
+       "Knötchenflechte"
+      ]
+     ],
+     [
+      "Ichthyose",
+      5,
+      [
+       "Fischschuppenkrankheit",
+       "Ichthyosis"
+      ]
+     ],
+     [
+      "Röschenflechte",
+      5,
+      [
+       "Pityriasis rosea"
+      ]
+     ],
+     [
+      "Trichotillomanie",
+      5,
+      [
+       "Trichotillomania"
+      ]
+     ],
+     [
+      "Xanthelasmen",
+      5,
+      [
+       "Xanthelasma"
+      ]
+     ],
+     [
+      "Grünstich im Haar",
+      5,
+      [
+       "Green hair",
+       "Chlorgrün",
+       "Green hair from chlorine"
+      ]
+     ],
+     [
+      "Tinea capitis",
+      5,
+      [
+       "Kopfpilz",
+       "Scalp ringworm"
+      ]
+     ],
+     [
+      "Hautgrieß am Auge",
+      5,
+      [
+       "Syringome",
+       "Syringoma"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a one-word animal that starts with a vowel",
+    "de": "Nenne ein Tier, dessen englischer Name aus einem Wort besteht und mit einem Vokal beginnt (A, E, I, O, U)",
+    "answers": [
+     [
+      "Elefant",
+      0,
+      [
+       "Elephant"
+      ]
+     ],
+     [
+      "Adler",
+      0,
+      [
+       "Eagle"
+      ]
+     ],
+     [
+      "Eule",
+      0,
+      [
+       "Owl"
+      ]
+     ],
+     [
+      "Ameise",
+      0,
+      [
+       "Ant"
+      ]
+     ],
+     [
+      "Oktopus",
+      0,
+      [
+       "Octopus",
+       "Krake"
+      ]
+     ],
+     [
+      "Alligator",
+      0,
+      [
+       "Alligators"
+      ]
+     ],
+     [
+      "Leguan",
+      2,
+      [
+       "Iguana"
+      ]
+     ],
+     [
+      "Emu",
+      0,
+      [
+       "Emus"
+      ]
+     ],
+     [
+      "Otter",
+      2,
+      [
+       "Fischotter"
+      ]
+     ],
+     [
+      "Orca",
+      2,
+      [
+       "Schwertwal",
+       "Killerwal",
+       "Killer whale"
+      ]
+     ],
+     [
+      "Strauß",
+      2,
+      [
+       "Ostrich"
+      ]
+     ],
+     [
+      "Antilope",
+      2,
+      [
+       "Antelope"
+      ]
+     ],
+     [
+      "Alpaka",
+      2,
+      [
+       "Alpaca"
+      ]
+     ],
+     [
+      "Aal",
+      2,
+      [
+       "Eel"
+      ]
+     ],
+     [
+      "Auster",
+      2,
+      [
+       "Oyster"
+      ]
+     ],
+     [
+      "Orang-Utan",
+      2,
+      [
+       "Orangutan",
+       "Orang-utan"
+      ]
+     ],
+     [
+      "Impala",
+      2,
+      [
+       "Schwarzfersenantilope"
+      ]
+     ],
+     [
+      "Elch",
+      2,
+      [
+       "Elk",
+       "Wapiti"
+      ]
+     ],
+     [
+      "Affe",
+      2,
+      [
+       "Ape",
+       "Menschenaffe"
+      ]
+     ],
+     [
+      "Ochse",
+      2,
+      [
+       "Ox",
+       "Oxen"
+      ]
+     ],
+     [
+      "Anakonda",
+      2,
+      [
+       "Anaconda"
+      ]
+     ],
+     [
+      "Gürteltier",
+      3,
+      [
+       "Armadillo"
+      ]
+     ],
+     [
+      "Ameisenbär",
+      3,
+      [
+       "Anteater"
+      ]
+     ],
+     [
+      "Erdferkel",
+      3,
+      [
+       "Aardvark"
+      ]
+     ],
+     [
+      "Albatros",
+      3,
+      [
+       "Albatross"
+      ]
+     ],
+     [
+      "Axolotl",
+      3,
+      [
+       "Axolotls"
+      ]
+     ],
+     [
+      "Okapi",
+      3,
+      [
+       "Waldgiraffe"
+      ]
+     ],
+     [
+      "Opossum",
+      3,
+      [
+       "Possum",
+       "Beutelratte"
+      ]
+     ],
+     [
+      "Ozelot",
+      3,
+      [
+       "Ocelot"
+      ]
+     ],
+     [
+      "Ibis",
+      3,
+      [
+       "Ibisse"
+      ]
+     ],
+     [
+      "Steinbock",
+      3,
+      [
+       "Ibex"
+      ]
+     ],
+     [
+      "Regenwurm",
+      3,
+      [
+       "Earthworm"
+      ]
+     ],
+     [
+      "Ohrwurm",
+      3,
+      [
+       "Earwig"
+      ]
+     ],
+     [
+      "Hermelin",
+      3,
+      [
+       "Ermine",
+       "Stoat"
+      ]
+     ],
+     [
+      "Sardelle",
+      3,
+      [
+       "Anchovy",
+       "Anchovis"
+      ]
+     ],
+     [
+      "Fischadler",
+      3,
+      [
+       "Osprey"
+      ]
+     ],
+     [
+      "Silberreiher",
+      3,
+      [
+       "Egret",
+       "Reiher"
+      ]
+     ],
+     [
+      "Oryx",
+      3,
+      [
+       "Oryxantilope",
+       "Spießbock"
+      ]
+     ],
+     [
+      "Blattlaus",
+      3,
+      [
+       "Aphid"
+      ]
+     ],
+     [
+      "Ameisenigel",
+      4,
+      [
+       "Echidna"
+      ]
+     ],
+     [
+      "Fingertier",
+      4,
+      [
+       "Aye-aye",
+       "Aye aye"
+      ]
+     ],
+     [
+      "Indri",
+      4,
+      [
+       "Indris"
+      ]
+     ],
+     [
+      "Elenantilope",
+      4,
+      [
+       "Eland"
+      ]
+     ],
+     [
+      "Aguti",
+      4,
+      [
+       "Agouti"
+      ]
+     ],
+     [
+      "Addax",
+      4,
+      [
+       "Mendesantilope"
+      ]
+     ],
+     [
+      "Kreuzotter",
+      4,
+      [
+       "Adder",
+       "Viper"
+      ]
+     ],
+     [
+      "Anolis",
+      4,
+      [
+       "Anole"
+      ]
+     ],
+     [
+      "Alk",
+      4,
+      [
+       "Auk",
+       "Tordalk"
+      ]
+     ],
+     [
+      "Säbelschnäbler",
+      4,
+      [
+       "Avocet"
+      ]
+     ],
+     [
+      "Eiderente",
+      4,
+      [
+       "Eider"
+      ]
+     ],
+     [
+      "Grottenolm",
+      4,
+      [
+       "Olm"
+      ]
+     ],
+     [
+      "Pirol",
+      4,
+      [
+       "Oriole"
+      ]
+     ],
+     [
+      "Madenhacker",
+      4,
+      [
+       "Oxpecker"
+      ]
+     ],
+     [
+      "Ameisenlöwe",
+      4,
+      [
+       "Antlion"
+      ]
+     ],
+     [
+      "Argali",
+      4,
+      [
+       "Riesenwildschaf"
+      ]
+     ],
+     [
+      "Mähnenspringer",
+      4,
+      [
+       "Aoudad",
+       "Barbary sheep"
+      ]
+     ],
+     [
+      "Skalar",
+      4,
+      [
+       "Angelfish",
+       "Segelflosser"
+      ]
+     ],
+     [
+      "Assel",
+      4,
+      [
+       "Isopod"
+      ]
+     ],
+     [
+      "Spannerraupe",
+      4,
+      [
+       "Inchworm"
+      ]
+     ],
+     [
+      "Seeigel",
+      4,
+      [
+       "Urchin"
+      ]
+     ],
+     [
+      "Uakari",
+      5,
+      [
+       "Kahlkopfaffe"
+      ]
+     ],
+     [
+      "Schirmvogel",
+      5,
+      [
+       "Umbrellabird"
+      ]
+     ],
+     [
+      "Urial",
+      5,
+      [
+       "Steppenschaf"
+      ]
+     ],
+     [
+      "Fettschwalm",
+      5,
+      [
+       "Oilbird"
+      ]
+     ],
+     [
+      "Riemenfisch",
+      5,
+      [
+       "Oarfish"
+      ]
+     ],
+     [
+      "Angwantibo",
+      5,
+      [
+       "Bärenmaki"
+      ]
+     ],
+     [
+      "Ayu",
+      5,
+      [
+       "Sweetfish"
+      ]
+     ],
+     [
+      "Onager",
+      4,
+      [
+       "Persischer Halbesel"
+      ]
+     ],
+     [
+      "Anhinga",
+      5,
+      [
+       "Schlangenhalsvogel"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a TV show that’s still running (including shows between seasons, 1,000+ IMDb votes)",
+    "de": "Nenne eine Serie, die noch läuft (auch wenn gerade Staffelpause ist; mindestens 1.000 Bewertungen bei IMDb)",
+    "answers": [
+     [
+      "Die Simpsons",
+      0,
+      [
+       "The Simpsons",
+       "Simpsons"
+      ]
+     ],
+     [
+      "Family Guy",
+      0
+     ],
+     [
+      "South Park",
+      0
+     ],
+     [
+      "Grey's Anatomy",
+      0,
+      [
+       "Greys Anatomy",
+       "Grey’s Anatomy"
+      ]
+     ],
+     [
+      "SpongeBob Schwammkopf",
+      0,
+      [
+       "SpongeBob",
+       "SpongeBob SquarePants",
+       "Spongebob Squarepants"
+      ]
+     ],
+     [
+      "Saturday Night Live",
+      2,
+      [
+       "SNL"
+      ]
+     ],
+     [
+      "Tatort",
+      2
+     ],
+     [
+      "One Piece",
+      2
+     ],
+     [
+      "Bob's Burgers",
+      2,
+      [
+       "Bobs Burgers"
+      ]
+     ],
+     [
+      "American Dad",
+      2,
+      [
+       "American Dad!"
+      ]
+     ],
+     [
+      "Rick and Morty",
+      2,
+      [
+       "Rick & Morty"
+      ]
+     ],
+     [
+      "Futurama",
+      2
+     ],
+     [
+      "King of the Hill",
+      3
+     ],
+     [
+      "It's Always Sunny in Philadelphia",
+      2,
+      [
+       "Always Sunny",
+       "It’s Always Sunny"
+      ]
+     ],
+     [
+      "Law & Order: Special Victims Unit",
+      2,
+      [
+       "Law & Order: SVU",
+       "SVU",
+       "Law and Order SVU"
+      ]
+     ],
+     [
+      "Law & Order",
+      3,
+      [
+       "Law and Order"
+      ]
+     ],
+     [
+      "Navy CIS",
+      2,
+      [
+       "NCIS"
+      ]
+     ],
+     [
+      "Chicago Fire",
+      2
+     ],
+     [
+      "Chicago P.D.",
+      2,
+      [
+       "Chicago PD"
+      ]
+     ],
+     [
+      "Chicago Med",
+      3
+     ],
+     [
+      "9-1-1",
+      3,
+      [
+       "911"
+      ]
+     ],
+     [
+      "The Rookie",
+      2
+     ],
+     [
+      "Abbott Elementary",
+      2
+     ],
+     [
+      "The Bear",
+      2
+     ],
+     [
+      "Severance",
+      2
+     ],
+     [
+      "The White Lotus",
+      2,
+      [
+       "White Lotus"
+      ]
+     ],
+     [
+      "The Last of Us",
+      2
+     ],
+     [
+      "House of the Dragon",
+      2
+     ],
+     [
+      "Fallout",
+      2
+     ],
+     [
+      "Wednesday",
+      2
+     ],
+     [
+      "Bridgerton",
+      2
+     ],
+     [
+      "Emily in Paris",
+      3
+     ],
+     [
+      "Reacher",
+      2
+     ],
+     [
+      "Slow Horses",
+      2
+     ],
+     [
+      "Ted Lasso",
+      2
+     ],
+     [
+      "Only Murders in the Building",
+      2
+     ],
+     [
+      "Hacks",
+      3
+     ],
+     [
+      "Shrinking",
+      3
+     ],
+     [
+      "Bluey",
+      2
+     ],
+     [
+      "Peppa Wutz",
+      3,
+      [
+       "Peppa Pig"
+      ]
+     ],
+     [
+      "Sesamstraße",
+      3,
+      [
+       "Sesame Street"
+      ]
+     ],
+     [
+      "Doctor Who",
+      2,
+      [
+       "Dr. Who"
+      ]
+     ],
+     [
+      "Black Mirror",
+      2
+     ],
+     [
+      "The Rings of Power",
+      3,
+      [
+       "Die Ringe der Macht",
+       "Rings of Power"
+      ]
+     ],
+     [
+      "Star Trek: Strange New Worlds",
+      3,
+      [
+       "Strange New Worlds"
+      ]
+     ],
+     [
+      "Invincible",
+      3
+     ],
+     [
+      "The Chosen",
+      3
+     ],
+     [
+      "Silo",
+      3
+     ],
+     [
+      "Foundation",
+      3
+     ],
+     [
+      "For All Mankind",
+      4
+     ],
+     [
+      "The Gilded Age",
+      4
+     ],
+     [
+      "Industry",
+      4
+     ],
+     [
+      "Landman",
+      3
+     ],
+     [
+      "Tulsa King",
+      3
+     ],
+     [
+      "The Studio",
+      3
+     ],
+     [
+      "Pluribus",
+      3
+     ],
+     [
+      "Shōgun",
+      3,
+      [
+       "Shogun"
+      ]
+     ],
+     [
+      "Ghosts",
+      3
+     ],
+     [
+      "Tracker",
+      3
+     ],
+     [
+      "Fire Country",
+      4
+     ],
+     [
+      "Georgie & Mandy's First Marriage",
+      4,
+      [
+       "Georgie and Mandy"
+      ]
+     ],
+     [
+      "St. Denis Medical",
+      4
+     ],
+     [
+      "Jujutsu Kaisen",
+      3
+     ],
+     [
+      "Spy x Family",
+      3,
+      [
+       "Spy Family"
+      ]
+     ],
+     [
+      "Frieren",
+      4,
+      [
+       "Frieren: Beyond Journey's End",
+       "Sousou no Frieren"
+      ]
+     ],
+     [
+      "Detektiv Conan",
+      3,
+      [
+       "Detective Conan",
+       "Case Closed"
+      ]
+     ],
+     [
+      "Pokémon",
+      3,
+      [
+       "Pokemon",
+       "Pokémon Horizons"
+      ]
+     ],
+     [
+      "Jeopardy!",
+      2,
+      [
+       "Jeopardy"
+      ]
+     ],
+     [
+      "Wheel of Fortune",
+      3,
+      [
+       "Glücksrad (US)"
+      ]
+     ],
+     [
+      "The Voice",
+      2,
+      [
+       "The Voice of Germany"
+      ]
+     ],
+     [
+      "Survivor",
+      2
+     ],
+     [
+      "The Amazing Race",
+      3,
+      [
+       "Amazing Race"
+      ]
+     ],
+     [
+      "Big Brother",
+      3
+     ],
+     [
+      "The Bachelor",
+      3,
+      [
+       "Der Bachelor"
+      ]
+     ],
+     [
+      "RuPaul's Drag Race",
+      2,
+      [
+       "Drag Race"
+      ]
+     ],
+     [
+      "Hell's Kitchen",
+      3,
+      [
+       "Hells Kitchen"
+      ]
+     ],
+     [
+      "MasterChef",
+      3,
+      [
+       "Masterchef"
+      ]
+     ],
+     [
+      "Shark Tank",
+      3,
+      [
+       "Die Höhle der Löwen"
+      ]
+     ],
+     [
+      "Top Chef",
+      4
+     ],
+     [
+      "The Great British Bake Off",
+      3,
+      [
+       "Bake Off",
+       "Great British Bake Off"
+      ]
+     ],
+     [
+      "Love Island",
+      3
+     ],
+     [
+      "Taskmaster",
+      3
+     ],
+     [
+      "Gogglebox",
+      4
+     ],
+     [
+      "QI",
+      4
+     ],
+     [
+      "Have I Got News for You",
+      4
+     ],
+     [
+      "Would I Lie to You?",
+      4,
+      [
+       "Would I Lie to You"
+      ]
+     ],
+     [
+      "Last Week Tonight with John Oliver",
+      2,
+      [
+       "Last Week Tonight"
+      ]
+     ],
+     [
+      "The Daily Show",
+      3,
+      [
+       "Daily Show"
+      ]
+     ],
+     [
+      "Jimmy Kimmel Live!",
+      3,
+      [
+       "Jimmy Kimmel Live"
+      ]
+     ],
+     [
+      "The Tonight Show Starring Jimmy Fallon",
+      3,
+      [
+       "Tonight Show",
+       "The Tonight Show"
+      ]
+     ],
+     [
+      "Late Night with Seth Meyers",
+      4,
+      [
+       "Late Night"
+      ]
+     ],
+     [
+      "Gute Zeiten, schlechte Zeiten",
+      3,
+      [
+       "GZSZ"
+      ]
+     ],
+     [
+      "Polizeiruf 110",
+      4
+     ],
+     [
+      "Babylon Berlin",
+      3
+     ],
+     [
+      "Germany's Next Topmodel",
+      4,
+      [
+       "GNTM"
+      ]
+     ],
+     [
+      "Die Sendung mit der Maus",
+      4,
+      [
+       "Sendung mit der Maus"
+      ]
+     ],
+     [
+      "Blue Lights",
+      5
+     ],
+     [
+      "Mayor of Kingstown",
+      4
+     ],
+     [
+      "Monarch: Legacy of Monsters",
+      5,
+      [
+       "Monarch"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a piece of sports equipment that isn’t a ball (no esports or board games)",
+    "de": "Nenne ein Sportgerät, das kein Ball ist (kein E-Sport, keine Brettspiele)",
+    "answers": [
+     [
+      "Tennisschläger",
+      0,
+      [
+       "Schläger",
+       "Racket",
+       "Tennis racket",
+       "Racquet"
+      ]
+     ],
+     [
+      "Hockeyschläger",
+      0,
+      [
+       "Hockey stick",
+       "Eishockeyschläger"
+      ]
+     ],
+     [
+      "Puck",
+      0,
+      [
+       "Hockey puck",
+       "Eishockeypuck"
+      ]
+     ],
+     [
+      "Golfschläger",
+      0,
+      [
+       "Golf club",
+       "Driver",
+       "Putter",
+       "Eisen"
+      ]
+     ],
+     [
+      "Helm",
+      0,
+      [
+       "Helmet",
+       "Fahrradhelm",
+       "Skihelm",
+       "Football helmet"
+      ]
+     ],
+     [
+      "Baseballschläger",
+      0,
+      [
+       "Baseball bat",
+       "Schläger (Baseball)"
+      ]
+     ],
+     [
+      "Boxhandschuhe",
+      0,
+      [
+       "Boxing gloves"
+      ]
+     ],
+     [
+      "Hantel",
+      0,
+      [
+       "Kurzhantel",
+       "Langhantel",
+       "Dumbbell",
+       "Barbell",
+       "Gewichte",
+       "Weights"
+      ]
+     ],
+     [
+      "Schlittschuhe",
+      2,
+      [
+       "Ice skates",
+       "Skates",
+       "Schlittschuh"
+      ]
+     ],
+     [
+      "Tischtennisschläger",
+      2,
+      [
+       "Ping-Pong paddle",
+       "Tischtennis-Schläger",
+       "Table tennis bat"
+      ]
+     ],
+     [
+      "Badmintonschläger",
+      2,
+      [
+       "Badminton racket",
+       "Federballschläger"
+      ]
+     ],
+     [
+      "Federball",
+      2,
+      [
+       "Shuttlecock",
+       "Birdie",
+       "Shuttle"
+      ]
+     ],
+     [
+      "Netz",
+      2,
+      [
+       "Net",
+       "Tennisnetz",
+       "Volleyballnetz"
+      ]
+     ],
+     [
+      "Tor",
+      2,
+      [
+       "Goal",
+       "Fußballtor",
+       "Hockeytor"
+      ]
+     ],
+     [
+      "Basketballkorb",
+      2,
+      [
+       "Korb",
+       "Hoop",
+       "Basketball hoop"
+      ]
+     ],
+     [
+      "Ski",
+      2,
+      [
+       "Skis",
+       "Skier"
+      ]
+     ],
+     [
+      "Skistöcke",
+      2,
+      [
+       "Ski poles",
+       "Stöcke"
+      ]
+     ],
+     [
+      "Snowboard",
+      2
+     ],
+     [
+      "Kettlebell",
+      2,
+      [
+       "Kugelhantel"
+      ]
+     ],
+     [
+      "Springseil",
+      2,
+      [
+       "Jump rope",
+       "Skipping rope",
+       "Seilspringen"
+      ]
+     ],
+     [
+      "Yogamatte",
+      2,
+      [
+       "Yoga mat",
+       "Matte"
+      ]
+     ],
+     [
+      "Boxsack",
+      2,
+      [
+       "Punching bag",
+       "Sandsack"
+      ]
+     ],
+     [
+      "Torwarthandschuhe",
+      2,
+      [
+       "Goalkeeper gloves",
+       "Torwart-Handschuhe"
+      ]
+     ],
+     [
+      "Schienbeinschoner",
+      2,
+      [
+       "Shin guards",
+       "Shin pads"
+      ]
+     ],
+     [
+      "Fußballschuhe",
+      2,
+      [
+       "Stollenschuhe",
+       "Cleats",
+       "Football boots",
+       "Kickschuhe"
+      ]
+     ],
+     [
+      "Laufschuhe",
+      2,
+      [
+       "Running shoes",
+       "Turnschuhe",
+       "Sneakers"
+      ]
+     ],
+     [
+      "Schwimmbrille",
+      2,
+      [
+       "Goggles",
+       "Swim goggles"
+      ]
+     ],
+     [
+      "Taucherflossen",
+      2,
+      [
+       "Flossen",
+       "Fins",
+       "Flippers"
+      ]
+     ],
+     [
+      "Surfbrett",
+      2,
+      [
+       "Surfboard"
+      ]
+     ],
+     [
+      "Paddel",
+      2,
+      [
+       "Paddle"
+      ]
+     ],
+     [
+      "Bogen",
+      2,
+      [
+       "Pfeil und Bogen",
+       "Bow",
+       "Bow and arrow"
+      ]
+     ],
+     [
+      "Speer",
+      2,
+      [
+       "Javelin"
+      ]
+     ],
+     [
+      "Diskus",
+      2,
+      [
+       "Discus"
+      ]
+     ],
+     [
+      "Hürde",
+      2,
+      [
+       "Hürden",
+       "Hurdle",
+       "Hurdles"
+      ]
+     ],
+     [
+      "Trampolin",
+      2,
+      [
+       "Trampoline"
+      ]
+     ],
+     [
+      "Skateboard",
+      2
+     ],
+     [
+      "Frisbee",
+      2,
+      [
+       "Frisbeescheibe",
+       "Flying disc",
+       "Ultimate-Scheibe"
+      ]
+     ],
+     [
+      "Billardqueue",
+      2,
+      [
+       "Queue",
+       "Cue",
+       "Pool cue",
+       "Billardstock"
+      ]
+     ],
+     [
+      "Rollschuhe",
+      3,
+      [
+       "Roller skates",
+       "Inlineskates",
+       "Inliner"
+      ]
+     ],
+     [
+      "Trikot",
+      3,
+      [
+       "Jersey",
+       "Shirt"
+      ]
+     ],
+     [
+      "Badekappe",
+      3,
+      [
+       "Swim cap",
+       "Bademütze"
+      ]
+     ],
+     [
+      "Schnorchel",
+      3,
+      [
+       "Snorkel"
+      ]
+     ],
+     [
+      "Ruder",
+      3,
+      [
+       "Oar",
+       "Riemen"
+      ]
+     ],
+     [
+      "Pfeil",
+      3,
+      [
+       "Arrow",
+       "Pfeile"
+      ]
+     ],
+     [
+      "Dartpfeil",
+      3,
+      [
+       "Dart",
+       "Darts"
+      ]
+     ],
+     [
+      "Florett",
+      3,
+      [
+       "Degen",
+       "Säbel",
+       "Foil",
+       "Épée",
+       "Sabre",
+       "Fechtwaffe"
+      ]
+     ],
+     [
+      "Stabhochsprungstab",
+      3,
+      [
+       "Stab",
+       "Pole vault pole",
+       "Stabhochsprung"
+      ]
+     ],
+     [
+      "Startblock",
+      3,
+      [
+       "Starting block",
+       "Startblöcke"
+      ]
+     ],
+     [
+      "Staffelstab",
+      3,
+      [
+       "Relay baton",
+       "Baton"
+      ]
+     ],
+     [
+      "Barren",
+      3,
+      [
+       "Parallel bars",
+       "Stufenbarren",
+       "Uneven bars"
+      ]
+     ],
+     [
+      "Reck",
+      3,
+      [
+       "Horizontal bar",
+       "High bar"
+      ]
+     ],
+     [
+      "Schwebebalken",
+      3,
+      [
+       "Balance beam",
+       "Balken"
+      ]
+     ],
+     [
+      "Pauschenpferd",
+      3,
+      [
+       "Pommel horse",
+       "Sprungpferd",
+       "Sprungtisch",
+       "Vault"
+      ]
+     ],
+     [
+      "Turnringe",
+      3,
+      [
+       "Ringe",
+       "Rings",
+       "Still rings"
+      ]
+     ],
+     [
+      "Sprungbrett",
+      3,
+      [
+       "Springboard",
+       "Diving board",
+       "Sprungturm"
+      ]
+     ],
+     [
+      "Turnmatte",
+      3,
+      [
+       "Weichbodenmatte",
+       "Gym mat"
+      ]
+     ],
+     [
+      "Klettergurt",
+      3,
+      [
+       "Climbing harness",
+       "Gurt"
+      ]
+     ],
+     [
+      "Karabiner",
+      3,
+      [
+       "Carabiner",
+       "Karabinerhaken"
+      ]
+     ],
+     [
+      "Kletterschuhe",
+      3,
+      [
+       "Climbing shoes"
+      ]
+     ],
+     [
+      "Sattel",
+      3,
+      [
+       "Saddle",
+       "Reitsattel"
+      ]
+     ],
+     [
+      "Kanu",
+      3,
+      [
+       "Canoe",
+       "Kajak",
+       "Kayak"
+      ]
+     ],
+     [
+      "Curlingstein",
+      3,
+      [
+       "Curling stone",
+       "Curling rock"
+      ]
+     ],
+     [
+      "Kegel",
+      3,
+      [
+       "Bowlingpin",
+       "Bowling pin",
+       "Pin",
+       "Kegel (Bowling)"
+      ]
+     ],
+     [
+      "Cricketschläger",
+      3,
+      [
+       "Cricket bat"
+      ]
+     ],
+     [
+      "Mundschutz",
+      3,
+      [
+       "Mouthguard",
+       "Zahnschutz"
+      ]
+     ],
+     [
+      "Schulterpolster",
+      3,
+      [
+       "Shoulder pads"
+      ]
+     ],
+     [
+      "Knieschoner",
+      3,
+      [
+       "Knee pads",
+       "Knieschützer"
+      ]
+     ],
+     [
+      "Ellbogenschützer",
+      3,
+      [
+       "Elbow pads",
+       "Ellenbogenschoner"
+      ]
+     ],
+     [
+      "Stoppuhr",
+      3,
+      [
+       "Stopwatch"
+      ]
+     ],
+     [
+      "Pfeife",
+      3,
+      [
+       "Trillerpfeife",
+       "Whistle",
+       "Schiedsrichterpfeife"
+      ]
+     ],
+     [
+      "Tischtennisplatte",
+      3,
+      [
+       "Ping-pong table",
+       "Tischtennistisch"
+      ]
+     ],
+     [
+      "Widerstandsband",
+      3,
+      [
+       "Theraband",
+       "Resistance band",
+       "Fitnessband"
+      ]
+     ],
+     [
+      "Faszienrolle",
+      3,
+      [
+       "Foam roller",
+       "Blackroll"
+      ]
+     ],
+     [
+      "Rudergerät",
+      3,
+      [
+       "Rowing machine",
+       "Ergometer",
+       "Indoor rower"
+      ]
+     ],
+     [
+      "Laufband",
+      3,
+      [
+       "Treadmill"
+      ]
+     ],
+     [
+      "Klimmzugstange",
+      3,
+      [
+       "Pull-up bar",
+       "Reckstange"
+      ]
+     ],
+     [
+      "Hula-Hoop-Reifen",
+      3,
+      [
+       "Hula Hoop",
+       "Hula-Hoop",
+       "Reifen"
+      ]
+     ],
+     [
+      "Angelrute",
+      3,
+      [
+       "Fishing rod",
+       "Angel"
+      ]
+     ],
+     [
+      "Neoprenanzug",
+      3,
+      [
+       "Wetsuit",
+       "Neopren"
+      ]
+     ],
+     [
+      "Schwimmbrett",
+      3,
+      [
+       "Kickboard",
+       "Schwimmbrettchen"
+      ]
+     ],
+     [
+      "Hammer",
+      4,
+      [
+       "Wurfhammer",
+       "Hammer throw"
+      ]
+     ],
+     [
+      "Fechtmaske",
+      4,
+      [
+       "Fencing mask"
+      ]
+     ],
+     [
+      "Magnesia",
+      4,
+      [
+       "Chalk",
+       "Kletterkreide"
+      ]
+     ],
+     [
+      "Reitgerte",
+      4,
+      [
+       "Riding crop",
+       "Gerte"
+      ]
+     ],
+     [
+      "Steigbügel",
+      4,
+      [
+       "Stirrups"
+      ]
+     ],
+     [
+      "Curlingbesen",
+      4,
+      [
+       "Curling broom",
+       "Besen"
+      ]
+     ],
+     [
+      "Bobschlitten",
+      4,
+      [
+       "Bob",
+       "Bobsled",
+       "Bobsleigh"
+      ]
+     ],
+     [
+      "Skeleton",
+      4,
+      [
+       "Skeleton sled"
+      ]
+     ],
+     [
+      "Biathlongewehr",
+      4,
+      [
+       "Biathlon rifle",
+       "Gewehr"
+      ]
+     ],
+     [
+      "Wicket",
+      4,
+      [
+       "Stumps",
+       "Bails"
+      ]
+     ],
+     [
+      "Lacrosse-Schläger",
+      4,
+      [
+       "Lacrosse stick"
+      ]
+     ],
+     [
+      "Bumerang",
+      4,
+      [
+       "Boomerang"
+      ]
+     ],
+     [
+      "Suspensorium",
+      4,
+      [
+       "Tiefschutz",
+       "Cup",
+       "Jockstrap"
+      ]
+     ],
+     [
+      "Tape",
+      4,
+      [
+       "Tapeverband",
+       "Kinesio-Tape",
+       "Athletic tape"
+      ]
+     ],
+     [
+      "Gewichtsweste",
+      4,
+      [
+       "Weighted vest"
+      ]
+     ],
+     [
+      "Crosstrainer",
+      4,
+      [
+       "Elliptical",
+       "Ellipsentrainer"
+      ]
+     ],
+     [
+      "Sprossenwand",
+      4,
+      [
+       "Stall bars",
+       "Wall bars"
+      ]
+     ],
+     [
+      "Balance Board",
+      4,
+      [
+       "Balanceboard",
+       "Wackelbrett"
+      ]
+     ],
+     [
+      "Slackline",
+      4
+     ],
+     [
+      "Keulen",
+      4,
+      [
+       "Gymnastikkeulen",
+       "Clubs",
+       "Indian clubs"
+      ]
+     ],
+     [
+      "Judogi",
+      4,
+      [
+       "Judoanzug",
+       "Kimono",
+       "Gi",
+       "Karateanzug"
+      ]
+     ],
+     [
+      "Wasserski",
+      4,
+      [
+       "Water skis",
+       "Waterski"
+      ]
+     ],
+     [
+      "Wakeboard",
+      4
+     ],
+     [
+      "Kite",
+      4,
+      [
+       "Lenkdrachen",
+       "Kitesurf-Schirm",
+       "Kite (Kitesurfen)"
+      ]
+     ],
+     [
+      "Billardkreide",
+      4,
+      [
+       "Cue chalk",
+       "Kreide (Billard)"
+      ]
+     ],
+     [
+      "Hurley",
+      5,
+      [
+       "Hurling-Schläger",
+       "Hurley stick"
+      ]
+     ],
+     [
+      "Cesta",
+      5,
+      [
+       "Jai-Alai-Korb",
+       "Cesta punta"
+      ]
+     ],
+     [
+      "Shinai",
+      5,
+      [
+       "Kendo-Schwert",
+       "Bambusschwert"
+      ]
+     ],
+     [
+      "Pratze",
+      5,
+      [
+       "Pratzen",
+       "Focus mitts",
+       "Pads"
+      ]
+     ],
+     [
+      "Pull Buoy",
+      5,
+      [
+       "Pullbuoy",
+       "Schwimmbeinschwimmer"
+      ]
+     ],
+     [
+      "Gymnastikband",
+      5,
+      [
+       "RSG-Band",
+       "Ribbon"
+      ]
+     ],
+     [
+      "Stirnband",
+      4,
+      [
+       "Headband",
+       "Schweißband",
+       "Sweatband"
+      ]
+     ],
+     [
+      "Rennrad",
+      3,
+      [
+       "Road bike",
+       "Fahrrad",
+       "Bike"
+      ]
+     ]
+    ]
+   },
+   {
+    "en": "Name a city or town with a three-syllable name (10,000+ residents)",
+    "de": "Nenne eine Stadt mit dreisilbigem Namen (mindestens 10.000 Einwohner)",
+    "answers": [
+     [
+      "Amsterdam",
+      0
+     ],
+     [
+      "Düsseldorf",
+      0,
+      [
+       "Dusseldorf",
+       "Duesseldorf"
+      ]
+     ],
+     [
+      "Hannover",
+      0,
+      [
+       "Hanover"
+      ]
+     ],
+     [
+      "Toronto",
+      0
+     ],
+     [
+      "Chicago",
+      0
+     ],
+     [
+      "Tokio",
+      0,
+      [
+       "Tokyo"
+      ]
+     ],
+     [
+      "Istanbul",
+      0
+     ],
+     [
+      "Manchester",
+      0
+     ],
+     [
+      "Liverpool",
+      2
+     ],
+     [
+      "Birmingham",
+      2
+     ],
+     [
+      "Rotterdam",
+      2
+     ],
+     [
+      "Budapest",
+      2
+     ],
+     [
+      "Helsinki",
+      2
+     ],
+     [
+      "Bukarest",
+      2,
+      [
+       "Bucharest"
+      ]
+     ],
+     [
+      "Wiesbaden",
+      2
+     ],
+     [
+      "Heidelberg",
+      2
+     ],
+     [
+      "Magdeburg",
+      2
+     ],
+     [
+      "Karlsruhe",
+      2
+     ],
+     [
+      "Wuppertal",
+      2
+     ],
+     [
+      "Bielefeld",
+      2
+     ],
+     [
+      "Göttingen",
+      2,
+      [
+       "Goettingen",
+       "Gottingen"
+      ]
+     ],
+     [
+      "Osnabrück",
+      2,
+      [
+       "Osnabrueck",
+       "Osnabruck"
+      ]
+     ],
+     [
+      "Oldenburg",
+      2
+     ],
+     [
+      "Regensburg",
+      2
+     ],
+     [
+      "Ingolstadt",
+      2
+     ],
+     [
+      "Saarbrücken",
+      2,
+      [
+       "Saarbruecken",
+       "Saarbrucken"
+      ]
+     ],
+     [
+      "Erlangen",
+      2
+     ],
+     [
+      "Tübingen",
+      2,
+      [
+       "Tuebingen",
+       "Tubingen"
+      ]
+     ],
+     [
+      "Paderborn",
+      2
+     ],
+     [
+      "Offenbach",
+      3,
+      [
+       "Offenbach am Main"
+      ]
+     ],
+     [
+      "Lüneburg",
+      3,
+      [
+       "Lueneburg",
+       "Luneburg"
+      ]
+     ],
+     [
+      "Rosenheim",
+      3
+     ],
+     [
+      "Solingen",
+      3
+     ],
+     [
+      "Hildesheim",
+      3
+     ],
+     [
+      "Salzgitter",
+      3
+     ],
+     [
+      "Reutlingen",
+      3
+     ],
+     [
+      "Esslingen",
+      3,
+      [
+       "Esslingen am Neckar",
+       "Eßlingen"
+      ]
+     ],
+     [
+      "Ravensburg",
+      3
+     ],
+     [
+      "Memmingen",
+      3
+     ],
+     [
+      "Offenburg",
+      3
+     ],
+     [
+      "Heidenheim",
+      3,
+      [
+       "Heidenheim an der Brenz"
+      ]
+     ],
+     [
+      "Rüsselsheim",
+      3,
+      [
+       "Ruesselsheim",
+       "Rüsselsheim am Main"
+      ]
+     ],
+     [
+      "Neumünster",
+      3,
+      [
+       "Neumuenster"
+      ]
+     ],
+     [
+      "Klagenfurt",
+      3,
+      [
+       "Klagenfurt am Wörthersee"
+      ]
+     ],
+     [
+      "Winterthur",
+      3
+     ],
+     [
+      "Lugano",
+      3
+     ],
+     [
+      "Atlanta",
+      2
+     ],
+     [
+      "Orlando",
+      2
+     ],
+     [
+      "Miami",
+      2
+     ],
+     [
+      "Ottawa",
+      2
+     ],
+     [
+      "Vancouver",
+      2
+     ],
+     [
+      "Calgary",
+      3
+     ],
+     [
+      "Winnipeg",
+      3
+     ],
+     [
+      "Edmonton",
+      3
+     ],
+     [
+      "Montreal",
+      3,
+      [
+       "Montréal"
+      ]
+     ],
+     [
+      "Baltimore",
+      3
+     ],
+     [
+      "Buffalo",
+      3
+     ],
+     [
+      "Omaha",
+      3
+     ],
+     [
+      "Albany",
+      4
+     ],
+     [
+      "Tacoma",
+      4
+     ],
+     [
+      "Anaheim",
+      4
+     ],
+     [
+      "Adelaide",
+      3
+     ],
+     [
+      "Canberra",
+      3
+     ],
+     [
+      "Wellington",
+      3
+     ],
+     [
+      "Edinburgh",
+      3,
+      [
+       "Edinburg"
+      ]
+     ],
+     [
+      "Nottingham",
+      3
+     ],
+     [
+      "Southampton",
+      3
+     ],
+     [
+      "Osaka",
+      3
+     ],
+     [
+      "Nagoya",
+      4
+     ],
+     [
+      "Manila",
+      3
+     ],
+     [
+      "Jakarta",
+      3
+     ],
+     [
+      "Bangalore",
+      3,
+      [
+       "Bengaluru"
+      ]
+     ],
+     [
+      "Kolkata",
+      3,
+      [
+       "Kalkutta",
+       "Calcutta"
+      ]
+     ],
+     [
+      "Karatschi",
+      3,
+      [
+       "Karachi"
+      ]
+     ],
+     [
+      "Kathmandu",
+      3,
+      [
+       "Katmandu"
+      ]
+     ],
+     [
+      "Colombo",
+      3
+     ],
+     [
+      "Singapur",
+      3,
+      [
+       "Singapore"
+      ]
+     ],
+     [
+      "Nairobi",
+      3
+     ],
+     [
+      "Kampala",
+      4
+     ],
+     [
+      "Kinshasa",
+      3
+     ],
+     [
+      "Mombasa",
+      4
+     ],
+     [
+      "Kigali",
+      4
+     ],
+     [
+      "Lusaka",
+      4
+     ],
+     [
+      "Harare",
+      4
+     ],
+     [
+      "Maputo",
+      4
+     ],
+     [
+      "Luanda",
+      4
+     ],
+     [
+      "Ankara",
+      3
+     ],
+     [
+      "Antalya",
+      3
+     ],
+     [
+      "Damaskus",
+      3,
+      [
+       "Damascus"
+      ]
+     ],
+     [
+      "Palermo",
+      3
+     ],
+     [
+      "Bologna",
+      3
+     ],
+     [
+      "Verona",
+      3
+     ],
+     [
+      "Genua",
+      3,
+      [
+       "Genoa",
+       "Genova"
+      ]
+     ],
+     [
+      "Ljubljana",
+      4,
+      [
+       "Laibach"
+      ]
+     ],
+     [
+      "Havanna",
+      3,
+      [
+       "Havana",
+       "La Habana"
+      ]
+     ],
+     [
+      "Bogotá",
+      3,
+      [
+       "Bogota"
+      ]
+     ],
+     [
+      "Caracas",
+      3
+     ],
+     [
+      "Managua",
+      4
+     ],
+     [
+      "Acapulco",
+      3
+     ],
+     [
+      "Monterrey",
+      4
+     ],
+     [
+      "Tijuana",
+      3
+     ],
+     [
+      "Recife",
+      4
+     ]
+    ]
+   },
+   {
+    "en": "Name a musical instrument you don’t blow into to play",
+    "de": "Nenne ein Musikinstrument, in das man nicht hineinbläst",
+    "answers": [
+     [
+      "Klavier",
+      0,
+      [
+       "Piano",
+       "Flügel"
+      ]
+     ],
+     [
+      "Gitarre",
+      0,
+      [
+       "Guitar",
+       "Akustikgitarre"
+      ]
+     ],
+     [
+      "Schlagzeug",
+      0,
+      [
+       "Drums",
+       "Drum kit",
+       "Drumset"
+      ]
+     ],
+     [
+      "Geige",
+      0,
+      [
+       "Violine",
+       "Violin",
+       "Fiddle"
+      ]
+     ],
+     [
+      "Cello",
+      0,
+      [
+       "Violoncello"
+      ]
+     ],
+     [
+      "E-Gitarre",
+      2,
+      [
+       "Electric guitar"
+      ]
+     ],
+     [
+      "Bass",
+      2,
+      [
+       "E-Bass",
+       "Bassgitarre",
+       "Bass guitar"
+      ]
+     ],
+     [
+      "Harfe",
+      2,
+      [
+       "Harp"
+      ]
+     ],
+     [
+      "Xylophon",
+      2,
+      [
+       "Xylofon",
+       "Xylophone"
+      ]
+     ],
+     [
+      "Trommel",
+      2,
+      [
+       "Drum",
+       "Trommeln"
+      ]
+     ],
+     [
+      "Keyboard",
+      2,
+      [
+       "Keyboards"
+      ]
+     ],
+     [
+      "Orgel",
+      2,
+      [
+       "Organ",
+       "Kirchenorgel",
+       "Hammond-Orgel",
+       "Hammond organ"
+      ]
+     ],
+     [
+      "Akkordeon",
+      2,
+      [
+       "Accordion",
+       "Ziehharmonika",
+       "Schifferklavier"
+      ]
+     ],
+     [
+      "Bratsche",
+      2,
+      [
+       "Viola"
+      ]
+     ],
+     [
+      "Kontrabass",
+      2,
+      [
+       "Double bass",
+       "Upright bass",
+       "Standbass"
+      ]
+     ],
+     [
+      "Ukulele",
+      2,
+      [
+       "Uke"
+      ]
+     ],
+     [
+      "Banjo",
+      2
+     ],
+     [
+      "Mandoline",
+      2,
+      [
+       "Mandolin"
+      ]
+     ],
+     [
+      "Triangel",
+      2,
+      [
+       "Triangle"
+      ]
+     ],
+     [
+      "Tamburin",
+      2,
+      [
+       "Tambourine"
+      ]
+     ],
+     [
+      "Becken",
+      2,
+      [
+       "Cymbals",
+       "Cymbal",
+       "Hi-Hat"
+      ]
+     ],
+     [
+      "Pauke",
+      2,
+      [
+       "Timpani",
+       "Kesselpauke"
+      ]
+     ],
+     [
+      "Maracas",
+      2,
+      [
+       "Rassel",
+       "Rumbakugeln",
+       "Shaker"
+      ]
+     ],
+     [
+      "Glockenspiel",
+      2,
+      [
+       "Metallophon"
+      ]
+     ],
+     [
+      "Bongos",
+      2,
+      [
+       "Bongo"
+      ]
+     ],
+     [
+      "Synthesizer",
+      2,
+      [
+       "Synth"
+      ]
+     ],
+     [
+      "Marimba",
+      3,
+      [
+       "Marimbaphon"
+      ]
+     ],
+     [
+      "Vibraphon",
+      3,
+      [
+       "Vibraphone",
+       "Vibes"
+      ]
+     ],
+     [
+      "Kastagnetten",
+      3,
+      [
+       "Castanets"
+      ]
+     ],
+     [
+      "Cajón",
+      3,
+      [
+       "Cajon"
+      ]
+     ],
+     [
+      "Congas",
+      3,
+      [
+       "Conga"
+      ]
+     ],
+     [
+      "Djembe",
+      3,
+      [
+       "Djembé"
+      ]
+     ],
+     [
+      "Sitar",
+      3
+     ],
+     [
+      "Zither",
+      3
+     ],
+     [
+      "Balalaika",
+      3
+     ],
+     [
+      "Laute",
+      3,
+      [
+       "Lute"
+      ]
+     ],
+     [
+      "Cembalo",
+      3,
+      [
+       "Harpsichord"
+      ]
+     ],
+     [
+      "Steel Drum",
+      3,
+      [
+       "Steelpan",
+       "Steeldrum",
+       "Steel pan"
+      ]
+     ],
+     [
+      "Gong",
+      3,
+      [
+       "Tamtam"
+      ]
+     ],
+     [
+      "Kuhglocke",
+      3,
+      [
+       "Cowbell"
+      ]
+     ],
+     [
+      "Lyra",
+      3,
+      [
+       "Leier",
+       "Lyre"
+      ]
+     ],
+     [
+      "Hackbrett",
+      4,
+      [
+       "Cimbalom",
+       "Hammered dulcimer",
+       "Santur"
+      ]
+     ],
+     [
+      "Theremin",
+      4,
+      [
+       "Thereminvox"
+      ]
+     ],
+     [
+      "Kalimba",
+      4,
+      [
+       "Mbira",
+       "Daumenklavier",
+       "Sansula",
+       "Thumb piano"
+      ]
+     ],
+     [
+      "Handpan",
+      4,
+      [
+       "Hang",
+       "Hang drum"
+      ]
+     ],
+     [
+      "Tabla",
+      4
+     ],
+     [
+      "Koto",
+      4
+     ],
+     [
+      "Shamisen",
+      4
+     ],
+     [
+      "Erhu",
+      4
+     ],
+     [
+      "Drehleier",
+      4,
+      [
+       "Hurdy-gurdy",
+       "Radleier"
+      ]
+     ],
+     [
+      "Bouzouki",
+      4,
+      [
+       "Busuki"
+      ]
+     ],
+     [
+      "Oud",
+      4,
+      [
+       "Ud"
+      ]
+     ],
+     [
+      "Gamelan",
+      4
+     ],
+     [
+      "Celesta",
+      4,
+      [
+       "Celeste"
+      ]
+     ],
+     [
+      "Röhrenglocken",
+      4,
+      [
+       "Tubular bells"
+      ]
+     ],
+     [
+      "Waschbrett",
+      4,
+      [
+       "Washboard"
+      ]
+     ],
+     [
+      "Löffel",
+      4,
+      [
+       "Spoons"
+      ]
+     ],
+     [
+      "Handglocken",
+      4,
+      [
+       "Handbells",
+       "Handglocke"
+      ]
+     ],
+     [
+      "Bandoneon",
+      4
+     ],
+     [
+      "Konzertina",
+      4,
+      [
+       "Concertina"
+      ]
+     ],
+     [
+      "Harmonium",
+      4
+     ],
+     [
+      "Drehorgel",
+      4,
+      [
+       "Leierkasten",
+       "Barrel organ"
+      ]
+     ],
+     [
+      "Viola da Gamba",
+      4,
+      [
+       "Gambe",
+       "Viol"
+      ]
+     ],
+     [
+      "Dulcimer",
+      4,
+      [
+       "Appalachian dulcimer"
+      ]
+     ],
+     [
+      "Timbales",
+      4
+     ],
+     [
+      "Güiro",
+      4,
+      [
+       "Guiro"
+      ]
+     ],
+     [
+      "Claves",
+      4,
+      [
+       "Klanghölzer"
+      ]
+     ],
+     [
+      "Regenmacher",
+      4,
+      [
+       "Rainstick",
+       "Regenstab"
+      ]
+     ],
+     [
+      "Drumcomputer",
+      4,
+      [
+       "Drum machine"
+      ]
+     ],
+     [
+      "Kora",
+      5
+     ],
+     [
+      "Nyckelharpa",
+      5,
+      [
+       "Schlüsselfidel"
+      ]
+     ],
+     [
+      "Tanpura",
+      5,
+      [
+       "Tambura"
+      ]
+     ],
+     [
+      "Santoor",
+      5,
+      [
+       "Santur (indisch)"
+      ]
+     ],
+     [
+      "Guzheng",
+      5
+     ],
+     [
+      "Pipa",
+      5
+     ],
+     [
+      "Charango",
+      5
+     ],
+     [
+      "Spinett",
+      5,
+      [
+       "Spinet"
+      ]
+     ],
+     [
+      "Clavichord",
+      5,
+      [
+       "Klavichord"
+      ]
+     ],
+     [
+      "Autoharp",
+      5,
+      [
+       "Akkordzither"
+      ]
+     ],
+     [
+      "Cabasa",
+      5
+     ],
+     [
+      "Glasharfe",
+      5,
+      [
+       "Glass harp",
+       "Glasharmonika"
+      ]
+     ],
+     [
+      "Ondes Martenot",
+      5
+     ],
+     [
+      "Mellotron",
+      5
+     ],
+     [
+      "Waschwannenbass",
+      5,
+      [
+       "Washtub bass"
+      ]
+     ],
+     [
+      "Sarangi",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ "fermi": {
+  "questions": [
+   {
+    "q": "Am 2. Januar 2020 hatte UPS den stärksten Retourentag des Jahres. Wie viele zurückgeschickte Pakete kamen an diesem Tag ins Netz des Paketdiensts?",
+    "unit": "Pakete",
+    "answer": 1900000,
+    "lead": "Fang mit einem normalen Tag an: UPS befördert in den USA rund 20 Millionen Pakete täglich. Wie viele davon sind direkt nach Weihnachten ungeliebte Geschenke auf dem Rückweg? Vielleicht jedes achte.",
+    "source": "UPS, via Retail Dive"
+   },
+   {
+    "q": "Michael Phelps hat 23 olympische Goldmedaillen gewonnen. Wie lange ist er in all diesen gewonnenen Finals zusammengerechnet geschwommen?",
+    "unit": "Minuten",
+    "answer": 37,
+    "lead": "Nimm erst ein einzelnes Rennen. Manche gingen über 100 Meter und dauerten keine Minute, das längste über 400 Meter, etwa 4 Minuten. Was ist typisch? Viele waren 200-Meter-Rennen, also rechnen wir mit 2 Minuten.",
+    "source": "World Aquatics race results"
+   },
+   {
+    "q": "Dagobert Duck badet in seinem Geld. Was würde es kosten, ein olympisches Schwimmbecken mit 1-Euro-Münzen zu füllen?",
+    "unit": "Euro",
+    "answer": 1400000000,
+    "lead": "Ein olympisches Becken fasst etwa 2,5 Millionen Liter. Wie viele Münzen passen in einen Liter? Eine Münze hat ungefähr einen Kubikzentimeter Metall, lückenlos wären es also 1.000. Lose aufgeschüttet ist vielleicht die Hälfte Luft, also rund 500.",
+    "source": "Europäische Kommission; Zou und Yu (1996)"
+   }
+  ]
+ },
+ "magnitudle": {
+  "rounds": [
+   {
+    "t": {
+     "n": "Weißes Haus (Nordfassade)",
+     "e": "🏛️",
+     "i": "iconoven:government-building",
+     "h": 1,
+     "m": 51.20640000000001,
+     "f": "Das Hauptgebäude des Weißen Hauses in Washington ist rund 51,2 m breit."
+    },
+    "r": {
+     "n": "Buckingham Palace (London)",
+     "e": "🏰",
+     "i": "mingcute:palace-fill",
+     "h": 1,
+     "m": 108
+    }
+   },
+   {
+    "t": {
+     "n": "Riesenmanta (ausgewachsen)",
+     "e": "🐟",
+     "i": "iconoven:manta-ray",
+     "h": 1,
+     "m": 4.5036794766966475,
+     "f": "Von Flossenspitze zu Flossenspitze misst ein Riesenmanta etwa 4,5 m."
+    },
+    "r": {
+     "n": "Mondfisch (ausgewachsen)",
+     "e": "🐠",
+     "i": "iconoven:fish",
+     "h": 0,
+     "m": 2.5
+    }
+   },
+   {
+    "t": {
+     "n": "NHL-Eishockeyfeld",
+     "e": "🏒",
+     "i": "uix-solid:hockey-rink",
+     "h": 1,
+     "m": 60.96,
+     "f": "Die Eisfläche in der nordamerikanischen Profiliga NHL ist 60,96 m lang, also genau 200 Fuß."
+    },
+    "r": {
+     "n": "Rugbyfeld (World Rugby, mit Malfeldern)",
+     "e": "🏉",
+     "i": "uix-solid:rugby-pitch",
+     "h": 1,
+     "m": 120
+    }
+   },
+   {
+    "t": {
+     "n": "Jenga-Stein (klassisch)",
+     "e": "🪵",
+     "i": "mdi:rectangle",
+     "h": 1,
+     "m": 0.075,
+     "f": "Jeder Holzstein ist dreimal so lang wie breit, deshalb ergeben drei nebeneinander eine quadratische Lage. Länge: 7,5 cm."
+    },
+    "r": {
+     "n": "LEGO-Stein 2×4",
+     "e": "🧱",
+     "i": "mdi:toy-brick",
+     "h": 1,
+     "m": 0.0318
+    }
+   },
+   {
+    "t": {
+     "n": "Bullseye einer Dartscheibe",
+     "e": "🎯",
+     "i": "mdi:circle",
+     "h": 1,
+     "m": 0.0127,
+     "f": "Das innere Zentrum einer Steeldartscheibe bringt 50 Punkte und misst 1,27 cm. Der 25er-Ring drumherum ist hier nicht mitgezählt."
+    },
+    "r": {
+     "n": "Menschlicher Augapfel (Erwachsene)",
+     "e": "👁️",
+     "i": "game-icons:eyeball",
+     "h": 0,
+     "m": 0.024
+    }
+   }
+  ]
+ }
+}
